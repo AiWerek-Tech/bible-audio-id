@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "books": [
+    {
+      "id": "GEN",
+      "name": "Kejadian",
+      "chapters": 50,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/catalog.json"
+    },
+    {
+      "id": "EXO",
+      "name": "Keluaran",
+      "chapters": 40,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/exodus.json"
+    }
+  ]
+}

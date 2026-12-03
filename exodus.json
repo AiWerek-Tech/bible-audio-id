@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "EXO",
+    "name": "Keluaran",
+    "testament": "old",
+    "chapters": 40
+  },
+  "release": {
+    "tag": "exodus-v1",
+    "repository": "AiWerek-Tech/bible-audio-id"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Keluaran 1",
+      "filename": "0051_KELUARAN1.mp3",
+      "size_bytes": 8070291,
+      "sha256": "ceda269836db292b0607f5050ea3c8715fe3b8f38ca6178f88dd9e4fc0ede434"
+    },
+    {
+      "chapter": 2,
+      "title": "Keluaran 2",
+      "filename": "0052_KELUARAN2.mp3",
+      "size_bytes": 9319780,
+      "sha256": "e1836b451318a83c6c6916902da9d747401df96baf87866102e61df7c7f99bab"
+    },
+    {
+      "chapter": 3,
+      "title": "Keluaran 3",
+      "filename": "0053_KELUARAN3.mp3",
+      "size_bytes": 12631897,
+      "sha256": "91642e0216deeb7111ce45ef713f77a658955951185c05e09cae01899e60dea6"
+    },
+    {
+      "chapter": 4,
+      "title": "Keluaran 4",
+      "filename": "0054_KELUARAN4.mp3",
+      "size_bytes": 12833145,
+      "sha256": "588c02e064cb374b56c9265aa7f86f0f3d573df72b3bef8b5b2e6c08d2ed187e"
+    },
+    {
+      "chapter": 5,
+      "title": "Keluaran 5",
+      "filename": "0055_KELUARAN5.mp3",
+      "size_bytes": 9280910,
+      "sha256": "0b23ea634135d19091ec6904abe84bb710aedb94686498106201a1594019a4da"
+    },
+    {
+      "chapter": 6,
+      "title": "Keluaran 6",
+      "filename": "0056_KELUARAN6.mp3",
+      "size_bytes": 10321001,
+      "sha256": "7fec6b6de20e29bba815c8d3fb6b39115093dac69ed522ea5d7e01b09e3c491c"
+    },
+    {
+      "chapter": 7,
+      "title": "Keluaran 7",
+      "filename": "0057_KELUARAN7.mp3",
+      "size_bytes": 11142291,
+      "sha256": "30e62019604911ae03268807ee5a6c2acd12e5fa90329613b53288fb865ffcc1"
+    },
+    {
+      "chapter": 8,
+      "title": "Keluaran 8",
+      "filename": "0058_KELUARAN8.mp3",
+      "size_bytes": 13626222,
+      "sha256": "0547337665f47a17d5243ecafea3ad6921ece1c97f2e6bbca4e08ecba66cc899"
+    },
+    {
+      "chapter": 9,
+      "title": "Keluaran 9",
+      "filename": "0059_KELUARAN9.mp3",
+      "size_bytes": 14276358,
+      "sha256": "67faec7f24242190736240df827bb4d7e04212cf3f9036a4bccd9ab4c119b65e"
+    },
+    {
+      "chapter": 10,
+      "title": "Keluaran 10",
+      "filename": "0060_KELUARAN10.mp3",
+      "size_bytes": 12704624,
+      "sha256": "65121e5be97a6e56665e9bb1affdba36786ba3a74ec54d783db1216b6e8ebd21"
+    },
+    {
+      "chapter": 11,
+      "title": "Keluaran 11",
+      "filename": "0061_KELUARAN11.mp3",
+      "size_bytes": 5040298,
+      "sha256": "e5f48c123b2e0fb9d923312f521ae7f894e908dcf2338363b42e863fbe16553d"
+    },
+    {
+      "chapter": 12,
+      "title": "Keluaran 12",
+      "filename": "0062_KELUARAN12.mp3",
+      "size_bytes": 21085542,
+      "sha256": "d69fc46f67c61114d2868f615d93854d12cb92ea527535ec7150d21b3055d15c"
+    },
+    {
+      "chapter": 13,
+      "title": "Keluaran 13",
+      "filename": "0063_KELUARAN13.mp3",
+      "size_bytes": 9993114,
+      "sha256": "a2ecc2a91c8dedba8de59a97788af7bf78310cd4b26852d46d5edf47f151bc06"
+    },
+    {
+      "chapter": 14,
+      "title": "Keluaran 14",
+      "filename": "0064_KELUARAN14.mp3",
+      "size_bytes": 13678260,
+      "sha256": "ebc6055853ac5f77adde1fdcae9576289f959643cc009f360b00f2993c335485"
+    },
+    {
+      "chapter": 15,
+      "title": "Keluaran 15",
+      "filename": "0065_KELUARAN15.mp3",
+      "size_bytes": 13156020,
+      "sha256": "2a37a027ce9e72ba26fd03ed8a322d0ddc8be232c367bcaa981e2e25afb71b0d"
+    },
+    {
+      "chapter": 16,
+      "title": "Keluaran 16",
+      "filename": "0066_KELUARAN16.mp3",
+      "size_bytes": 14231847,
+      "sha256": "c6473d24c3387a2097949b9120ef5144debb4dfc82f2043faebded39be17dd45"
+    },
+    {
+      "chapter": 17,
+      "title": "Keluaran 17",
+      "filename": "0067_KELUARAN17.mp3",
+      "size_bytes": 7516706,
+      "sha256": "434be1611944130019ae06a449b9051b14c9027a525ab11d755168d11ea98919"
+    },
+    {
+      "chapter": 18,
+      "title": "Keluaran 18",
+      "filename": "0068_KELUARAN18.mp3",
+      "size_bytes": 13290185,
+      "sha256": "0556598af08beef46a46c55b64ba06a4b4ce17204b7d56fc4f899632b59e93d9"
+    },
+    {
+      "chapter": 19,
+      "title": "Keluaran 19",
+      "filename": "0069_KELUARAN19.mp3",
+      "size_bytes": 11375514,
+      "sha256": "0cc5280486e0f184a907963852137eec0aec11a3a337fce97a479e04ade5dbe2"
+    },
+    {
+      "chapter": 20,
+      "title": "Keluaran 20",
+      "filename": "0070_KELUARAN20.mp3",
+      "size_bytes": 9712245,
+      "sha256": "14c90a44265f4bff2e58d35cd0672551dce984f64de153c92beb2d76e1f27be7"
+    },
+    {
+      "chapter": 21,
+      "title": "Keluaran 21",
+      "filename": "0071_KELUARAN21.mp3",
+      "size_bytes": 15701392,
+      "sha256": "ea6954d1f13173bec019ef70d3e36381159b96fad95f2caf16b8d0b14530ea7f"
+    },
+    {
+      "chapter": 22,
+      "title": "Keluaran 22",
+      "filename": "0072_KELUARAN22.mp3",
+      "size_bytes": 14624311,
+      "sha256": "4fead0540e0ba8b8e0630e50ee39552e42b5d3ea749f1391f5e7215c4178d35e"
+    },
+    {
+      "chapter": 23,
+      "title": "Keluaran 23",
+      "filename": "0073_KELUARAN23.mp3",
+      "size_bytes": 14377297,
+      "sha256": "8fcd9e847a739863d528a9b03417932c7e2022dc9477615eef25cd4065e85c82"
+    },
+    {
+      "chapter": 24,
+      "title": "Keluaran 24",
+      "filename": "0074_KELUARAN24.mp3",
+      "size_bytes": 7882838,
+      "sha256": "1798d9b43fd2ed4512bb2de08da534b864c16b6b94ae0a9c292fe1c7b4cd82f6"
+    },
+    {
+      "chapter": 25,
+      "title": "Keluaran 25",
+      "filename": "0075_KELUARAN25.mp3",
+      "size_bytes": 15050629,
+      "sha256": "a5ec83b5437790da82196c7fa1d948f7ebbe698f27109684a9469e27d70602ef"
+    },
+    {
+      "chapter": 26,
+      "title": "Keluaran 26",
+      "filename": "0076_KELUARAN26.mp3",
+      "size_bytes": 16608572,
+      "sha256": "66d49cd6b0d43912cd1f3dd746258c427d0384a2dd0eed974b1de6e0e2efdba1"
+    },
+    {
+      "chapter": 27,
+      "title": "Keluaran 27",
+      "filename": "0077_KELUARAN27.mp3",
+      "size_bytes": 10131041,
+      "sha256": "36c2e2e0b66881cba96a0ee75fd07b0e8bf6886a7c9154bac2ba6a106ac54ba1"
+    },
+    {
+      "chapter": 28,
+      "title": "Keluaran 28",
+      "filename": "0078_KELUARAN28.mp3",
+      "size_bytes": 20493712,
+      "sha256": "cea0dbb10c54aebabd769edf43842d716c73436b36e00b2f9ebb12158b6083f7"
+    },
+    {
+      "chapter": 29,
+      "title": "Keluaran 29",
+      "filename": "0079_KELUARAN29.mp3",
+      "size_bytes": 23106166,
+      "sha256": "c75e24759daae7395eefc3460e0f70e0c58712622ed9eeff6eb7f941248f2894"
+    },
+    {
+      "chapter": 30,
+      "title": "Keluaran 30",
+      "filename": "0080_KELUARAN30.mp3",
+      "size_bytes": 17582835,
+      "sha256": "023404dd1cadf2d6d1748ae5ee50a3b5ec1433502cfd1a574f8c92264ed461b4"
+    },
+    {
+      "chapter": 31,
+      "title": "Keluaran 31",
+      "filename": "0081_KELUARAN31.mp3",
+      "size_bytes": 7763093,
+      "sha256": "91437bdacc1df8a1576048ac4cdcbc20acbc8a5fbc27941bfb77a7da6496fa01"
+    },
+    {
+      "chapter": 32,
+      "title": "Keluaran 32",
+      "filename": "0082_KELUARAN32.mp3",
+      "size_bytes": 15609859,
+      "sha256": "8ccb186d54d767c299bf5f11a9bf9de78846a39c2467dd1dca7a414fffe61645"
+    },
+    {
+      "chapter": 33,
+      "title": "Keluaran 33",
+      "filename": "0083_KELUARAN33.mp3",
+      "size_bytes": 10677731,
+      "sha256": "da7fe9ba6665c11d65d7c4f4e749dd5cbbbd1400243fafba45c421cae8e3b8b8"
+    },
+    {
+      "chapter": 34,
+      "title": "Keluaran 34",
+      "filename": "0084_KELUARAN34.mp3",
+      "size_bytes": 16811700,
+      "sha256": "aa3ca782c269b7904677efd64176ad9e49012ce3b8084316fa297ccfb1d69624"
+    },
+    {
+      "chapter": 35,
+      "title": "Keluaran 35",
+      "filename": "0085_KELUARAN35.mp3",
+      "size_bytes": 12386766,
+      "sha256": "6dcd89f7d0393c79699f2d8d47d415bf4f6460db1b17328984956aaa5f8b0d25"
+    },
+    {
+      "chapter": 36,
+      "title": "Keluaran 36",
+      "filename": "0086_KELUARAN36.mp3",
+      "size_bytes": 14158495,
+      "sha256": "97acdae4d5ddb0830fb7c9e741e160804da817fa805e2df7d9a40a6e79be26d1"
+    },
+    {
+      "chapter": 37,
+      "title": "Keluaran 37",
+      "filename": "0087_KELUARAN37.mp3",
+      "size_bytes": 10537297,
+      "sha256": "fe5e01905377b7d19aa0dd0f8ff4cdedb04f97c0afb0a6bbb4c11e07f727fac0"
+    },
+    {
+      "chapter": 38,
+      "title": "Keluaran 38",
+      "filename": "0088_KELUARAN38.mp3",
+      "size_bytes": 13040036,
+      "sha256": "46ecb01d55e66d9775c350234285d888260bde39cf67e3e10aab97f85109ceb2"
+    },
+    {
+      "chapter": 39,
+      "title": "Keluaran 39",
+      "filename": "0089_KELUARAN39.mp3",
+      "size_bytes": 16090721,
+      "sha256": "d5561c6eeaa6c0c1b2141d84fb11cc77bc8889677c66b0aaab63dff303f0d1a0"
+    },
+    {
+      "chapter": 40,
+      "title": "Keluaran 40",
+      "filename": "0090_KELUARAN40.mp3",
+      "size_bytes": 13726534,
+      "sha256": "6dc27476d72d80b47b82945662d63946d8f82e56f3189ade8dd65ddec18e85b9"
+    }
+  ],
+  "images": []
+}
