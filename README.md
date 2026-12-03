@@ -8,8 +8,9 @@ Katalog publik untuk audio Alkitab berbahasa Indonesia. Rilis audio disimpan seb
 
 ## Integrasi aplikasi
 
-Baca `catalog.json`, ambil rilis dengan tag `genesis-v1`, lalu cocokkan `tracks[].filename` dengan nama aset pada rilis. Gunakan URL `browser_download_url` dari GitHub Releases API untuk pemutaran atau unduhan.
+Baca `catalog.json` lalu gunakan `tracks[].download_url` untuk memutar atau mengunduh tiap pasal. URL gambar tersedia pada `images[].download_url`. Aset dapat diverifikasi memakai SHA-256 di katalog.
 
 ## Hak dan atribusi
 
 Informasi pemegang hak, penerjemah, narator, dan lisensi rekaman belum diberikan. Lengkapi bagian ini sebelum redistribusi publik, serta pastikan izin publikasi mencakup rekaman dan gambar sampul.
+
