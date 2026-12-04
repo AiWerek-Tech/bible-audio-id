@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "DEU",
+    "name": "Ulangan",
+    "testament": "old",
+    "chapters": 34
+  },
+  "release": {
+    "tag": "old-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Ulangan 1",
+      "filename": "0154_ULANGAN1.mp3",
+      "size_bytes": 20239130,
+      "sha256": "7b516b95c2a661d12fe991ca3dafc31067fe28880ba27235f24e4662fd174aa2",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0154_ULANGAN1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "Ulangan 2",
+      "filename": "0155_ULANGAN2.mp3",
+      "size_bytes": 16153002,
+      "sha256": "d12ffebca30be75cc306ab09976565ba579843aa5e400a4b06e6c574a4d00e94",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0155_ULANGAN2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "Ulangan 3",
+      "filename": "0156_ULANGAN3.mp3",
+      "size_bytes": 13131723,
+      "sha256": "1a76dc12525ca65634f62f56dd07bf9061e397a97eebefe13b5a9847b435bd29",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0156_ULANGAN3.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "Ulangan 4",
+      "filename": "0157_ULANGAN4.mp3",
+      "size_bytes": 22069539,
+      "sha256": "9e5b28dd35df4efed5530adb049d63e2e47faa839ddb1295c0d05f84251f5520",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0157_ULANGAN4.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "Ulangan 5",
+      "filename": "0158_ULANGAN5.mp3",
+      "size_bytes": 14146168,
+      "sha256": "5f2457a3246628932e84651f1be9852a12b5a02c8f2cc1d405eabb6c6a7a8a59",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0158_ULANGAN5.mp3"
+    },
+    {
+      "chapter": 6,
+      "title": "Ulangan 6",
+      "filename": "0159_ULANGAN6.mp3",
+      "size_bytes": 11081612,
+      "sha256": "e0a21e51b2d6f8cca19821523bf5610f5494373bb16f85d3b2fcc7ddafa8c9cc",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0159_ULANGAN6.mp3"
+    },
+    {
+      "chapter": 7,
+      "title": "Ulangan 7",
+      "filename": "0160_ULANGAN7.mp3",
+      "size_bytes": 13385650,
+      "sha256": "56fd55d04d1060914642472302443d7810d8d20efe748c09202e6a1e8cb2f16f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0160_ULANGAN7.mp3"
+    },
+    {
+      "chapter": 8,
+      "title": "Ulangan 8",
+      "filename": "0161_ULANGAN8.mp3",
+      "size_bytes": 9262976,
+      "sha256": "fbe97486062d128d75ce76d71615fafd85692f704356140e0b35fda3e5bb218d",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0161_ULANGAN8.mp3"
+    },
+    {
+      "chapter": 9,
+      "title": "Ulangan 9",
+      "filename": "0162_ULANGAN9.mp3",
+      "size_bytes": 14724590,
+      "sha256": "c48887bb413f5fcc3e101d43925a6a94cced926ec9afd01059e8ee64cc71fbc6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0162_ULANGAN9.mp3"
+    },
+    {
+      "chapter": 10,
+      "title": "Ulangan 10",
+      "filename": "0163_ULANGAN10.mp3",
+      "size_bytes": 10110448,
+      "sha256": "840f2edf91e4c980b822cde7c72a1bf5d27ebdc54b7571787fb75a153b06180b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0163_ULANGAN10.mp3"
+    },
+    {
+      "chapter": 11,
+      "title": "Ulangan 11",
+      "filename": "0164_ULANGAN11.mp3",
+      "size_bytes": 14445462,
+      "sha256": "92dc1c8280938911c31e2381a87fb834e1e0154f53c24eb2a79bf566add68d41",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0164_ULANGAN11.mp3"
+    },
+    {
+      "chapter": 12,
+      "title": "Ulangan 12",
+      "filename": "0165_ULANGAN12.mp3",
+      "size_bytes": 15455495,
+      "sha256": "8be83503439a7091ed77594cd9ad298b33fa2b1c37a7dac5309d0e97261bcea2",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0165_ULANGAN12.mp3"
+    },
+    {
+      "chapter": 13,
+      "title": "Ulangan 13",
+      "filename": "0166_ULANGAN13.mp3",
+      "size_bytes": 8878624,
+      "sha256": "ac2c9708d0221d1a9130419b2e2d1e24c1ec6b2c91947e40f20bc974d0d2876b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0166_ULANGAN13.mp3"
+    },
+    {
+      "chapter": 14,
+      "title": "Ulangan 14",
+      "filename": "0167_ULANGAN14.mp3",
+      "size_bytes": 10073273,
+      "sha256": "16d1743a2dd7ded150578bbafb9135a2f9ab7a291e8bc8e1ccf51501b8481687",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0167_ULANGAN14.mp3"
+    },
+    {
+      "chapter": 15,
+      "title": "Ulangan 15",
+      "filename": "0168_ULANGAN15.mp3",
+      "size_bytes": 10784013,
+      "sha256": "2cc76a9a37dee8cc7bbff4c10c94ff26dbdf506399360379a296056680f7f5ca",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0168_ULANGAN15.mp3"
+    },
+    {
+      "chapter": 16,
+      "title": "Ulangan 16",
+      "filename": "0169_ULANGAN16.mp3",
+      "size_bytes": 10359333,
+      "sha256": "f0d6c4e92fbfb359a0b26fa76681a938fa1c1ba1f624371f76640ea54480b0ca",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0169_ULANGAN16.mp3"
+    },
+    {
+      "chapter": 17,
+      "title": "Ulangan 17",
+      "filename": "0170_ULANGAN17.mp3",
+      "size_bytes": 9871014,
+      "sha256": "d1011595a43d2ad2af287bfeb4e8016faa80b0ed88c56e427b365f9b5720b555",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0170_ULANGAN17.mp3"
+    },
+    {
+      "chapter": 18,
+      "title": "Ulangan 18",
+      "filename": "0171_ULANGAN18.mp3",
+      "size_bytes": 9145151,
+      "sha256": "3a9bb269769199a19103f83bc40e394dcb89e94b445525948ce5601958ef6587",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0171_ULANGAN18.mp3"
+    },
+    {
+      "chapter": 19,
+      "title": "Ulangan 19",
+      "filename": "0172_ULANGAN19.mp3",
+      "size_bytes": 9953555,
+      "sha256": "8aaabed8beafe97032eca7fcbc06285d6a94545c9435e5d8444af34427772347",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0172_ULANGAN19.mp3"
+    },
+    {
+      "chapter": 20,
+      "title": "Ulangan 20",
+      "filename": "0173_ULANGAN20.mp3",
+      "size_bytes": 9363792,
+      "sha256": "2023e2e5a120b37f9ec307bf34b6983528d72a7d22c34b14ce01ad2f7854e107",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0173_ULANGAN20.mp3"
+    },
+    {
+      "chapter": 21,
+      "title": "Ulangan 21",
+      "filename": "0174_ULANGAN21.mp3",
+      "size_bytes": 10668707,
+      "sha256": "ecc9ac15faa71cd1a7dfa52ab956239f82468b0264124cc31f706fd29d6c9991",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0174_ULANGAN21.mp3"
+    },
+    {
+      "chapter": 22,
+      "title": "Ulangan 22",
+      "filename": "0175_ULANGAN22.mp3",
+      "size_bytes": 13276646,
+      "sha256": "e2f25022c794985a860f2057e7de75bde85486172ce2171273f111b1d691b982",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0175_ULANGAN22.mp3"
+    },
+    {
+      "chapter": 23,
+      "title": "Ulangan 23",
+      "filename": "0176_ULANGAN23.mp3",
+      "size_bytes": 9968678,
+      "sha256": "3bc4abf62f45c7270c2501a4d76b5bdc9b46c803de4a7eb4e72a4ec0476c6a06",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0176_ULANGAN23.mp3"
+    },
+    {
+      "chapter": 24,
+      "title": "Ulangan 24",
+      "filename": "0177_ULANGAN24.mp3",
+      "size_bytes": 10376976,
+      "sha256": "63f9ba32dde857e076fd597f8fa3ca531c56cd40ce9f1e619e185769326ab75e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0177_ULANGAN24.mp3"
+    },
+    {
+      "chapter": 25,
+      "title": "Ulangan 25",
+      "filename": "0178_ULANGAN25.mp3",
+      "size_bytes": 8491118,
+      "sha256": "988bc61a479d24059ecb8b305a8e1cfd549126f05da23220cc62c6fd72ff2fa1",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0178_ULANGAN25.mp3"
+    },
+    {
+      "chapter": 26,
+      "title": "Ulangan 26",
+      "filename": "0179_ULANGAN26.mp3",
+      "size_bytes": 10975560,
+      "sha256": "e83f06968a21f8c21ead38906263692d4de23172c0dcc73132790714baa5b19e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0179_ULANGAN26.mp3"
+    },
+    {
+      "chapter": 27,
+      "title": "Ulangan 27",
+      "filename": "0180_ULANGAN27.mp3",
+      "size_bytes": 10170306,
+      "sha256": "6bdc793f50bc4e4af4ec41d1cbcd16db05937a7cda174609a13551bbe9b2dda6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0180_ULANGAN27.mp3"
+    },
+    {
+      "chapter": 28,
+      "title": "Ulangan 28",
+      "filename": "0181_ULANGAN28.mp3",
+      "size_bytes": 27901647,
+      "sha256": "af2d0c6c8c75b73c89cfb0ffa408fc8afbd710f4bf54468ce6f3b213e559ce09",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0181_ULANGAN28.mp3"
+    },
+    {
+      "chapter": 29,
+      "title": "Ulangan 29",
+      "filename": "0182_ULANGAN29.mp3",
+      "size_bytes": 13416526,
+      "sha256": "b54328ff2c6faec62b0bc519f34ea2cba45bd21bb7757de6b06cce0f1d2fd70f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0182_ULANGAN29.mp3"
+    },
+    {
+      "chapter": 30,
+      "title": "Ulangan 30",
+      "filename": "0183_ULANGAN30.mp3",
+      "size_bytes": 10343581,
+      "sha256": "a0799dff7dadc6d418d55be2b360d3081274bb8a614833e2645dc142fc8b3fa4",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0183_ULANGAN30.mp3"
+    },
+    {
+      "chapter": 31,
+      "title": "Ulangan 31",
+      "filename": "0184_ULANGAN31.mp3",
+      "size_bytes": 16319978,
+      "sha256": "0e5439891ee1a52e3750126dd1eb5d3e4f7464751a428030b13c795226633f7e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0184_ULANGAN31.mp3"
+    },
+    {
+      "chapter": 32,
+      "title": "Ulangan 32",
+      "filename": "0185_ULANGAN32.mp3",
+      "size_bytes": 22271800,
+      "sha256": "22afd618ae4dd09bb8be0e8feecb7a5b3e4538f2e8358ff79e9c3bda835b5ee6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0185_ULANGAN32.mp3"
+    },
+    {
+      "chapter": 33,
+      "title": "Ulangan 33",
+      "filename": "0186_ULANGAN33.mp3",
+      "size_bytes": 13661631,
+      "sha256": "f6d798ea1cf626c810d205ab448ed66029ef3e6ef3ad4153fb0cf930ba7b5ed6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0186_ULANGAN33.mp3"
+    },
+    {
+      "chapter": 34,
+      "title": "Ulangan 34",
+      "filename": "0187_ULANGAN34.mp3",
+      "size_bytes": 5960050,
+      "sha256": "fc06d11fb045276e90d9f012f249f90bed7bf3913737031ef8726bda948010ce",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0187_ULANGAN34.mp3"
+    }
+  ],
+  "images": []
+}

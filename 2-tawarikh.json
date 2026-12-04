@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "2CH",
+    "name": "2 Tawarikh",
+    "testament": "old",
+    "chapters": 36
+  },
+  "release": {
+    "tag": "old-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "2 Tawarikh 1",
+      "filename": "0368_2TAWARIKH01.mp3",
+      "size_bytes": 7393723,
+      "sha256": "617c87b9036ba9a50b535f05f92cf012553b99f1eb5d45bf83bed6bebad8f646",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0368_2TAWARIKH01.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "2 Tawarikh 2",
+      "filename": "0369_2TAWARIKH02.mp3",
+      "size_bytes": 7016723,
+      "sha256": "1ddd31e044f88ed4a4b308d2e840561afd205356e7b8ecb8029610d1d9bdca3e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0369_2TAWARIKH02.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "2 Tawarikh 3",
+      "filename": "0370_2TAWARIKH03.mp3",
+      "size_bytes": 5616978,
+      "sha256": "e081e92779b4649f87e54f4cb4835a6f2b2fdaf5c4c878fa402da9099b8e8da3",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0370_2TAWARIKH03.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "2 Tawarikh 4",
+      "filename": "0371_2TAWARIKH04.mp3",
+      "size_bytes": 6724570,
+      "sha256": "b1077f52b5050ed5aa55942e48e5be1c1ac6a4268da886b8542a8b5a46dea24e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0371_2TAWARIKH04.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "2 Tawarikh 5",
+      "filename": "0372_2TAWARIKH05.mp3",
+      "size_bytes": 5448958,
+      "sha256": "d229c8ec561794b9a304a6d60ce8774c6c3e1c3df5ebe02fe391cca76f5ff991",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0372_2TAWARIKH05.mp3"
+    },
+    {
+      "chapter": 6,
+      "title": "2 Tawarikh 6",
+      "filename": "0373_2TAWARIKH06.mp3",
+      "size_bytes": 13299904,
+      "sha256": "5d2f0050af5d5984daa7e187674e6de50078838e13828769a3f4a2b41cb4eda5",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0373_2TAWARIKH06.mp3"
+    },
+    {
+      "chapter": 7,
+      "title": "2 Tawarikh 7",
+      "filename": "0374_2TAWARIKH7.mp3",
+      "size_bytes": 8930140,
+      "sha256": "993654256c95564998007bbde2e0d5ec533d6919cc7fb38f01430fc43ee2e5fc",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0374_2TAWARIKH7.mp3"
+    },
+    {
+      "chapter": 8,
+      "title": "2 Tawarikh 8",
+      "filename": "0375_2TAWARIKH8.mp3",
+      "size_bytes": 5600677,
+      "sha256": "f383fb024ebe241a7e330d29b3facb991219ceca9711c76392a46af130b10be9",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0375_2TAWARIKH8.mp3"
+    },
+    {
+      "chapter": 9,
+      "title": "2 Tawarikh 9",
+      "filename": "0376_2TAWARIKH9.mp3",
+      "size_bytes": 9096906,
+      "sha256": "57e398721e6c3dff7a97bb02b877a164543c3fe1f8cb0b0dd67509d021860155",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0376_2TAWARIKH9.mp3"
+    },
+    {
+      "chapter": 10,
+      "title": "2 Tawarikh 10",
+      "filename": "0377_2TAWARIKH10.mp3",
+      "size_bytes": 5377488,
+      "sha256": "1f862defe75a6ca6bf525eff818200c488f927ce450ce7154efd5ba7997a8768",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0377_2TAWARIKH10.mp3"
+    },
+    {
+      "chapter": 11,
+      "title": "2 Tawarikh 11",
+      "filename": "0378_2TAWARIKH11.mp3",
+      "size_bytes": 6045805,
+      "sha256": "97a1ea26741662af03ac4f7294f48ae27bbd1a7175638078d6b7c8e151ce1bbc",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0378_2TAWARIKH11.mp3"
+    },
+    {
+      "chapter": 12,
+      "title": "2 Tawarikh 12",
+      "filename": "0379_2TAWARIKH12.mp3",
+      "size_bytes": 5553449,
+      "sha256": "ce2e1f91f8ee0c577f53043744e4e62f285be554dd5df144726b70f633746b98",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0379_2TAWARIKH12.mp3"
+    },
+    {
+      "chapter": 13,
+      "title": "2 Tawarikh 13",
+      "filename": "0380_2TAWARIKH13.mp3",
+      "size_bytes": 7543353,
+      "sha256": "e4872afeec91b04082c1d833a49d6124356dafa173b475e2ad88ab18b4b4f100",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0380_2TAWARIKH13.mp3"
+    },
+    {
+      "chapter": 14,
+      "title": "2 Tawarikh 14",
+      "filename": "0381_2TAWARIKH14.mp3",
+      "size_bytes": 5570585,
+      "sha256": "dc67999df0038380187a9b639b7aaff0fa50cbcdb6b6422539f9f623dd8029bf",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0381_2TAWARIKH14.mp3"
+    },
+    {
+      "chapter": 15,
+      "title": "2 Tawarikh 15",
+      "filename": "0382_2TAWARIKH15.mp3",
+      "size_bytes": 6064613,
+      "sha256": "580a30364e93fede5bcb3081539533e15e619ed5f570e665e6c3ddb92f699717",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0382_2TAWARIKH15.mp3"
+    },
+    {
+      "chapter": 16,
+      "title": "2 Tawarikh 16",
+      "filename": "0383_2TAWARIKH16.mp3",
+      "size_bytes": 5187317,
+      "sha256": "d348267421e04b21653feb81b4cdde85c16530e60aa94c19edd8205fc1221ef3",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0383_2TAWARIKH16.mp3"
+    },
+    {
+      "chapter": 17,
+      "title": "2 Tawarikh 17",
+      "filename": "0384_2TAWARIKH17.mp3",
+      "size_bytes": 5553031,
+      "sha256": "a9c760ed12620473be407f9954f5054bbfaf86c22e6020634a57b34071eec917",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0384_2TAWARIKH17.mp3"
+    },
+    {
+      "chapter": 18,
+      "title": "2 Tawarikh 18",
+      "filename": "0385_2TAWARIKH18.mp3",
+      "size_bytes": 9798661,
+      "sha256": "28639962163fdf843ab677e070c408f2cd949afbc877c58b1345585e021a68df",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0385_2TAWARIKH18.mp3"
+    },
+    {
+      "chapter": 19,
+      "title": "2 Tawarikh 19",
+      "filename": "0386_2TAWARIKH19.mp3",
+      "size_bytes": 4267389,
+      "sha256": "354b3f7d8f89c0d64179e4ef7fc69fef8c137b251ec1703253fe2ec024f003aa",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0386_2TAWARIKH19.mp3"
+    },
+    {
+      "chapter": 20,
+      "title": "2 Tawarikh 20",
+      "filename": "0387_2TAWARIKH20.mp3",
+      "size_bytes": 11921893,
+      "sha256": "4fd1087470fcd2ad9068d005de8b074b38cfecbe9b6c0d653c4a4d0832b0afe9",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0387_2TAWARIKH20.mp3"
+    },
+    {
+      "chapter": 21,
+      "title": "2 Tawarikh 21",
+      "filename": "0388_2TAWARIKH21.mp3",
+      "size_bytes": 6883395,
+      "sha256": "25301cdba4714d254a1761c7836e0dc308816ac57a5925a7373a770e5029cdac",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0388_2TAWARIKH21.mp3"
+    },
+    {
+      "chapter": 22,
+      "title": "2 Tawarikh 22",
+      "filename": "0389_2TAWARIKH22.mp3",
+      "size_bytes": 5194840,
+      "sha256": "74326804345fe89929a0a1cba5cb06e5198d898d15272e6d69d0888ff34c3c5a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0389_2TAWARIKH22.mp3"
+    },
+    {
+      "chapter": 23,
+      "title": "2 Tawarikh 23",
+      "filename": "0390_2TAWARIKH23.mp3",
+      "size_bytes": 7936652,
+      "sha256": "b83ef1d8024e490fb5144f4467fef70ffab18daae058c954a147c91894bdd0f7",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0390_2TAWARIKH23.mp3"
+    },
+    {
+      "chapter": 24,
+      "title": "2 Tawarikh 24",
+      "filename": "0391_2TAWARIKH24.mp3",
+      "size_bytes": 9397420,
+      "sha256": "8695259c9607a5f7c550bcd25f995f40fe152d4db30421b34b143077d69ec44a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0391_2TAWARIKH24.mp3"
+    },
+    {
+      "chapter": 25,
+      "title": "2 Tawarikh 25",
+      "filename": "0392_2TAWARIKH25.mp3",
+      "size_bytes": 9942856,
+      "sha256": "51753f432207a96ba26a8c7d19e33499ec443fa439684526b8751336a517b28e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0392_2TAWARIKH25.mp3"
+    },
+    {
+      "chapter": 26,
+      "title": "2 Tawarikh 26",
+      "filename": "0393_2TAWARIKH26.mp3",
+      "size_bytes": 7986389,
+      "sha256": "094f92654e6c04a4cdf45d77281167c73fe9893363cfe66c5408032eba286df8",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0393_2TAWARIKH26.mp3"
+    },
+    {
+      "chapter": 27,
+      "title": "2 Tawarikh 27",
+      "filename": "0394_2TAWARIKH27.mp3",
+      "size_bytes": 3155199,
+      "sha256": "04951ea5b65aa89956caa9a752aee76f3527ca7bbd45e184ae9cbb0274c96cb3",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0394_2TAWARIKH27.mp3"
+    },
+    {
+      "chapter": 28,
+      "title": "2 Tawarikh 28",
+      "filename": "0395_2TAWARIKH28.mp3",
+      "size_bytes": 9751013,
+      "sha256": "c0a62f61c7d2e7e25b211ff24892eb960523374c81f2f9ccc0cd8432420446f4",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0395_2TAWARIKH28.mp3"
+    },
+    {
+      "chapter": 29,
+      "title": "2 Tawarikh 29",
+      "filename": "0396_2TAWARIKH29.mp3",
+      "size_bytes": 12804623,
+      "sha256": "c60d9fd226e8272bd27aa44110b75ee28702946be237b039dd625c88488ffd88",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0396_2TAWARIKH29.mp3"
+    },
+    {
+      "chapter": 30,
+      "title": "2 Tawarikh 30",
+      "filename": "0397_2TAWARIKH30.mp3",
+      "size_bytes": 9736803,
+      "sha256": "7c190e5b3c4adb3d89dfde87c58128f35f6da9bfe8a78c94d14d9e04188b2810",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0397_2TAWARIKH30.mp3"
+    },
+    {
+      "chapter": 31,
+      "title": "2 Tawarikh 31",
+      "filename": "0398_2TAWARIKH31.mp3",
+      "size_bytes": 8381779,
+      "sha256": "e83628e9df2ffb8990a9bfd2cd6ab6233b9c4612cc7b3b3ddb8519423611a31b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0398_2TAWARIKH31.mp3"
+    },
+    {
+      "chapter": 32,
+      "title": "2 Tawarikh 32",
+      "filename": "0399_2TAWARIKH32.mp3",
+      "size_bytes": 11865887,
+      "sha256": "2468529744ffcd15190bac29cc5ef6bb3fb8530509d87d93293c6e4313aadd48",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0399_2TAWARIKH32.mp3"
+    },
+    {
+      "chapter": 33,
+      "title": "2 Tawarikh 33",
+      "filename": "0400_2TAWARIKH33.mp3",
+      "size_bytes": 8808933,
+      "sha256": "f06a50e6044a5eb3d05a393d5ab37fcf1f7cb77bd23d5a9c77260ae43917ca0a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0400_2TAWARIKH33.mp3"
+    },
+    {
+      "chapter": 34,
+      "title": "2 Tawarikh 34",
+      "filename": "0401_2TAWARIKH34.mp3",
+      "size_bytes": 12975150,
+      "sha256": "bed01326b3fd0ec54fc7cd0e185315ef7a92976cb13897e847d6acf25fa24168",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0401_2TAWARIKH34.mp3"
+    },
+    {
+      "chapter": 35,
+      "title": "2 Tawarikh 35",
+      "filename": "0402_2TAWARIKH35.mp3",
+      "size_bytes": 9942439,
+      "sha256": "aeca7f2dd35e567e66845e17c092d10daad5b35682e5cd1a69263aa75b29ed98",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0402_2TAWARIKH35.mp3"
+    },
+    {
+      "chapter": 36,
+      "title": "2 Tawarikh 36",
+      "filename": "0403_2TAWARIKH36.mp3",
+      "size_bytes": 7781172,
+      "sha256": "7ab3bc6d90b6fb297a265c49d021b05cc1c17ee5cc600478f3ad97fec64979a8",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0403_2TAWARIKH36.mp3"
+    }
+  ],
+  "images": []
+}

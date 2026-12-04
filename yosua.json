@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "JOS",
+    "name": "Yosua",
+    "testament": "old",
+    "chapters": 24
+  },
+  "release": {
+    "tag": "old-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Yosua 1",
+      "filename": "0188_YOSUA01.mp3",
+      "size_bytes": 12383775,
+      "sha256": "1976ebee9dc25ef342bb061a40792c784bf5e2af1531eafaeddc4ccfe41af8aa",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0188_YOSUA01.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "Yosua 2",
+      "filename": "0189_YOSUA02.mp3",
+      "size_bytes": 11763105,
+      "sha256": "ad14c319bac1ff3171399681966b00b1e9de0a007215a81e8b5fe12c61014ff6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0189_YOSUA02.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "Yosua 3",
+      "filename": "0190_YOSUA03.mp3",
+      "size_bytes": 9717404,
+      "sha256": "7d4cf3e44ec957f7b660fa0b6523e72a8b94324a0c72b2dbd6082d50aee9a82d",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0190_YOSUA03.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "Yosua 4",
+      "filename": "0191_YOSUA04.mp3",
+      "size_bytes": 11055291,
+      "sha256": "fa2f169f84d4d5bdc1c3d94751ee614c011996589d725b2cd705f1f97244044d",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0191_YOSUA04.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "Yosua 5",
+      "filename": "0192_YOSUA05.mp3",
+      "size_bytes": 9034668,
+      "sha256": "4cc4df3203270a529606fc9d995fb2eea2b382d45b56264e23acb380ecd0dcf0",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0192_YOSUA05.mp3"
+    },
+    {
+      "chapter": 6,
+      "title": "Yosua 6",
+      "filename": "0193_YOSUA06.mp3",
+      "size_bytes": 14715987,
+      "sha256": "608099b482e8de6955a4b592e3af516fa50a8414d9c30e5187a039288e839776",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0193_YOSUA06.mp3"
+    },
+    {
+      "chapter": 7,
+      "title": "Yosua 7",
+      "filename": "0194_YOSUA07.mp3",
+      "size_bytes": 15981776,
+      "sha256": "ef6c90b68c1a404a5ef06450deb8923afcaa533d2ba3c90113f965204e4a4b92",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0194_YOSUA07.mp3"
+    },
+    {
+      "chapter": 8,
+      "title": "Yosua 8",
+      "filename": "0195_YOSUA08.mp3",
+      "size_bytes": 17126566,
+      "sha256": "b25d3b957d4291a762741fa76ae94733057e31c59354df91ce092c0c55e113a5",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0195_YOSUA08.mp3"
+    },
+    {
+      "chapter": 9,
+      "title": "Yosua 9",
+      "filename": "0196_YOSUA09.mp3",
+      "size_bytes": 12611980,
+      "sha256": "e2e0fedb1a1cda470f4085e14b374f92f37100883deb11a575e0fc8506fdd629",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0196_YOSUA09.mp3"
+    },
+    {
+      "chapter": 10,
+      "title": "Yosua 10",
+      "filename": "0197_YOSUA10.mp3",
+      "size_bytes": 20162833,
+      "sha256": "09609c0ad8851eda61a99498119a0bc0476f70c53d07c612c75ec7cef7b42503",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0197_YOSUA10.mp3"
+    },
+    {
+      "chapter": 11,
+      "title": "Yosua 11",
+      "filename": "0198_YOSUA11.mp3",
+      "size_bytes": 11849625,
+      "sha256": "225f6b95ed0e8c0ff5e72cfbb849dbae72dd2da342ab9a947d69e9d14dabb042",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0198_YOSUA11.mp3"
+    },
+    {
+      "chapter": 12,
+      "title": "Yosua 12",
+      "filename": "0199_YOSUA12.mp3",
+      "size_bytes": 8964452,
+      "sha256": "724dba1828970533a97d3c70e5744eb2b780d3f3d0cdaa672d8d88dd903949d7",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0199_YOSUA12.mp3"
+    },
+    {
+      "chapter": 13,
+      "title": "Yosua 13",
+      "filename": "0200_YOSUA13.mp3",
+      "size_bytes": 14218199,
+      "sha256": "d508b884e01584b0e4976ef8b45ea9f4934fadcb303753cb6caa9fc58a10b6d2",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0200_YOSUA13.mp3"
+    },
+    {
+      "chapter": 14,
+      "title": "Yosua 14",
+      "filename": "0201_YOSUA14.mp3",
+      "size_bytes": 9963166,
+      "sha256": "f3e98dcc7de442e9e1b1aeb0377c116232d1723cb4ce99f97870e5740c92dd0b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0201_YOSUA14.mp3"
+    },
+    {
+      "chapter": 15,
+      "title": "Yosua 15",
+      "filename": "0202_YOSUA15.mp3",
+      "size_bytes": 16565458,
+      "sha256": "da90212718bec9d6a7bde19a8a8c5762a489559fb8e90eb0e7c6a4e21a6e8e0a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0202_YOSUA15.mp3"
+    },
+    {
+      "chapter": 16,
+      "title": "Yosua 16",
+      "filename": "0203_YOSUA16.mp3",
+      "size_bytes": 6013452,
+      "sha256": "ea78f069b6df07a3baed94e44e7e704f047c623cd8d7486c062d721f971ddc76",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0203_YOSUA16.mp3"
+    },
+    {
+      "chapter": 17,
+      "title": "Yosua 17",
+      "filename": "0204_YOSUA17.mp3",
+      "size_bytes": 11429576,
+      "sha256": "4e7a86792f8f130237942deb246cc80c40c9a8748556706fd3224915ca8b879e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0204_YOSUA17.mp3"
+    },
+    {
+      "chapter": 18,
+      "title": "Yosua 18",
+      "filename": "0205_YOSUA18.mp3",
+      "size_bytes": 12523584,
+      "sha256": "e3c599b7fe32187c42c39d9c8c07f27a5ce92b2527945124f15edce3c1fd125f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0205_YOSUA18.mp3"
+    },
+    {
+      "chapter": 19,
+      "title": "Yosua 19",
+      "filename": "0206_YOSUA19.mp3",
+      "size_bytes": 15796204,
+      "sha256": "711f83b9407cef5a34431cbb60ec6229f2c924cfddb33330ff39afbb9b5c5f7a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0206_YOSUA19.mp3"
+    },
+    {
+      "chapter": 20,
+      "title": "Yosua 20",
+      "filename": "0207_YOSUA20.mp3",
+      "size_bytes": 7287391,
+      "sha256": "c7ce5dbc392e495ca60ceae157ff00b1a9a52110688665e93413b3aec941d255",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0207_YOSUA20.mp3"
+    },
+    {
+      "chapter": 21,
+      "title": "Yosua 21",
+      "filename": "0208_YOSUA21.mp3",
+      "size_bytes": 17469504,
+      "sha256": "c5018bf453906fe164b1164e9274a897c3bd3b368e4e1014c847d347173538db",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0208_YOSUA21.mp3"
+    },
+    {
+      "chapter": 22,
+      "title": "Yosua 22",
+      "filename": "0209_YOSUA22.mp3",
+      "size_bytes": 19575391,
+      "sha256": "0e0a89a9750322424f5753c004c3baa2dc64bc6d2dbb08580f376436b6c02f1b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0209_YOSUA22.mp3"
+    },
+    {
+      "chapter": 23,
+      "title": "Yosua 23",
+      "filename": "0210_YOSUA23.mp3",
+      "size_bytes": 11218297,
+      "sha256": "9ac501cd08423ce66db43a5d5acb9fe687a8b0abf61a2b89adb0f46161919f0c",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0210_YOSUA23.mp3"
+    },
+    {
+      "chapter": 24,
+      "title": "Yosua 24",
+      "filename": "0211_YOSUA24.mp3",
+      "size_bytes": 20232423,
+      "sha256": "435cb7485384b124b266c9223c26b86c6975dd21a84f9a20264b27aa989f3d74",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0211_YOSUA24.mp3"
+    }
+  ],
+  "images": []
+}

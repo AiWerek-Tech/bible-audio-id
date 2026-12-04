@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "MAL",
+    "name": "Maleakhi",
+    "testament": "old",
+    "chapters": 4
+  },
+  "release": {
+    "tag": "old-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Maleakhi 1",
+      "filename": "0926_MALEAKHI1.mp3",
+      "size_bytes": 798720,
+      "sha256": "ccaccf689bd4c367792d4fd9b3371501b269903959a9275089d506cb2f513d3e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0926_MALEAKHI1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "Maleakhi 2",
+      "filename": "0927_MALEAKHI2.mp3",
+      "size_bytes": 737280,
+      "sha256": "1e5a569e159d222a99e98b718480cbe14e2f7216697ec94d99a82ee86837bd29",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0927_MALEAKHI2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "Maleakhi 3",
+      "filename": "0928_MALEAKHI3.MP3",
+      "size_bytes": 798720,
+      "sha256": "4fb0104927b8fe89daaf0eb3a95dad60c6b302d6c59c99e8458508647ac064e2",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0928_MALEAKHI3.MP3"
+    },
+    {
+      "chapter": 4,
+      "title": "Maleakhi 4",
+      "filename": "0929_MALEAKHI4.mp3",
+      "size_bytes": 307200,
+      "sha256": "d7920393a64ed0fba7e3af4c36ab3b15332f0b9dfdfc9c874181cb0abc93f9e1",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0929_MALEAKHI4.mp3"
+    }
+  ],
+  "images": []
+}

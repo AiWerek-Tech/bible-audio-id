@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "1KI",
+    "name": "1 Raja-Raja",
+    "testament": "old",
+    "chapters": 22
+  },
+  "release": {
+    "tag": "old-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "1 Raja-Raja 1",
+      "filename": "0292_1RAJARAJA1.mp3",
+      "size_bytes": 23619359,
+      "sha256": "b9fa1e300b749879ec61a327af479473ce76267ee8e9713bfb87ffdf0aaa7d0b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0292_1RAJARAJA1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "1 Raja-Raja 2",
+      "filename": "0293_1RAJARAJA2.mp3",
+      "size_bytes": 23547888,
+      "sha256": "93a59b10f28a0eb45513e73a4f14d33ea9cc54948193318c7d815111533ac60e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0293_1RAJARAJA2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "1 Raja-Raja 3",
+      "filename": "0294_1RAJARAJA3.mp3",
+      "size_bytes": 13523137,
+      "sha256": "50049405703ee4ec0d61790caddb8906a1fe92c50ffe7d5bcd44446cd87fe6d5",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0294_1RAJARAJA3.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "1 Raja-Raja 4",
+      "filename": "0295_1RAJARAJA4.mp3",
+      "size_bytes": 11792786,
+      "sha256": "5ad26b598d05d85bd821c543676bb333971b533f6554c458badaf134c0812f78",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0295_1RAJARAJA4.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "1 Raja-Raja 5",
+      "filename": "0296_1RAJARAJA5.mp3",
+      "size_bytes": 8804796,
+      "sha256": "b2bf86a97efbdf5b8dfb96adbfa683f3e2de6393ffde13c8a14541f6c51ef90f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0296_1RAJARAJA5.mp3"
+    },
+    {
+      "chapter": 6,
+      "title": "1 Raja-Raja 6",
+      "filename": "0297_1RAJARAJA6.mp3",
+      "size_bytes": 15634667,
+      "sha256": "35e1abcef3396074872616d8483183f75b2d71ba7c1632c138a4aa031561d01f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0297_1RAJARAJA6.mp3"
+    },
+    {
+      "chapter": 7,
+      "title": "1 Raja-Raja 7",
+      "filename": "0298_1RAJARAJA7.mp3",
+      "size_bytes": 22568610,
+      "sha256": "dedcb00b6eaed3250eb9489569e2479ec615397c4ae746e28ee14cf0ff0e211d",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0298_1RAJARAJA7.mp3"
+    },
+    {
+      "chapter": 8,
+      "title": "1 Raja-Raja 8",
+      "filename": "0299_1RAJARAJA8.mp3",
+      "size_bytes": 29174664,
+      "sha256": "25ddbf7790d0f8cc2599bfdfd87badc06870bfca9dd2e912b208bb82c946a3c8",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0299_1RAJARAJA8.mp3"
+    },
+    {
+      "chapter": 9,
+      "title": "1 Raja-Raja 9",
+      "filename": "0300_1RAJARAJA9.mp3",
+      "size_bytes": 13634732,
+      "sha256": "7dc4c68215949564f63f491b1663c65739605b6896aa110adbdab13a61176c1f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0300_1RAJARAJA9.mp3"
+    },
+    {
+      "chapter": 10,
+      "title": "1 Raja-Raja 10",
+      "filename": "0301_1RAJARAJA10.mp3",
+      "size_bytes": 12950744,
+      "sha256": "b0f6804f8ce0d11309763fc898f9c5b7e5e3bc7abf42fe2406e240b1e7671520",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0301_1RAJARAJA10.mp3"
+    },
+    {
+      "chapter": 11,
+      "title": "1 Raja-Raja 11",
+      "filename": "0302_1RAJARAJA11.mp3",
+      "size_bytes": 19048351,
+      "sha256": "6d2ff05c99840c6e769a43770850defd4c64e73b12ac13cade581b14b5610c18",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0302_1RAJARAJA11.mp3"
+    },
+    {
+      "chapter": 12,
+      "title": "1 Raja-Raja 12",
+      "filename": "0303_1RAJARAJA12.mp3",
+      "size_bytes": 14464174,
+      "sha256": "1c612eab36249c4ad35d93b7178ff8088b019279e92105bfa5ecb63f696ba3e7",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0303_1RAJARAJA12.mp3"
+    },
+    {
+      "chapter": 13,
+      "title": "1 Raja-Raja 13",
+      "filename": "0304_1RAJARAJA13.mp3",
+      "size_bytes": 15073559,
+      "sha256": "aca165fdb3f18fea8e9b794764dd4fe00028464f6d810eb139dddfead667090d",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0304_1RAJARAJA13.mp3"
+    },
+    {
+      "chapter": 14,
+      "title": "1 Raja-Raja 14",
+      "filename": "0305_1RAJARAJA14.mp3",
+      "size_bytes": 15864755,
+      "sha256": "f3384e7de86b1802e0237c095f07ff3e41dffa10588d3bfab6fe7343fd36da56",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0305_1RAJARAJA14.mp3"
+    },
+    {
+      "chapter": 15,
+      "title": "1 Raja-Raja 15",
+      "filename": "0306_1RAJARAJA15.mp3",
+      "size_bytes": 14183933,
+      "sha256": "04df9e5058633ef17336cfdad55d8eddda8ccaa08423a0ce518c297404e518c4",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0306_1RAJARAJA15.mp3"
+    },
+    {
+      "chapter": 16,
+      "title": "1 Raja-Raja 16",
+      "filename": "0307_1RAJARAJA16.mp3",
+      "size_bytes": 15402075,
+      "sha256": "4d8335f1e7496a0f4ddb40cc5f81935b1f33e00981a4c88ac895ec163f662e45",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0307_1RAJARAJA16.mp3"
+    },
+    {
+      "chapter": 17,
+      "title": "1 Raja-Raja 17",
+      "filename": "0308_1RAJARAJA17.mp3",
+      "size_bytes": 11506277,
+      "sha256": "c1e4043d152beece75956b2a76f0f2a078af2f7ea3ea2e609ebd2d1b47ea2174",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0308_1RAJARAJA17.mp3"
+    },
+    {
+      "chapter": 18,
+      "title": "1 Raja-Raja 18",
+      "filename": "0309_1RAJARAJA18.mp3",
+      "size_bytes": 20877758,
+      "sha256": "098e200a6b73d629ebc886acbd1aefa32a6a92a7a642588c125d9c838cfed896",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0309_1RAJARAJA18.mp3"
+    },
+    {
+      "chapter": 19,
+      "title": "1 Raja-Raja 19",
+      "filename": "0310_1RAJARAJA19.mp3",
+      "size_bytes": 12168324,
+      "sha256": "2637f344075cb1189e99d4d2d5fe6dcb9ea69a7f6bba6106370f7b1ed59a769b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0310_1RAJARAJA19.mp3"
+    },
+    {
+      "chapter": 20,
+      "title": "1 Raja-Raja 20",
+      "filename": "0311_1RAJARAJA20.mp3",
+      "size_bytes": 20060857,
+      "sha256": "68cd04ff14cd5770c7dd4d26604a8583585be44592ad90fe989dba20002a6c23",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0311_1RAJARAJA20.mp3"
+    },
+    {
+      "chapter": 21,
+      "title": "1 Raja-Raja 21",
+      "filename": "0312_1RAJARAJA21.mp3",
+      "size_bytes": 13761376,
+      "sha256": "97bae1844dbcf15b311cb782e5e437bc424d00297ef2393a0ef5219b8076e618",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0312_1RAJARAJA21.mp3"
+    },
+    {
+      "chapter": 22,
+      "title": "1 Raja-Raja 22",
+      "filename": "0313_1RAJARAJA22.mp3",
+      "size_bytes": 22352318,
+      "sha256": "0c280f63475eb5f4f4332575ee1ac797a2761bd8231d959db9fb99f20f2cb259",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0313_1RAJARAJA22.mp3"
+    }
+  ],
+  "images": []
+}

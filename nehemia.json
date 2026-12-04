@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "NEH",
+    "name": "Nehemia",
+    "testament": "old",
+    "chapters": 13
+  },
+  "release": {
+    "tag": "old-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Nehemia 1",
+      "filename": "0414_NEHEMIA1.mp3",
+      "size_bytes": 6170774,
+      "sha256": "3ba487a868447fa9937674c4f9fdb03c4da81750b2d0bfba94750ba5022c5b52",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0414_NEHEMIA1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "Nehemia 2",
+      "filename": "0415_NEHEMIA2.mp3",
+      "size_bytes": 7733941,
+      "sha256": "6eebe27fb00be55fe6fd84e0ea786c7165e40784447ac669bfbd0b98fbbb9681",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0415_NEHEMIA2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "Nehemia 3",
+      "filename": "0416_NEHEMIA3.mp3",
+      "size_bytes": 10541373,
+      "sha256": "372f4cb1876081862e80471cf737ddaf50b8bfabf826d8eee2377dd518300fc7",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0416_NEHEMIA3.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "Nehemia 4",
+      "filename": "0417_NEHEMIA4.mp3",
+      "size_bytes": 7434682,
+      "sha256": "382495f55a7ba8ebbb92e68263d7ead28614ca00e578726e26984531a6c580ca",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0417_NEHEMIA4.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "Nehemia 5",
+      "filename": "0418_NEHEMIA5.mp3",
+      "size_bytes": 7388707,
+      "sha256": "35eecdf664176d3f8a532e0c260330150aaa554ecf5b62943d04a21d608276f3",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0418_NEHEMIA5.mp3"
+    },
+    {
+      "chapter": 6,
+      "title": "Nehemia 6",
+      "filename": "0419_NEHEMIA6.mp3",
+      "size_bytes": 6791861,
+      "sha256": "e8bc18169b64db07f20379fbdc4496142d009648109a59c9d746d59e2c4aa2a6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0419_NEHEMIA6.mp3"
+    },
+    {
+      "chapter": 7,
+      "title": "Nehemia 7",
+      "filename": "0420_NEHEMIA7.mp3",
+      "size_bytes": 13296560,
+      "sha256": "ab6a409e017158039ebb7ddcc014839db0707f70d8087907367b36c17980bf05",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0420_NEHEMIA7.mp3"
+    },
+    {
+      "chapter": 8,
+      "title": "Nehemia 8",
+      "filename": "0421_NEHEMIA8.mp3",
+      "size_bytes": 8073324,
+      "sha256": "b766b9764ff584b7e2760c1946dcc1eaa97a933d3d8b895453f789ccb686a74e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0421_NEHEMIA8.mp3"
+    },
+    {
+      "chapter": 9,
+      "title": "Nehemia 9",
+      "filename": "0422_NEHEMIA9.mp3",
+      "size_bytes": 17252126,
+      "sha256": "a62b64f4780848f36434b5732ee6a1a1df3a0b68e564e258b410b6a53591db01",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0422_NEHEMIA9.mp3"
+    },
+    {
+      "chapter": 10,
+      "title": "Nehemia 10",
+      "filename": "0423_NEHEMIA10.mp3",
+      "size_bytes": 9435453,
+      "sha256": "dc9cbd723f4feffe407bb2b0e2d3fef8464bd25815524ef98990560364daadea",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0423_NEHEMIA10.mp3"
+    },
+    {
+      "chapter": 11,
+      "title": "Nehemia 11",
+      "filename": "0424_NEHEMIA12.mp3",
+      "size_bytes": 8871626,
+      "sha256": "49bb39b37a6ba375405fac958b646c2ec66dd4287c1b2874473fe80c7049c358",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0424_NEHEMIA12.mp3",
+      "filename_note": "Nama sumber berakhiran pasal 12; nomor track berurutan menunjukkan pasal 11."
+    },
+    {
+      "chapter": 12,
+      "title": "Nehemia 12",
+      "filename": "0425_NEHEMIA12.mp3",
+      "size_bytes": 11943208,
+      "sha256": "7ba9a614eaaca3ed44869f7105055dad636fca6c5dfed556b35de89f11d14ca6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0425_NEHEMIA12.mp3"
+    },
+    {
+      "chapter": 13,
+      "title": "Nehemia 13",
+      "filename": "0426_NEHEMIA13.mp3",
+      "size_bytes": 11182522,
+      "sha256": "19e18434801b401a89bff3a40c5fd63ea0394f34c98d63f10670ef53efb9cb8f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0426_NEHEMIA13.mp3"
+    }
+  ],
+  "images": []
+}

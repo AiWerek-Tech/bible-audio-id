@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "DAN",
+    "name": "Daniel",
+    "testament": "old",
+    "chapters": 12
+  },
+  "release": {
+    "tag": "old-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Daniel 1",
+      "filename": "0851_DANIEL1.mp3",
+      "size_bytes": 614400,
+      "sha256": "e7a9d041d60d35838908ed57f9719cc0f87b6a839c993e251c1af12b05f8ee97",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0851_DANIEL1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "Daniel 2",
+      "filename": "0852_DANIEL2.mp3",
+      "size_bytes": 1413120,
+      "sha256": "30741b36a9e4ef80bbfaf572061722a093e2fb084de94aea0568d79241c7a4f6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0852_DANIEL2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "Daniel 3",
+      "filename": "0853_DANIEL3.mp3",
+      "size_bytes": 921600,
+      "sha256": "286f6ae02023f1bace60f19024b23c6c2aa8fcd617bb4589ab0494c39944a837",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0853_DANIEL3.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "Daniel 4",
+      "filename": "0854_DANIEL4.mp3",
+      "size_bytes": 1167360,
+      "sha256": "4efdbad7d447be24b2ce4880a5cfe3b44f2b715c6b1b6545191b4c60cd2af620",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0854_DANIEL4.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "Daniel 5",
+      "filename": "0855_DANIEL5.mp3",
+      "size_bytes": 1044480,
+      "sha256": "00f2978b2434565c4e29d0c2875f6c5e3374bc70a1c2d5bf8845fc883fa9597a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0855_DANIEL5.mp3"
+    },
+    {
+      "chapter": 6,
+      "title": "Daniel 6",
+      "filename": "0856_DANIEL6.mp3",
+      "size_bytes": 921600,
+      "sha256": "e23b1210db7ca6f6b4c6bf963912bcfcb38c13522f7803f604492a689790aeb2",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0856_DANIEL6.mp3"
+    },
+    {
+      "chapter": 7,
+      "title": "Daniel 7",
+      "filename": "0857_DANIEL7.mp3",
+      "size_bytes": 1044480,
+      "sha256": "1fce78fa811c546268b8ec047d6f74768bf63141a47b3118ce86310ac4c9598d",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0857_DANIEL7.mp3"
+    },
+    {
+      "chapter": 8,
+      "title": "Daniel 8",
+      "filename": "0858_DANIEL8.mp3",
+      "size_bytes": 983040,
+      "sha256": "ea4fea197964f58a45e7de1fc99ad7d2df2629ea26b8e48804971a3b6ffc1f59",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0858_DANIEL8.mp3"
+    },
+    {
+      "chapter": 9,
+      "title": "Daniel 9",
+      "filename": "0859_DANIEL9.mp3",
+      "size_bytes": 1228800,
+      "sha256": "7691c3bb0bb2f538090f3dfc3a11f8f39c75fd441e9a0ecf6bb3176258024db6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0859_DANIEL9.mp3"
+    },
+    {
+      "chapter": 10,
+      "title": "Daniel 10",
+      "filename": "0860_DANIEL10.mp3",
+      "size_bytes": 737280,
+      "sha256": "7a3745cac74b12db2eaf047de0e520bda92b4d9f10c6404b284fcd158b5dfb04",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0860_DANIEL10.mp3"
+    },
+    {
+      "chapter": 11,
+      "title": "Daniel 11",
+      "filename": "0861_DANIEL11.mp3",
+      "size_bytes": 1505510,
+      "sha256": "0576b80182c8a3f436ad2f4d3b9aafb297b0b40399b669dcb9534f76690382c1",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0861_DANIEL11.mp3"
+    },
+    {
+      "chapter": 12,
+      "title": "Daniel 12",
+      "filename": "0862_DANIEL12.mp3",
+      "size_bytes": 491520,
+      "sha256": "b9f125b6d6dd633a6f124550301e647a8fb6f43d19054d46e335a68034092576",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0862_DANIEL12.mp3"
+    }
+  ],
+  "images": []
+}

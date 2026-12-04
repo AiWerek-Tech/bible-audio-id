@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "HAB",
+    "name": "Habakuk",
+    "testament": "old",
+    "chapters": 3
+  },
+  "release": {
+    "tag": "old-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Habakuk 1",
+      "filename": "0904_HABAKUK1.mp3",
+      "size_bytes": 614400,
+      "sha256": "16b0b20b94ec533923e8b14b97d205958a688e2057af508a4c3a0b9e6626887b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0904_HABAKUK1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "Habakuk 2",
+      "filename": "0905_HABAKUK2.mp3",
+      "size_bytes": 675840,
+      "sha256": "52d25732285acb118c3b5bb07beba54feb3a783df56491aaa48d10f73187782e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0905_HABAKUK2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "Habakuk 3",
+      "filename": "0906_HABAKUK3.mp3",
+      "size_bytes": 675840,
+      "sha256": "a155120e051907ce4518299848399bc97d942a65e62dee421dd6cdc1c0d36f66",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0906_HABAKUK3.mp3"
+    }
+  ],
+  "images": []
+}

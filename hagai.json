@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "HAG",
+    "name": "Hagai",
+    "testament": "old",
+    "chapters": 2
+  },
+  "release": {
+    "tag": "old-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Hagai 1",
+      "filename": "0910_HAGAI1.mp3",
+      "size_bytes": 552960,
+      "sha256": "d6c5be7080aa527dedda1df8869bf85f2c5254eae416cfd4a97a88896acfce17",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0910_HAGAI1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "Hagai 2",
+      "filename": "0911_HAGAI2.mp3",
+      "size_bytes": 737280,
+      "sha256": "f7a2816eb562b4266121116f40da2280e4f141522839b5505264851d402e72c8",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0911_HAGAI2.mp3"
+    }
+  ],
+  "images": []
+}

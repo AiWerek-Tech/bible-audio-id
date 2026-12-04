@@ -1,0 +1,433 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "JER",
+    "name": "Yeremia",
+    "testament": "old",
+    "chapters": 52
+  },
+  "release": {
+    "tag": "old-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Yeremia 1",
+      "filename": "0746_YEREMIA1.mp3",
+      "size_bytes": 737280,
+      "sha256": "308dc70323f9fb89a9fe4c0551fe0198bb44c571e0cf324f3a51dae36e674679",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0746_YEREMIA1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "Yeremia 2",
+      "filename": "0747_YEREMIA2.mp3",
+      "size_bytes": 1167360,
+      "sha256": "996df80ae90adbb564453721b17c5c3a6ac6be85e90bd4d2dc3dd7ff82c876f3",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0747_YEREMIA2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "Yeremia 3",
+      "filename": "0748_YEREMIA3.mp3",
+      "size_bytes": 983040,
+      "sha256": "e84e46b3338a06344fe460e37731196dc5a5b0c275d51c1539b49dc69ece4cbb",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0748_YEREMIA3.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "Yeremia 4",
+      "filename": "0749_YEREMIA4.mp3",
+      "size_bytes": 983040,
+      "sha256": "144d175a17a6f53c32b9a5e9b2580a6e927c7c555b402f1f2fda517db45895fb",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0749_YEREMIA4.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "Yeremia 5",
+      "filename": "0750_YEREMIA5.mp3",
+      "size_bytes": 983040,
+      "sha256": "a9ee587be38fbc01084270d65a0de4e44d3f7502c2793ec45fd51058a1d0b40c",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0750_YEREMIA5.mp3"
+    },
+    {
+      "chapter": 6,
+      "title": "Yeremia 6",
+      "filename": "0751_YEREMIA6.mp3",
+      "size_bytes": 990467,
+      "sha256": "2a07f2eb2973c11b9db36ffbf4311c9833db6975b80bc774b6f6ab4a9928f17d",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0751_YEREMIA6.mp3"
+    },
+    {
+      "chapter": 7,
+      "title": "Yeremia 7",
+      "filename": "0752_YEREMIA7.mp3",
+      "size_bytes": 1044480,
+      "sha256": "362c0d8e338a5ddac4a3cc9b130817c313bd197a3a1e2b57777451cf88f16e38",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0752_YEREMIA7.mp3"
+    },
+    {
+      "chapter": 8,
+      "title": "Yeremia 8",
+      "filename": "0753_YEREMIA8.mp3",
+      "size_bytes": 798720,
+      "sha256": "f871f68591f36186f2f2722a934ce78e2785071d4137f03bddc2efa24f322ee9",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0753_YEREMIA8.mp3"
+    },
+    {
+      "chapter": 9,
+      "title": "Yeremia 9",
+      "filename": "0754_YEREMIA9.mp3",
+      "size_bytes": 983040,
+      "sha256": "260548fa0e83e6b8deda6a2c4aa5269dd6bac6bd1a3584893164bebbbf41958a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0754_YEREMIA9.mp3"
+    },
+    {
+      "chapter": 10,
+      "title": "Yeremia 10",
+      "filename": "0755_YEREMIA10.mp3",
+      "size_bytes": 737280,
+      "sha256": "66d6c2b3deb03893b81d6fee2fc79b119d38fc7f4e18f24ce959f7e03a0a1732",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0755_YEREMIA10.mp3"
+    },
+    {
+      "chapter": 11,
+      "title": "Yeremia 11",
+      "filename": "0756_YEREMIA11.mp3",
+      "size_bytes": 798720,
+      "sha256": "bf4a2cd50359b3992cd227a5470d45d9374ade3a720b7be6fd5f54dc8bc5b556",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0756_YEREMIA11.mp3"
+    },
+    {
+      "chapter": 12,
+      "title": "Yeremia 12",
+      "filename": "0757_YEREMIA12.mp3",
+      "size_bytes": 675840,
+      "sha256": "a700b2bc063a8335c35dd6c1ca9427cfeb7f2512125f0be850a26039a3641e7f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0757_YEREMIA12.mp3"
+    },
+    {
+      "chapter": 13,
+      "title": "Yeremia 13",
+      "filename": "0758_YEREMIA13.mp3",
+      "size_bytes": 860160,
+      "sha256": "9ccf8ecc3b9227218b4187d293aefa381330bf7e9639b4ac2f04489801a084c7",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0758_YEREMIA13.mp3"
+    },
+    {
+      "chapter": 14,
+      "title": "Yeremia 14",
+      "filename": "0759_YEREMIA14.mp3",
+      "size_bytes": 860160,
+      "sha256": "caa4b07ba03894ac5f63ded9f182144cf0a0cd9abf035d2ff536e322f7a9845a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0759_YEREMIA14.mp3"
+    },
+    {
+      "chapter": 15,
+      "title": "Yeremia 15",
+      "filename": "0760_YEREMIA15.mp3",
+      "size_bytes": 798720,
+      "sha256": "edccab92f0fee3c97d97da875f408fb62f133ecff8c3dcff07ffc246ddccd9ad",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0760_YEREMIA15.mp3"
+    },
+    {
+      "chapter": 16,
+      "title": "Yeremia 16",
+      "filename": "0761_YEREMIA16.mp3",
+      "size_bytes": 798720,
+      "sha256": "acc06cb5d8664150ddf12a0482f894d2de158655e4dd7c9c48ebb6fe63e1e284",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0761_YEREMIA16.mp3"
+    },
+    {
+      "chapter": 17,
+      "title": "Yeremia 17",
+      "filename": "0762_YEREMIA17.mp3",
+      "size_bytes": 921600,
+      "sha256": "a2647882c60e74dead529639dbfd23f726526d613c391a259c8a7237313e85d4",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0762_YEREMIA17.mp3"
+    },
+    {
+      "chapter": 18,
+      "title": "Yeremia 18",
+      "filename": "0763_YEREMIA18.mp3",
+      "size_bytes": 798720,
+      "sha256": "92f60a9214dcb93465f6192ec810afb9cc69aad5400b0752328cfcaaf01e2a60",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0763_YEREMIA18.mp3"
+    },
+    {
+      "chapter": 19,
+      "title": "Yeremia 19",
+      "filename": "0764_YEREMIA19.mp3",
+      "size_bytes": 614400,
+      "sha256": "dd25d9158631613010847e55c204f18470fcfb9effb926721961bb8ef361cc43",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0764_YEREMIA19.mp3"
+    },
+    {
+      "chapter": 20,
+      "title": "Yeremia 20",
+      "filename": "0765_YEREMIA20.mp3",
+      "size_bytes": 737280,
+      "sha256": "cce6d943bf2ba96da918dbf490f44be4e0117ebabf5b7072fd23808236dcc444",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0765_YEREMIA20.mp3"
+    },
+    {
+      "chapter": 21,
+      "title": "Yeremia 21",
+      "filename": "0766_YEREMIA21.mp3",
+      "size_bytes": 552960,
+      "sha256": "b37b2e6f7f0732b8ce6edf6f2bd1ac685213cadc9543d285102c7bc3cd2f84e6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0766_YEREMIA21.mp3"
+    },
+    {
+      "chapter": 22,
+      "title": "Yeremia 22",
+      "filename": "0767_YEREMIA22.mp3",
+      "size_bytes": 996613,
+      "sha256": "272292927a76f23137e3f2d152a57e4940d7fc8c6c9f12fc7c03d8e9ba38ff74",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0767_YEREMIA22.mp3"
+    },
+    {
+      "chapter": 23,
+      "title": "Yeremia 23",
+      "filename": "0768_YEREMIA23.mp3",
+      "size_bytes": 1351680,
+      "sha256": "b90ee6b459ea645fdfd5300da8e4996428415b8576329f9a1f7e3ebf362a5ad9",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0768_YEREMIA23.mp3"
+    },
+    {
+      "chapter": 24,
+      "title": "Yeremia 24",
+      "filename": "0769_YEREMIA24.mp3",
+      "size_bytes": 430080,
+      "sha256": "1f9757d2fdb6fc9fb6a91dd8a02819abc33d182347d1f64f5c2d1e12ed19143a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0769_YEREMIA24.mp3"
+    },
+    {
+      "chapter": 25,
+      "title": "Yeremia 25",
+      "filename": "0770_YEREMIA25.mp3",
+      "size_bytes": 1228800,
+      "sha256": "d140b8bdb1c8949a203aa8e20d0958368a4683c7652de06b1beddb105df6e4cc",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0770_YEREMIA25.mp3"
+    },
+    {
+      "chapter": 26,
+      "title": "Yeremia 26",
+      "filename": "0771_YEREMIA26.mp3",
+      "size_bytes": 798720,
+      "sha256": "2ee7442996b9bb2b6e7eae211d792926af7d4c32a4227384330dbbe4523c1dc4",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0771_YEREMIA26.mp3"
+    },
+    {
+      "chapter": 27,
+      "title": "Yeremia 27",
+      "filename": "0772_YEREMIA27.mp3",
+      "size_bytes": 737280,
+      "sha256": "ad20ce6f3670b1af9f73ecf05d6140404a875bb616b1ce80faab2d1a2ebc0f64",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0772_YEREMIA27.mp3"
+    },
+    {
+      "chapter": 28,
+      "title": "Yeremia 28",
+      "filename": "0773_YEREMIA28.mp3",
+      "size_bytes": 552960,
+      "sha256": "eed007f08fd9c2c039b3d5092cfbb44b867e6920f3853e05a04cdaa9515c4eb6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0773_YEREMIA28.mp3"
+    },
+    {
+      "chapter": 29,
+      "title": "Yeremia 29",
+      "filename": "0774_YEREMIA29.mp3",
+      "size_bytes": 1105920,
+      "sha256": "899c06c0ceb812bd7fd8de08c909438942ef6522682dc262d12963f46d1eb1ed",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0774_YEREMIA29.mp3"
+    },
+    {
+      "chapter": 30,
+      "title": "Yeremia 30",
+      "filename": "0775_YEREMIA30.mp3",
+      "size_bytes": 798720,
+      "sha256": "0f50883c2f5b6f30b410fe94dfbdb502ddf58fb2835e55eecb011be93040f11a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0775_YEREMIA30.mp3"
+    },
+    {
+      "chapter": 31,
+      "title": "Yeremia 31",
+      "filename": "0776_YEREMIA31.mp3",
+      "size_bytes": 1290240,
+      "sha256": "64a6414bce07236bacea463b24c7c8ab97b52154a7edc5580043689032f1f429",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0776_YEREMIA31.mp3"
+    },
+    {
+      "chapter": 32,
+      "title": "Yeremia 32",
+      "filename": "0777_YEREMIA32.mp3",
+      "size_bytes": 1413120,
+      "sha256": "ba089b43cbbb43f0896f8e037e7e2bd9fe4081895377c2386a3f7ad513cb4017",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0777_YEREMIA32.mp3"
+    },
+    {
+      "chapter": 33,
+      "title": "Yeremia 33",
+      "filename": "0778_YEREMIA33.mp3",
+      "size_bytes": 897797,
+      "sha256": "e73a6179faee6c9cd123c72fd89194195429b5f10f5109541e3d3ad43d1584b1",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0778_YEREMIA33.mp3"
+    },
+    {
+      "chapter": 34,
+      "title": "Yeremia 34",
+      "filename": "0779_YEREMIA34.mp3",
+      "size_bytes": 921600,
+      "sha256": "fd7d560db5e50c49cdd3aa10ee88fb260cf22e13232a15893c6def3dbf068fde",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0779_YEREMIA34.mp3"
+    },
+    {
+      "chapter": 35,
+      "title": "Yeremia 35",
+      "filename": "0780_YEREMIA35.mp3",
+      "size_bytes": 675840,
+      "sha256": "8fa5b1f6a9c4c226f9884bad063feed3248c2a7d9405eeb6ee7b18086dbe97d4",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0780_YEREMIA35.mp3"
+    },
+    {
+      "chapter": 36,
+      "title": "Yeremia 36",
+      "filename": "0781_YEREMIA36.mp3",
+      "size_bytes": 983040,
+      "sha256": "81dcc1cbf2c21db7a7d79e32ed8584c6c511b4f457aef540a74572cabfe05649",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0781_YEREMIA36.mp3"
+    },
+    {
+      "chapter": 37,
+      "title": "Yeremia 37",
+      "filename": "0782_YEREMIA37.mp3",
+      "size_bytes": 675840,
+      "sha256": "48825c7dfe421db1c52b6a4ef73fdd21f0a268523258a1f3ff75ea726bb75f85",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0782_YEREMIA37.mp3"
+    },
+    {
+      "chapter": 38,
+      "title": "Yeremia 38",
+      "filename": "0783_YEREMIA38.mp3",
+      "size_bytes": 860160,
+      "sha256": "0c95d883910ed1006cfb708fa03bd4cb6af389c841f7aec49d2f2a05cd0fb604",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0783_YEREMIA38.mp3"
+    },
+    {
+      "chapter": 39,
+      "title": "Yeremia 39",
+      "filename": "0784_YEREMIA39.mp3",
+      "size_bytes": 614400,
+      "sha256": "428ef9b4976aa552b8ff88361652a8aee03c8106c9711aa2855b17c54cdc391d",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0784_YEREMIA39.mp3"
+    },
+    {
+      "chapter": 40,
+      "title": "Yeremia 40",
+      "filename": "0785_YEREMIA40.mp3",
+      "size_bytes": 614400,
+      "sha256": "c28d149e66150c3a86cbfe65d9ee7834d3be4bf939e72008d6a1516c2483ba5f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0785_YEREMIA40.mp3"
+    },
+    {
+      "chapter": 41,
+      "title": "Yeremia 41",
+      "filename": "0786_YEREMIA41.mp3",
+      "size_bytes": 675840,
+      "sha256": "309b40931a169737bac8be752f8b9051fa46d41832c13bb1e39e23864d0a0cac",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0786_YEREMIA41.mp3"
+    },
+    {
+      "chapter": 42,
+      "title": "Yeremia 42",
+      "filename": "0787_YEREMIA42.mp3",
+      "size_bytes": 737280,
+      "sha256": "24d9871de0cbb9fd5b4bc739e13dcbf4dd162b9d54cf5cfcb22e52e1207fa820",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0787_YEREMIA42.mp3"
+    },
+    {
+      "chapter": 43,
+      "title": "Yeremia 43",
+      "filename": "0788_YEREMIA43.mp3",
+      "size_bytes": 491520,
+      "sha256": "e54bfb0340136788ecb9ae22d2dd1a1220b91f4beec6b610cebe619a0c00760c",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0788_YEREMIA43.mp3"
+    },
+    {
+      "chapter": 44,
+      "title": "Yeremia 44",
+      "filename": "0789_YEREMIA44.mp3",
+      "size_bytes": 1105920,
+      "sha256": "ee342b145f7aa387531db6d3762dbef18ed91730ae0523004fcd7b50f9c1939c",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0789_YEREMIA44.mp3"
+    },
+    {
+      "chapter": 45,
+      "title": "Yeremia 45",
+      "filename": "0790_YEREMIA45.mp3",
+      "size_bytes": 245760,
+      "sha256": "3e4506679992373c58d43eb372a126240a64b15a7089765260f01a0ffc140659",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0790_YEREMIA45.mp3"
+    },
+    {
+      "chapter": 46,
+      "title": "Yeremia 46",
+      "filename": "0791_YEREMIA46.mp3",
+      "size_bytes": 860160,
+      "sha256": "7fdecb38c86fe5a10efeeab14087437fcbed989c8dfc8bd88575a835c4f729c6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0791_YEREMIA46.mp3"
+    },
+    {
+      "chapter": 47,
+      "title": "Yeremia 47",
+      "filename": "0792_YEREMIA47.mp3",
+      "size_bytes": 288645,
+      "sha256": "4365cc7973b3af84935b815a76eea81604ced0fecfbbff3bd821860163115a35",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0792_YEREMIA47.mp3"
+    },
+    {
+      "chapter": 48,
+      "title": "Yeremia 48",
+      "filename": "0793_YEREMIA48.mp3",
+      "size_bytes": 1228800,
+      "sha256": "bf65166c70976a94806be3e424e943209f2d18824ebbe1df26c9202f98f1c961",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0793_YEREMIA48.mp3"
+    },
+    {
+      "chapter": 49,
+      "title": "Yeremia 49",
+      "filename": "0794_YEREMIA49.mp3",
+      "size_bytes": 1315205,
+      "sha256": "ecea001e867a867b5df1ea74d41833ab21ec19a9874df68755c960554b90da80",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0794_YEREMIA49.mp3"
+    },
+    {
+      "chapter": 50,
+      "title": "Yeremia 50",
+      "filename": "0795_YEREMIA50.mp3",
+      "size_bytes": 1536000,
+      "sha256": "b32ad526ed153765e4e8cb1c4e1852ae6c2aaaae42dc21fccfdc75bcd3a4952a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0795_YEREMIA50.mp3"
+    },
+    {
+      "chapter": 51,
+      "title": "Yeremia 51",
+      "filename": "0796_YEREMIA51.mp3",
+      "size_bytes": 1904640,
+      "sha256": "be5c6b0973b14f666e25cdcc1ae84fc7d354502d12ea62202a169ba5ced20ada",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0796_YEREMIA51.mp3"
+    },
+    {
+      "chapter": 52,
+      "title": "Yeremia 52",
+      "filename": "0797_YEREMIA52.mp3",
+      "size_bytes": 1044480,
+      "sha256": "c7e4a4c98906f04b68ff423a5b961ff174af3b6718944cf83e02a80544198b32",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0797_YEREMIA52.mp3"
+    }
+  ],
+  "images": []
+}

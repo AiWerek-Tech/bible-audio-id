@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "HOS",
+    "name": "Hosea",
+    "testament": "old",
+    "chapters": 14
+  },
+  "release": {
+    "tag": "old-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Hosea 1",
+      "filename": "0863_HOSEA1.mp3",
+      "size_bytes": 548798,
+      "sha256": "663d13e2a2eff5fe08c6ed16386e7646a816dc4c7167b1810aad543f7d9d3d91",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0863_HOSEA1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "Hosea 2",
+      "filename": "0864_HOSEA2.mp3",
+      "size_bytes": 737280,
+      "sha256": "b9acbd722218538b98d2510e1cf8d7b77b027095bb08406a45c6ed3f531cb52a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0864_HOSEA2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "Hosea 3",
+      "filename": "0865_HOSEA3.mp3",
+      "size_bytes": 245760,
+      "sha256": "d683db6d3add10facf2a4340c7b6701379b4c2daa44d786929a863487c3aa30b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0865_HOSEA3.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "Hosea 4",
+      "filename": "0866_HOSEA4.mp3",
+      "size_bytes": 626433,
+      "sha256": "0650e4caddc06c96ac0c2e33e54853e202c45eed5d76e992b63f4e5bc0b78357",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0866_HOSEA4.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "Hosea 5",
+      "filename": "0867_HOSEA1.mp3",
+      "size_bytes": 491520,
+      "sha256": "566f68d3a994d539a97fa6e84b8569bf0f53e7d0b94bb11c306b55cf36031359",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0867_HOSEA1.mp3",
+      "filename_note": "Nama sumber berakhiran pasal 1; nomor track berurutan menunjukkan pasal 5."
+    },
+    {
+      "chapter": 6,
+      "title": "Hosea 6",
+      "filename": "0868_HOSEA6.mp3",
+      "size_bytes": 369493,
+      "sha256": "ec38a25c6e6d9b8999b472f5d61cd75c531e14ea591031e1d52c3fb1d8b2536d",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0868_HOSEA6.mp3"
+    },
+    {
+      "chapter": 7,
+      "title": "Hosea 7",
+      "filename": "0869_HOSEA7.mp3",
+      "size_bytes": 491520,
+      "sha256": "bc485fc9ec0eb99789de863152ee4a932cb8629c32e5d57d97f648917641a729",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0869_HOSEA7.mp3"
+    },
+    {
+      "chapter": 8,
+      "title": "Hosea 8",
+      "filename": "0870_HOSEA8.mp3",
+      "size_bytes": 450159,
+      "sha256": "3b5b987eecb8d1d32c218381e368c275bdb583eb317bb45d54676c874dc77da1",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0870_HOSEA8.mp3"
+    },
+    {
+      "chapter": 9,
+      "title": "Hosea 9",
+      "filename": "0871_HOSEA9.mp3",
+      "size_bytes": 614400,
+      "sha256": "746ab5fa142aa680abf7108b8cb12785c28bd6f8f6c1a95049d3394563e9abfe",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0871_HOSEA9.mp3"
+    },
+    {
+      "chapter": 10,
+      "title": "Hosea 10",
+      "filename": "0872_HOSEA10.mp3",
+      "size_bytes": 552960,
+      "sha256": "5c88167b493f0ae943ba48e4cdd8ec212c2574f786c294690a5b1127a9d5d5a8",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0872_HOSEA10.mp3"
+    },
+    {
+      "chapter": 11,
+      "title": "Hosea 11",
+      "filename": "0873_HOSEA11.mp3",
+      "size_bytes": 368640,
+      "sha256": "f17a5b41e4c270888960434fc96b1bc8ffbd491178b6f2ce5382ca30df898dbb",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0873_HOSEA11.mp3"
+    },
+    {
+      "chapter": 12,
+      "title": "Hosea 12",
+      "filename": "0874_HOSEA12.mp3",
+      "size_bytes": 483598,
+      "sha256": "ec84aa00c0a1953ef57578cb82cc19aaa1422c1973d0479c6d18fba37ad26a24",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0874_HOSEA12.mp3"
+    },
+    {
+      "chapter": 13,
+      "title": "Hosea 13",
+      "filename": "0875_HOSEA13.mp3",
+      "size_bytes": 491520,
+      "sha256": "1e6e10308bf31820ab8a6468c5e04cbab1f41ba980f87b4e2b51deff408a3959",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0875_HOSEA13.mp3"
+    },
+    {
+      "chapter": 14,
+      "title": "Hosea 14",
+      "filename": "0876_HOSEA14.mp3",
+      "size_bytes": 430080,
+      "sha256": "4f8beaeb6772c99ccb4731fb121ce8cf40f66d3fd572e31b3fb2cabb7d454419",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0876_HOSEA14.mp3"
+    }
+  ],
+  "images": []
+}

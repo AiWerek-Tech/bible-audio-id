@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "2SA",
+    "name": "2 Samuel",
+    "testament": "old",
+    "chapters": 24
+  },
+  "release": {
+    "tag": "old-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "2 Samuel 1",
+      "filename": "0268_2SAMUEL1.mp3",
+      "size_bytes": 20073988,
+      "sha256": "32bff78854a1297a063b6c246b09996df62760b114e26b68488c19ac4ef88267",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0268_2SAMUEL1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "2 Samuel 2",
+      "filename": "0269_2SAMUEL2.mp3",
+      "size_bytes": 15427745,
+      "sha256": "41ab6b829071ed7129475e73053fee84a4a16fe5f421cbb94d2b9457c45a8441",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0269_2SAMUEL2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "2 Samuel 3",
+      "filename": "0270_2SAMUEL3.mp3",
+      "size_bytes": 20073988,
+      "sha256": "6b2b7881a586d0eed956938b319652e7ff47e335f858661600599b6c14f71f07",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0270_2SAMUEL3.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "2 Samuel 4",
+      "filename": "0271_2SAMUEL4.mp3",
+      "size_bytes": 9893756,
+      "sha256": "5c5a40a4d09488236694b64469da2fc3829a419bc619680f01036f76a473ae8e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0271_2SAMUEL4.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "2 Samuel 5",
+      "filename": "0272_2SAMUEL5.mp3",
+      "size_bytes": 13064813,
+      "sha256": "43223e37eb34531a042fefbcc56a2066e76e751d09e0ffc6c7d5c1ca160bfb13",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0272_2SAMUEL5.mp3"
+    },
+    {
+      "chapter": 6,
+      "title": "2 Samuel 6",
+      "filename": "0273_2SAMUEL6.mp3",
+      "size_bytes": 13018419,
+      "sha256": "66d70ba389a3f585beaa6faf1a291bb85acfb326cc2da070613d022eb7111b3e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0273_2SAMUEL6.mp3"
+    },
+    {
+      "chapter": 7,
+      "title": "2 Samuel 7",
+      "filename": "0274_2SAMUEL7.mp3",
+      "size_bytes": 16958103,
+      "sha256": "f5ab2e3f4a0722f7e29903747d16942598ecc1f8b8affd7aa8ebdc7add4b370f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0274_2SAMUEL7.mp3"
+    },
+    {
+      "chapter": 8,
+      "title": "2 Samuel 8",
+      "filename": "0275_2SAMUEL8.mp3",
+      "size_bytes": 10861750,
+      "sha256": "7313daf93220060b7142b4c4274ea3861389a075eb8cd2f98381a25632e3b916",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0275_2SAMUEL8.mp3"
+    },
+    {
+      "chapter": 9,
+      "title": "2 Samuel 9",
+      "filename": "0276_2SAMUEL9.mp3",
+      "size_bytes": 9176539,
+      "sha256": "3ea2ace93c9e3c66eec93a7d692f2e2a694e3edf313eee224ef51ab7433fbafa",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0276_2SAMUEL9.mp3"
+    },
+    {
+      "chapter": 10,
+      "title": "2 Samuel 10",
+      "filename": "0277_2SAMUEL10.mp3",
+      "size_bytes": 12614673,
+      "sha256": "d22f0f609ff517ee33ce74b81fb2faa982899fa0af4294e9fcc6159815f8c93a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0277_2SAMUEL10.mp3"
+    },
+    {
+      "chapter": 11,
+      "title": "2 Samuel 11",
+      "filename": "0278_2SAMUEL11.mp3",
+      "size_bytes": 14097383,
+      "sha256": "a98ac98ca0ccf7f03633af2fc6d679adfb512f65bbd5af765e5809e0564c0fc6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0278_2SAMUEL11.mp3"
+    },
+    {
+      "chapter": 12,
+      "title": "2 Samuel 12",
+      "filename": "0279_2SAMUEL12.mp3",
+      "size_bytes": 17857762,
+      "sha256": "ffa37ac53068499de0b774d78b0bd9a836f0ae00b15288d7ec51c3abac5ac1f3",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0279_2SAMUEL12.mp3"
+    },
+    {
+      "chapter": 13,
+      "title": "2 Samuel 13",
+      "filename": "0280_2SAMUEL13.mp3",
+      "size_bytes": 19710993,
+      "sha256": "82ac619dcc838fb30e53948292f4f7223aa6839224fea11495b5f58dc6eb977e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0280_2SAMUEL13.mp3"
+    },
+    {
+      "chapter": 14,
+      "title": "2 Samuel 14",
+      "filename": "0281_2SAMUEL14.mp3",
+      "size_bytes": 19296586,
+      "sha256": "817c96da4635d4cc2946d7fb430f458cdae4f69f35856d6fe0a2d25114abeeb8",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0281_2SAMUEL14.mp3"
+    },
+    {
+      "chapter": 15,
+      "title": "2 Samuel 15",
+      "filename": "0282_2SAMUEL15.mp3",
+      "size_bytes": 19105370,
+      "sha256": "f0ba29712a998537895f70d93f26751551861f6a6d12bdfdb81d7b46c5ea23f5",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0282_2SAMUEL15.mp3"
+    },
+    {
+      "chapter": 16,
+      "title": "2 Samuel 16",
+      "filename": "0283_2SAMUEL16.mp3",
+      "size_bytes": 13543796,
+      "sha256": "6ceb111877d965fc47fcc580da1d1d7d1310326bdb9e51e77d55358dc250ba30",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0283_2SAMUEL16.mp3"
+    },
+    {
+      "chapter": 17,
+      "title": "2 Samuel 17",
+      "filename": "0284_2SAMUEL17.mp3",
+      "size_bytes": 17156844,
+      "sha256": "0a96d4372b718be95b9253564411321d3dc738997f4500332f73b92fb91b5ee2",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0284_2SAMUEL17.mp3"
+    },
+    {
+      "chapter": 18,
+      "title": "2 Samuel 18",
+      "filename": "0285_2SAMUEL18.mp3",
+      "size_bytes": 19032018,
+      "sha256": "45cf1fbf84cf114b1f9390814a088620896ee799fe97635e8045c323d4d20145",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0285_2SAMUEL18.mp3"
+    },
+    {
+      "chapter": 19,
+      "title": "2 Samuel 19",
+      "filename": "0286_2SAMUEL19.mp3",
+      "size_bytes": 23409305,
+      "sha256": "4320db2d8862a20ac2edc864baf22608769de983845c1a54b32aaca5f88251a2",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0286_2SAMUEL19.mp3"
+    },
+    {
+      "chapter": 20,
+      "title": "2 Samuel 20",
+      "filename": "0287_2SAMUEL20.mp3",
+      "size_bytes": 15147505,
+      "sha256": "0fcbad6074ee8fe9e8ceb5bbdb74595a844b4c5b86ea17a4d17a1da0a6540199",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0287_2SAMUEL20.mp3"
+    },
+    {
+      "chapter": 21,
+      "title": "2 Samuel 21",
+      "filename": "0288_2SAMUEL21.mp3",
+      "size_bytes": 14488593,
+      "sha256": "0d84a55682b595622da4487b61885c28e6b374045471eb836d0050e291095a92",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0288_2SAMUEL21.mp3"
+    },
+    {
+      "chapter": 22,
+      "title": "2 Samuel 22",
+      "filename": "0289_2SAMUEL22.mp3",
+      "size_bytes": 25097651,
+      "sha256": "1b5f5ab319bf156bc2d42b3f1b3010e9f8ab9fd10c94061bee097c5252bb6b01",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0289_2SAMUEL22.mp3"
+    },
+    {
+      "chapter": 23,
+      "title": "2 Samuel 23",
+      "filename": "0290_2SAMUEL23.mp3",
+      "size_bytes": 18813217,
+      "sha256": "2b2a217a6e3e69185312ab43dd68c28fe81b640916bbfcd33ff52b98f9ae02a8",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0290_2SAMUEL23.mp3"
+    },
+    {
+      "chapter": 24,
+      "title": "2 Samuel 24",
+      "filename": "0291_2SAMUEL24.mp3",
+      "size_bytes": 17495391,
+      "sha256": "9c4b8cad7617185c73abfe50f7f1c8f7dbe078f4a680fb6f7abda02a0f62a0c6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0291_2SAMUEL24.mp3"
+    }
+  ],
+  "images": []
+}

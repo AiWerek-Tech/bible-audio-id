@@ -1,0 +1,545 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "ISA",
+    "name": "Yesaya",
+    "testament": "old",
+    "chapters": 66
+  },
+  "release": {
+    "tag": "old-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Yesaya 1",
+      "filename": "0680_YESAYA1.mp3",
+      "size_bytes": 1044480,
+      "sha256": "471d839b83dcba77f955de3004e60f9bf46a729672d6628dc46fbb6f1aebf53a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0680_YESAYA1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "Yesaya 2",
+      "filename": "0681_YESAYA2.mp3",
+      "size_bytes": 678366,
+      "sha256": "e1700e70bb966ac131dd377cf068f7369b13127bcac104f7d87f80d6f96e5da1",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0681_YESAYA2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "Yesaya 3",
+      "filename": "0682_YESAYA3.mp3",
+      "size_bytes": 675840,
+      "sha256": "4abc1a18291fb659c285c4a1963e8efc4e580786946004fb7ace168c552294d7",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0682_YESAYA3.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "Yesaya 4",
+      "filename": "0683_YESAYA4.mp3",
+      "size_bytes": 307200,
+      "sha256": "2911e9f0af803e2789a804563a91c56164c44e06dadf9f3f37d264964e854317",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0683_YESAYA4.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "Yesaya 5",
+      "filename": "0684_YESAYA5.mp3",
+      "size_bytes": 1044480,
+      "sha256": "c3ac9096c4b5208c1a3acb354532b0c78bfabf72ed716ac66b4cb64cdb599e99",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0684_YESAYA5.mp3"
+    },
+    {
+      "chapter": 6,
+      "title": "Yesaya 6",
+      "filename": "0685_YESAYA6.mp3",
+      "size_bytes": 491520,
+      "sha256": "c5c2ecb7871f8b35c0c7d7667e7faf75b8a4df2417f637294510b7801c0f44c6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0685_YESAYA6.mp3"
+    },
+    {
+      "chapter": 7,
+      "title": "Yesaya 7",
+      "filename": "0686_YESAYA7.mp3",
+      "size_bytes": 675840,
+      "sha256": "b4ff694e23b890abda77a86bbd2ec5d5524637d94fd7250747c59a8f27c75a0b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0686_YESAYA7.mp3"
+    },
+    {
+      "chapter": 8,
+      "title": "Yesaya 8",
+      "filename": "0687_YESAYA8.mp3",
+      "size_bytes": 675840,
+      "sha256": "e7e8e2d21a403927c1e04fca446605e066ab60c907a483fe9a3be75f8fc7fafc",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0687_YESAYA8.mp3"
+    },
+    {
+      "chapter": 9,
+      "title": "Yesaya 9",
+      "filename": "0688_YESAYA9.mp3",
+      "size_bytes": 614400,
+      "sha256": "25324b4cb3a9ed9dc0530c40952407ae7e2bb03f713443d68ffbfea325553ac9",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0688_YESAYA9.mp3"
+    },
+    {
+      "chapter": 10,
+      "title": "Yesaya 10",
+      "filename": "0689_YESAYA10.mp3",
+      "size_bytes": 921600,
+      "sha256": "ae145f9c0ec5e415c89951cf31c100fc17e187f359d5883bd10f375834d6ba7a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0689_YESAYA10.mp3"
+    },
+    {
+      "chapter": 11,
+      "title": "Yesaya 11",
+      "filename": "0690_YESAYA11.mp3",
+      "size_bytes": 552960,
+      "sha256": "16737164f6427b8812d9c48ebc2a0c4e9d9afa62d7db6f6e03a408416e3ab85f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0690_YESAYA11.mp3"
+    },
+    {
+      "chapter": 12,
+      "title": "Yesaya 12",
+      "filename": "0691_YESAYA12.mp3",
+      "size_bytes": 245760,
+      "sha256": "779dc0730d872426bc8aa58ba5b7c77721a027b1d64bc15b273214dc708f55b4",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0691_YESAYA12.mp3"
+    },
+    {
+      "chapter": 13,
+      "title": "Yesaya 13",
+      "filename": "0692_YESAYA13.mp3",
+      "size_bytes": 798720,
+      "sha256": "4c114be92fe37b8712e3ad9d7f2de2d514d7c67e5309a11d2abf58cd40fc8e7c",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0692_YESAYA13.mp3"
+    },
+    {
+      "chapter": 14,
+      "title": "Yesaya 14",
+      "filename": "0693_YESAYA14.mp3",
+      "size_bytes": 860160,
+      "sha256": "bcaf70345a39b3b954372f9985e312ae69fa952e82330a15c0f564baae4ae1ba",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0693_YESAYA14.mp3"
+    },
+    {
+      "chapter": 15,
+      "title": "Yesaya 15",
+      "filename": "0694_YESAYA15.mp3",
+      "size_bytes": 368640,
+      "sha256": "2b4bfee0556f8b2f3e41329bae07e4d23ea8c3c1c317901b45e73df016efd3db",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0694_YESAYA15.mp3"
+    },
+    {
+      "chapter": 16,
+      "title": "Yesaya 16",
+      "filename": "0695_YESAYA16.mp3",
+      "size_bytes": 552144,
+      "sha256": "190ce08362a1966da508ea2312c19d8dfc6bbf8917094ddb72805f9ff30676a5",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0695_YESAYA16.mp3"
+    },
+    {
+      "chapter": 17,
+      "title": "Yesaya 17",
+      "filename": "0696_YESAYA17.mp3",
+      "size_bytes": 552960,
+      "sha256": "5937d3b0cc1b854e6f7cf74d5afd6c3895d584691d470e6c2e66de4ea3163175",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0696_YESAYA17.mp3"
+    },
+    {
+      "chapter": 18,
+      "title": "Yesaya 18",
+      "filename": "0697_YESAYA18.mp3",
+      "size_bytes": 368640,
+      "sha256": "8319d00a5c9b7ae4ebb25abcfcfe31e83eb768cf39ed5168d77e175bdd6c0e3e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0697_YESAYA18.mp3"
+    },
+    {
+      "chapter": 19,
+      "title": "Yesaya 19",
+      "filename": "0698_YESAYA19.mp3",
+      "size_bytes": 737280,
+      "sha256": "6514c47c2aa698fbba5414ef343140e5860750087497102af589add841562c80",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0698_YESAYA19.mp3"
+    },
+    {
+      "chapter": 20,
+      "title": "Yesaya 20",
+      "filename": "0699_YESAYA20.mp3",
+      "size_bytes": 307200,
+      "sha256": "e144e4afda1ab2b130f2b67a0d009a2a75cdddac8fa77511aaf8285e49a4134c",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0699_YESAYA20.mp3"
+    },
+    {
+      "chapter": 21,
+      "title": "Yesaya 21",
+      "filename": "0700_YESAYA21.mp3",
+      "size_bytes": 552960,
+      "sha256": "f7408b3bfef800f3f1f04249c6f6f646a1c443ba77f40ba066fbfde05737f4f0",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0700_YESAYA21.mp3"
+    },
+    {
+      "chapter": 22,
+      "title": "Yesaya 22",
+      "filename": "0701_YESAYA22.mp3",
+      "size_bytes": 737280,
+      "sha256": "c45869e5e4a4ae876ff67ec967e74b7bc610aff5ba547d3af0951298b4a22f54",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0701_YESAYA22.mp3"
+    },
+    {
+      "chapter": 23,
+      "title": "Yesaya 23",
+      "filename": "0702_YESAYA23.mp3",
+      "size_bytes": 614400,
+      "sha256": "d14e5de7d0b07e17dc3e3fb8da62b4745f91a0933505824458ae54264cf69037",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0702_YESAYA23.mp3"
+    },
+    {
+      "chapter": 24,
+      "title": "Yesaya 24",
+      "filename": "0703_YESAYA24.mp3",
+      "size_bytes": 737280,
+      "sha256": "8b679de01c3caa4a0874cf6322586cd84207a6e488785e9a33ea841ff6ca45a8",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0703_YESAYA24.mp3"
+    },
+    {
+      "chapter": 25,
+      "title": "Yesaya 25",
+      "filename": "0704_YESAYA25.mp3",
+      "size_bytes": 491520,
+      "sha256": "409d193d88110569ca0a3c1dc9b321b1964b8be1c0c0db40b9571f495460bd03",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0704_YESAYA25.mp3"
+    },
+    {
+      "chapter": 26,
+      "title": "Yesaya 26",
+      "filename": "0705_YESAYA26.mp3",
+      "size_bytes": 737280,
+      "sha256": "d6f923088de3b1bb1c15add39fa19abcfe5e56785132110f277f9ceae1ccded1",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0705_YESAYA26.mp3"
+    },
+    {
+      "chapter": 27,
+      "title": "Yesaya 27",
+      "filename": "0706_YESAYA27.mp3",
+      "size_bytes": 502825,
+      "sha256": "ed64050d2e9a8eebafe2250bb32978540c3b2e2d491771fcf97931559435ca99",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0706_YESAYA27.mp3"
+    },
+    {
+      "chapter": 28,
+      "title": "Yesaya 28",
+      "filename": "0707_YESAYA28.mp3",
+      "size_bytes": 1044480,
+      "sha256": "f8d04fe5e660c4ddd74e10a956c54c80134dd21969e360b888532ebb217e741d",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0707_YESAYA28.mp3"
+    },
+    {
+      "chapter": 29,
+      "title": "Yesaya 29",
+      "filename": "0708_YESAYA29.mp3",
+      "size_bytes": 860160,
+      "sha256": "414a705a49d68a58d0a39dd298e62009e41dfde6ce62b0e46aadf566fc84c21f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0708_YESAYA29.mp3"
+    },
+    {
+      "chapter": 30,
+      "title": "Yesaya 30",
+      "filename": "0709_YESAYA30.mp3",
+      "size_bytes": 1105920,
+      "sha256": "ef180fcd2297d52aef45d0cc38e8768602217981c7900f4d337ca28f8d0553ce",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0709_YESAYA30.mp3"
+    },
+    {
+      "chapter": 31,
+      "title": "Yesaya 31",
+      "filename": "0710_YESAYA31.mp3",
+      "size_bytes": 430080,
+      "sha256": "43c1069e74609e9623920ef5e115c9525741c712fceff63e4ef7028dfa8f1b9a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0710_YESAYA31.mp3"
+    },
+    {
+      "chapter": 32,
+      "title": "Yesaya 32",
+      "filename": "0711_YESAYA32.mp3",
+      "size_bytes": 614400,
+      "sha256": "10d81ffafee1a7a102a462c873f04cc9dc5da3deaaa34f40fee5c85c8a3cde27",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0711_YESAYA32.mp3"
+    },
+    {
+      "chapter": 33,
+      "title": "Yesaya 33",
+      "filename": "0712_YESAYA33.mp3",
+      "size_bytes": 798720,
+      "sha256": "1f5c15c46772c22c6dd12bebffaefa3b545402702c046b25a508499c90d0cf96",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0712_YESAYA33.mp3"
+    },
+    {
+      "chapter": 34,
+      "title": "Yesaya 34",
+      "filename": "0713_YESAYA34.mp3",
+      "size_bytes": 626123,
+      "sha256": "6588973268854be2baeb25401ccb0eac0d6a2a8a8a3f57e3ba60caa8d0cb80ed",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0713_YESAYA34.mp3"
+    },
+    {
+      "chapter": 35,
+      "title": "Yesaya 35",
+      "filename": "0714_YESAYA35.mp3",
+      "size_bytes": 368640,
+      "sha256": "c4f21f22ae435a98dcec43aa384d5bf1854ca8446edb887eb1106ac0b5ef6d08",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0714_YESAYA35.mp3"
+    },
+    {
+      "chapter": 36,
+      "title": "Yesaya 36",
+      "filename": "0715_YESAYA36.mp3",
+      "size_bytes": 675840,
+      "sha256": "451390ab825383945d6d18607e744b2c189e8fa928d2edfdd5e3ecfc29b451f5",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0715_YESAYA36.mp3"
+    },
+    {
+      "chapter": 37,
+      "title": "Yesaya 37",
+      "filename": "0716_YESAYA37.mp3",
+      "size_bytes": 1228800,
+      "sha256": "e6910662c70688cb27d3eb3d6982e1a4755613212eae2e8f8c469546f0611dab",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0716_YESAYA37.mp3"
+    },
+    {
+      "chapter": 38,
+      "title": "Yesaya 38",
+      "filename": "0717_YESAYA38.mp3",
+      "size_bytes": 675840,
+      "sha256": "6089bf5365c96fcd2483bd716277100e5fb2f8da6fa6f76645bf8c8337aa1e7b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0717_YESAYA38.mp3"
+    },
+    {
+      "chapter": 39,
+      "title": "Yesaya 39",
+      "filename": "0718_YESAYA39.mp3",
+      "size_bytes": 307200,
+      "sha256": "3bd03a6929a59e240e62555d645af176be9b9f4e8d7b553f3e5b4d120a3c8769",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0718_YESAYA39.mp3"
+    },
+    {
+      "chapter": 40,
+      "title": "Yesaya 40",
+      "filename": "0719_YESAYA40.mp3",
+      "size_bytes": 921600,
+      "sha256": "22fe9c69825768b6c126035f1879447586688d042fa14be3af4fe32637d17885",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0719_YESAYA40.mp3"
+    },
+    {
+      "chapter": 41,
+      "title": "Yesaya 41",
+      "filename": "0720_YESAYA41.mp3",
+      "size_bytes": 1013572,
+      "sha256": "33043f1da490596fad2e0747a1198444cb669fdf080b07a8fa17c71e985a2b4e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0720_YESAYA41.mp3"
+    },
+    {
+      "chapter": 42,
+      "title": "Yesaya 42",
+      "filename": "0721_YESAYA42.mp3",
+      "size_bytes": 860160,
+      "sha256": "3546accdd9843782297e28baef789dcb02f1bd895f19157528f83f7e0894b87c",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0721_YESAYA42.mp3"
+    },
+    {
+      "chapter": 43,
+      "title": "Yesaya 43",
+      "filename": "0722_YESAYA43.mp3",
+      "size_bytes": 951296,
+      "sha256": "95199a24da7c70a54819828e5d4061933342776a4f5e3a4321e5ecbbfcd1cfd6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0722_YESAYA43.mp3"
+    },
+    {
+      "chapter": 44,
+      "title": "Yesaya 44",
+      "filename": "0723_YESAYA44.mp3",
+      "size_bytes": 1105920,
+      "sha256": "cdc8c5e10e4b4f17f6b6d3a61e3af895da7809eb400e6814f9a93bd6ecac5c4a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0723_YESAYA44.mp3"
+    },
+    {
+      "chapter": 45,
+      "title": "Yesaya 45",
+      "filename": "0724_YESAYA45.mp3",
+      "size_bytes": 921600,
+      "sha256": "7723317db15c6be96308954f9c7f39e9fffb06904fd578761f24eeb7f11d08e2",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0724_YESAYA45.mp3"
+    },
+    {
+      "chapter": 46,
+      "title": "Yesaya 46",
+      "filename": "0725_YESAYA46.mp3",
+      "size_bytes": 491520,
+      "sha256": "daea5dd93177f78e60853f152371f07a122333f69bfcb7c36766684f11299d29",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0725_YESAYA46.mp3"
+    },
+    {
+      "chapter": 47,
+      "title": "Yesaya 47",
+      "filename": "0726_YESAYA47.mp3",
+      "size_bytes": 552960,
+      "sha256": "3c9827467574448138f49494072fa16405877c9d11bc7a86931b874524df008e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0726_YESAYA47.mp3"
+    },
+    {
+      "chapter": 48,
+      "title": "Yesaya 48",
+      "filename": "0727_YESAYA48.mp3",
+      "size_bytes": 737280,
+      "sha256": "13106d6b7200ea8ed4e7ba40bc940e544c6b57dd4ea512571791cd8a751e0ac3",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0727_YESAYA48.mp3"
+    },
+    {
+      "chapter": 49,
+      "title": "Yesaya 49",
+      "filename": "0728_YESAYA49.mp3",
+      "size_bytes": 983040,
+      "sha256": "f724955fcaf61375e59a438fcfc06969cebb5f6786d49804233a00ffee34bff8",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0728_YESAYA49.mp3"
+    },
+    {
+      "chapter": 50,
+      "title": "Yesaya 50",
+      "filename": "0729_YESAYA50.mp3",
+      "size_bytes": 491520,
+      "sha256": "9de7b8df0110883e6f7cd03327915c1e7d01a6148f327bb2f072c155290c1e85",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0729_YESAYA50.mp3"
+    },
+    {
+      "chapter": 51,
+      "title": "Yesaya 51",
+      "filename": "0730_YESAYA51.mp3",
+      "size_bytes": 860160,
+      "sha256": "ad1f506af555ee84e738fb5430ee2c511c1ea4e17ca6498483087da8e8111774",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0730_YESAYA51.mp3"
+    },
+    {
+      "chapter": 52,
+      "title": "Yesaya 52",
+      "filename": "0731_YESAYA52.mp3",
+      "size_bytes": 614400,
+      "sha256": "e631dd1a2950f7ab4f08d687d2478044d150b59f9221760170737a1a2ae43907",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0731_YESAYA52.mp3"
+    },
+    {
+      "chapter": 53,
+      "title": "Yesaya 53",
+      "filename": "0732_YESAYA53.mp3",
+      "size_bytes": 602300,
+      "sha256": "7fb78da861543634ea433b13290fa873b94efd6e698c39d2adf33047ffeb94d9",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0732_YESAYA53.mp3"
+    },
+    {
+      "chapter": 54,
+      "title": "Yesaya 54",
+      "filename": "0733_YESAYA54.mp3",
+      "size_bytes": 675840,
+      "sha256": "8440005186cdd6b57f3b27c1d154139b7790ab472309a256c4370c413d7b1b4c",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0733_YESAYA54.mp3"
+    },
+    {
+      "chapter": 55,
+      "title": "Yesaya 55",
+      "filename": "0734_YESAYA55.mp3",
+      "size_bytes": 552960,
+      "sha256": "9d9c35abb03fc94c3b0081bf1b85691b200835688bdf79be1863403afa2ebff3",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0734_YESAYA55.mp3"
+    },
+    {
+      "chapter": 56,
+      "title": "Yesaya 56",
+      "filename": "0735_YESAYA56.mp3",
+      "size_bytes": 491520,
+      "sha256": "9f8794a7af49892fc1c868d601d0e81d98f5e7cddf50d8407d7ccd5f00977a5c",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0735_YESAYA56.mp3"
+    },
+    {
+      "chapter": 57,
+      "title": "Yesaya 57",
+      "filename": "0736_YESAYA57.mp3",
+      "size_bytes": 774081,
+      "sha256": "0813d686686b32fb1f4591755ad1fa79547a07e67d5604fbce8a7a8dcfbcb1f5",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0736_YESAYA57.mp3"
+    },
+    {
+      "chapter": 58,
+      "title": "Yesaya 58",
+      "filename": "0737_YESAYA58.mp3",
+      "size_bytes": 737280,
+      "sha256": "0d0a8134791e24abfbb83c8a89c923233e2c1fe3ef469fe942502beeff48e8c9",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0737_YESAYA58.mp3"
+    },
+    {
+      "chapter": 59,
+      "title": "Yesaya 59",
+      "filename": "0738_YESAYA59.mp3",
+      "size_bytes": 921600,
+      "sha256": "a6b0a0770af45e3b6f09c2ab75cdcb9d04f8b5e8e9af3d9c370ba01f1068dd4d",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0738_YESAYA59.mp3"
+    },
+    {
+      "chapter": 60,
+      "title": "Yesaya 60",
+      "filename": "0739_YESAYA60.mp3",
+      "size_bytes": 860160,
+      "sha256": "6603c62e25b93202f5fb279a2decc31705367c5bed739c5767b2515fef88a169",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0739_YESAYA60.mp3"
+    },
+    {
+      "chapter": 61,
+      "title": "Yesaya 61",
+      "filename": "0740_YESAYA61.mp3",
+      "size_bytes": 552960,
+      "sha256": "5e795cb3b054bd1bcbd0c7da70255f490c869d5141120cd407651225ca3ad7b7",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0740_YESAYA61.mp3"
+    },
+    {
+      "chapter": 62,
+      "title": "Yesaya 62",
+      "filename": "0741_YESAYA62.mp3",
+      "size_bytes": 552960,
+      "sha256": "da4529fd66685ddd583b784336ee4ec568f3aa56018d1d91e9544212fdfd2158",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0741_YESAYA62.mp3"
+    },
+    {
+      "chapter": 63,
+      "title": "Yesaya 63",
+      "filename": "0742_YESAYA63.mp3",
+      "size_bytes": 737280,
+      "sha256": "f6cb1230305a5fc71d889d8b362becd413be58ef19ab1d2f437dcd96d10ef406",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0742_YESAYA63.mp3"
+    },
+    {
+      "chapter": 64,
+      "title": "Yesaya 64",
+      "filename": "0743_YESAYA64.mp3",
+      "size_bytes": 491520,
+      "sha256": "da6705bc80c58505b63dbfb09795b2ac7cd5aa9109bd7cd1c3d17d2e867a074b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0743_YESAYA64.mp3"
+    },
+    {
+      "chapter": 65,
+      "title": "Yesaya 65",
+      "filename": "0744_YESAYA65.mp3",
+      "size_bytes": 983040,
+      "sha256": "f6f36002180c2e82b3c5637f5f809231c9da1cb590ee1caa8814d0a48633f7c8",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0744_YESAYA65.mp3"
+    },
+    {
+      "chapter": 66,
+      "title": "Yesaya 66",
+      "filename": "0745_YESAYA66.mp3",
+      "size_bytes": 1177412,
+      "sha256": "dd3333a02411e7602804df43cd7c930f9672ff37416d0fdbe32b1f8eafee4da9",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0745_YESAYA66.mp3"
+    }
+  ],
+  "images": []
+}

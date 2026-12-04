@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "SNG",
+    "name": "Kidung Agung",
+    "testament": "old",
+    "chapters": 8
+  },
+  "release": {
+    "tag": "old-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Kidung Agung 1",
+      "filename": "0672_KIDUNGAGUNG1.mp3",
+      "size_bytes": 565940,
+      "sha256": "3087aea8e07d97a4267785c057dbb07065c9d5c21fa9d61c317a3e7699efbc56",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0672_KIDUNGAGUNG1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "Kidung Agung 2",
+      "filename": "0673_KIDUNGAGUNG2.mp3",
+      "size_bytes": 491520,
+      "sha256": "41acedf88d21557f25990a2655a91245b3f6f5c1023e8f4c0ed80befe0234675",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0673_KIDUNGAGUNG2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "Kidung Agung 3",
+      "filename": "0674_KIDUNGAGUNG3.mp3",
+      "size_bytes": 368640,
+      "sha256": "ef8a882d4717e5f4906803a27b6b2a4056f3f3b5c237cf600ed3db89e27b04c8",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0674_KIDUNGAGUNG3.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "Kidung Agung 4",
+      "filename": "0675_KIDUNGAGUNG4.mp3",
+      "size_bytes": 491520,
+      "sha256": "446adaccace33d598f587dc18caccfb4b3405d3addef33f1b740a8f78ee1dad4",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0675_KIDUNGAGUNG4.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "Kidung Agung 5",
+      "filename": "0676_KIDUNGAGUNG5.mp3",
+      "size_bytes": 614400,
+      "sha256": "0df8b65540496df57f131f76d855730f09c7e50a2131e1ef12adbd9e4645c755",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0676_KIDUNGAGUNG5.mp3"
+    },
+    {
+      "chapter": 6,
+      "title": "Kidung Agung 6",
+      "filename": "0677_KIDUNGAGUNG6.mp3",
+      "size_bytes": 368640,
+      "sha256": "a468f696f4db8079462482399d7c9a4ebfa30a2c74fc109fe3022a3540b059d5",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0677_KIDUNGAGUNG6.mp3"
+    },
+    {
+      "chapter": 7,
+      "title": "Kidung Agung 7",
+      "filename": "0678_KIDUNGAGUNG7.mp3",
+      "size_bytes": 401264,
+      "sha256": "7941bae34a4d07ef74e63ca99941542fdec2ad338ba8575074127ac407cac84f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0678_KIDUNGAGUNG7.mp3"
+    },
+    {
+      "chapter": 8,
+      "title": "Kidung Agung 8",
+      "filename": "0679_KIDUNGAGUNG8.mp3",
+      "size_bytes": 491520,
+      "sha256": "e1d350e35142afd86c9161b5cdd86aa26f9f86ce469857af39ab0e10ac27578d",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0679_KIDUNGAGUNG8.mp3"
+    }
+  ],
+  "images": []
+}

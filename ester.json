@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "EST",
+    "name": "Ester",
+    "testament": "old",
+    "chapters": 10
+  },
+  "release": {
+    "tag": "old-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Ester 1",
+      "filename": "0427_ESTER1.mp3",
+      "size_bytes": 20063791,
+      "sha256": "330b7f63995a767ab219db9a735cd3e2765dd6c498997a505eef068413c8e928",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0427_ESTER1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "Ester 2",
+      "filename": "0428_ESTER2.mp3",
+      "size_bytes": 20249993,
+      "sha256": "f3a399dd41a64082bd96312105d1577be62b0bebfd2a0589693a90187dfaf5be",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0428_ESTER2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "Ester 3",
+      "filename": "0429_ESTER3.mp3",
+      "size_bytes": 15071477,
+      "sha256": "d9360acc0083417491ed8c6de861e7cb7362edf94110c4e6436c7f3e26443985",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0429_ESTER3.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "Ester 4",
+      "filename": "0430_ESTER4.mp3",
+      "size_bytes": 14165551,
+      "sha256": "abab5d698586c3e0004ff5aa182645579d57d8574d698fe0e04a1afe0f76f10f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0430_ESTER4.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "Ester 5",
+      "filename": "0431_ESTER5.mp3",
+      "size_bytes": 11322383,
+      "sha256": "ab5065c772defeaae4fb9a8354163ab7e98c2cddac514fab9ff66386b1a533a1",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0431_ESTER5.mp3"
+    },
+    {
+      "chapter": 6,
+      "title": "Ester 6",
+      "filename": "0432_ESTER6.mp3",
+      "size_bytes": 12141792,
+      "sha256": "8d29abde09e95869ee11f38688162b2afb5fec08aaebda238457db8a094984ff",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0432_ESTER6.mp3"
+    },
+    {
+      "chapter": 7,
+      "title": "Ester 7",
+      "filename": "0433_ESTER7.mp3",
+      "size_bytes": 9395174,
+      "sha256": "2cf6000db8aafec658c93c9a069349735071aa8e5871ea1b282f066d119e1174",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0433_ESTER7.mp3"
+    },
+    {
+      "chapter": 8,
+      "title": "Ester 8",
+      "filename": "0434_ESTER8.mp3",
+      "size_bytes": 15904679,
+      "sha256": "33a4056122e8b3633e9bd6b818354f829fbdf840096f0c14f1868abac954c973",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0434_ESTER8.mp3"
+    },
+    {
+      "chapter": 9,
+      "title": "Ester 9",
+      "filename": "0435_ESTER9.mp3",
+      "size_bytes": 23342054,
+      "sha256": "08577983776caa8888ba8eb1913d6450734107851b03ce9ab3f767cd2c195070",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0435_ESTER9.mp3"
+    },
+    {
+      "chapter": 10,
+      "title": "Ester 10",
+      "filename": "0436_ESTER10.mp3",
+      "size_bytes": 5046101,
+      "sha256": "f20d6881be4ce3a72aaa689292a98fd51ce772d3291b6be259b7be2bc753ed60",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0436_ESTER10.mp3"
+    }
+  ],
+  "images": []
+}

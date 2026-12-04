@@ -2,16 +2,355 @@
   "schema_version": 1,
   "books": [
     {
+      "number": 1,
       "id": "GEN",
       "name": "Kejadian",
+      "testament": "old",
       "chapters": 50,
-      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/catalog.json"
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/catalog.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/genesis-v1"
     },
     {
+      "number": 2,
       "id": "EXO",
       "name": "Keluaran",
+      "testament": "old",
       "chapters": 40,
-      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/exodus.json"
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/exodus.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/exodus-v1"
+    },
+    {
+      "number": 3,
+      "id": "LEV",
+      "name": "Imamat",
+      "testament": "old",
+      "chapters": 27,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/imamat.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 4,
+      "id": "NUM",
+      "name": "Bilangan",
+      "testament": "old",
+      "chapters": 36,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/bilangan.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 5,
+      "id": "DEU",
+      "name": "Ulangan",
+      "testament": "old",
+      "chapters": 34,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/ulangan.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 6,
+      "id": "JOS",
+      "name": "Yosua",
+      "testament": "old",
+      "chapters": 24,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yosua.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 7,
+      "id": "JDG",
+      "name": "Hakim-Hakim",
+      "testament": "old",
+      "chapters": 21,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/hakim-hakim.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 8,
+      "id": "RUT",
+      "name": "Rut",
+      "testament": "old",
+      "chapters": 4,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/rut.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 9,
+      "id": "1SA",
+      "name": "1 Samuel",
+      "testament": "old",
+      "chapters": 31,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-samuel.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 10,
+      "id": "2SA",
+      "name": "2 Samuel",
+      "testament": "old",
+      "chapters": 24,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-samuel.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 11,
+      "id": "1KI",
+      "name": "1 Raja-Raja",
+      "testament": "old",
+      "chapters": 22,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-raja-raja.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 12,
+      "id": "2KI",
+      "name": "2 Raja-Raja",
+      "testament": "old",
+      "chapters": 25,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-raja-raja.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 13,
+      "id": "1CH",
+      "name": "1 Tawarikh",
+      "testament": "old",
+      "chapters": 29,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-tawarikh.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 14,
+      "id": "2CH",
+      "name": "2 Tawarikh",
+      "testament": "old",
+      "chapters": 36,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-tawarikh.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 15,
+      "id": "EZR",
+      "name": "Ezra",
+      "testament": "old",
+      "chapters": 10,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/ezra.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 16,
+      "id": "NEH",
+      "name": "Nehemia",
+      "testament": "old",
+      "chapters": 13,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/nehemia.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 17,
+      "id": "EST",
+      "name": "Ester",
+      "testament": "old",
+      "chapters": 10,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/ester.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 18,
+      "id": "JOB",
+      "name": "Ayub",
+      "testament": "old",
+      "chapters": 42,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/ayub.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 19,
+      "id": "PSA",
+      "name": "Mazmur",
+      "testament": "old",
+      "chapters": 150,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/mazmur.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 20,
+      "id": "PRO",
+      "name": "Amsal",
+      "testament": "old",
+      "chapters": 31,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/amsal.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 21,
+      "id": "ECC",
+      "name": "Pengkhotbah",
+      "testament": "old",
+      "chapters": 12,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/pengkhotbah.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 22,
+      "id": "SNG",
+      "name": "Kidung Agung",
+      "testament": "old",
+      "chapters": 8,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/kidung-agung.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 23,
+      "id": "ISA",
+      "name": "Yesaya",
+      "testament": "old",
+      "chapters": 66,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yesaya.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 24,
+      "id": "JER",
+      "name": "Yeremia",
+      "testament": "old",
+      "chapters": 52,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yeremia.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 25,
+      "id": "LAM",
+      "name": "Ratapan",
+      "testament": "old",
+      "chapters": 5,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/ratapan.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 26,
+      "id": "EZK",
+      "name": "Yehezkiel",
+      "testament": "old",
+      "chapters": 48,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yehezkiel.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 27,
+      "id": "DAN",
+      "name": "Daniel",
+      "testament": "old",
+      "chapters": 12,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/daniel.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 28,
+      "id": "HOS",
+      "name": "Hosea",
+      "testament": "old",
+      "chapters": 14,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/hosea.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 29,
+      "id": "JOL",
+      "name": "Yoel",
+      "testament": "old",
+      "chapters": 3,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yoel.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 30,
+      "id": "AMO",
+      "name": "Amos",
+      "testament": "old",
+      "chapters": 9,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/amos.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 31,
+      "id": "OBA",
+      "name": "Obaja",
+      "testament": "old",
+      "chapters": 1,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/obaja.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 32,
+      "id": "JON",
+      "name": "Yunus",
+      "testament": "old",
+      "chapters": 4,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yunus.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 33,
+      "id": "MIC",
+      "name": "Mikha",
+      "testament": "old",
+      "chapters": 7,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/mikha.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 34,
+      "id": "NAM",
+      "name": "Nahum",
+      "testament": "old",
+      "chapters": 3,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/nahum.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 35,
+      "id": "HAB",
+      "name": "Habakuk",
+      "testament": "old",
+      "chapters": 3,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/habakuk.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 36,
+      "id": "ZEP",
+      "name": "Zefanya",
+      "testament": "old",
+      "chapters": 3,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/zefanya.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 37,
+      "id": "HAG",
+      "name": "Hagai",
+      "testament": "old",
+      "chapters": 2,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/hagai.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 38,
+      "id": "ZEC",
+      "name": "Zakharia",
+      "testament": "old",
+      "chapters": 14,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/zakharia.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+    },
+    {
+      "number": 39,
+      "id": "MAL",
+      "name": "Maleakhi",
+      "testament": "old",
+      "chapters": 4,
+      "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/maleakhi.json",
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
     }
   ]
 }

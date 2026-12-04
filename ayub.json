@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "JOB",
+    "name": "Ayub",
+    "testament": "old",
+    "chapters": 42
+  },
+  "release": {
+    "tag": "old-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Ayub 1",
+      "filename": "0437_AYUB1.mp3",
+      "size_bytes": 8347903,
+      "sha256": "38a080a355b9d7c3461af9f86fb71b10d794faad8b8f920b71fba798245ce451",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0437_AYUB1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "Ayub 2",
+      "filename": "0438_AYUB2.mp3",
+      "size_bytes": 4850838,
+      "sha256": "7b657c709cd43e528e8170f35e4016414bd101b224fb743be52a5de0d550849d",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0438_AYUB2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "Ayub 3",
+      "filename": "0439_AYUB3.mp3",
+      "size_bytes": 6234283,
+      "sha256": "87130e69738340c5559ca8e73f1c5e839c1c2a8a207c6ea9fcab45d5f5942a90",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0439_AYUB3.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "Ayub 4",
+      "filename": "0440_AYUB4.mp3",
+      "size_bytes": 4271547,
+      "sha256": "b0413e2b3d0412c3ca85e7f31b4ba740de370d910435c4414c669743301e99d6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0440_AYUB4.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "Ayub 5",
+      "filename": "0441_AYUB5.mp3",
+      "size_bytes": 5772856,
+      "sha256": "d129cb3b086ee76611a83e7bee91e02816ad2e14831eb1bcef622e0ca094c91f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0441_AYUB5.mp3"
+    },
+    {
+      "chapter": 6,
+      "title": "Ayub 6",
+      "filename": "0442_AYUB6.mp3",
+      "size_bytes": 7140419,
+      "sha256": "87e308b88565118b02ea17aeee504674853518fb94af1c7014e4072170c69fe5",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0442_AYUB6.mp3"
+    },
+    {
+      "chapter": 7,
+      "title": "Ayub 7",
+      "filename": "0443_AYUB7.mp3",
+      "size_bytes": 5645797,
+      "sha256": "7e5866ee16c33aac949ef18dec0cb45af73595598698ab84e3c724c3146ba592",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0443_AYUB7.mp3"
+    },
+    {
+      "chapter": 8,
+      "title": "Ayub 8",
+      "filename": "0444_AYUB8.mp3",
+      "size_bytes": 4668608,
+      "sha256": "26bc2afcea69a351463b13c794498941099f4e5dfc3ee58c92acc26d76de9d5f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0444_AYUB8.mp3"
+    },
+    {
+      "chapter": 9,
+      "title": "Ayub 9",
+      "filename": "0445_AYUB9.mp3",
+      "size_bytes": 8046136,
+      "sha256": "a741535cc3a3079c46583d270001f0715e8e8f70aeb2f63592071dbe29e131d0",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0445_AYUB9.mp3"
+    },
+    {
+      "chapter": 10,
+      "title": "Ayub 10",
+      "filename": "0446_AYUB10.mp3",
+      "size_bytes": 5816324,
+      "sha256": "0be8bf06f4f77fa9a599e6420c23cc66ac04bbba035c564caa6f617002cae5f9",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0446_AYUB10.mp3"
+    },
+    {
+      "chapter": 11,
+      "title": "Ayub 11",
+      "filename": "0447_AYUB11.mp3",
+      "size_bytes": 4154100,
+      "sha256": "e12d64fbe06e0f8a3e55dc70646c182bc8e9e19277b9219370afeb626f321d2d",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0447_AYUB11.mp3"
+    },
+    {
+      "chapter": 12,
+      "title": "Ayub 12",
+      "filename": "0448_AYUB12.mp3",
+      "size_bytes": 6056650,
+      "sha256": "65e39112f95358ca3de8b6c2f6b3e4b86ed17acd9506cf0fb328b3f0fb951f4d",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0448_AYUB12.mp3"
+    },
+    {
+      "chapter": 13,
+      "title": "Ayub 13",
+      "filename": "0449_AYUB13.mp3",
+      "size_bytes": 6427380,
+      "sha256": "fac5d1dd01d0c529ac1622abe37d1f00207aa9128d9e183338a6d1a366218a0b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0449_AYUB13.mp3"
+    },
+    {
+      "chapter": 14,
+      "title": "Ayub 14",
+      "filename": "0450_AYUB14.mp3",
+      "size_bytes": 6035752,
+      "sha256": "ad891ff5bcb185d21cfe6bdd9b5fa08434e1c2855268ca95e03350021f88da99",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0450_AYUB14.mp3"
+    },
+    {
+      "chapter": 15,
+      "title": "Ayub 15",
+      "filename": "0451_AYUB15.mp3",
+      "size_bytes": 6400213,
+      "sha256": "74aa57329e3be6b68e1f46b1220cf64bb69991c79023cd1d4483c8000c20688b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0451_AYUB15.mp3"
+    },
+    {
+      "chapter": 16,
+      "title": "Ayub 16",
+      "filename": "0452_AYUB16.mp3",
+      "size_bytes": 5367018,
+      "sha256": "68ea2fb2f20bf85a786de53103c07cf80017ec52bb082069f7be152e4a149d36",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0452_AYUB16.mp3"
+    },
+    {
+      "chapter": 17,
+      "title": "Ayub 17",
+      "filename": "0453_AYUB17.mp3",
+      "size_bytes": 3772085,
+      "sha256": "c28593985dfe4a9b3010d8a4d7d287d46d14ef6d8dc8404b7792d985f2deee1c",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0453_AYUB17.mp3"
+    },
+    {
+      "chapter": 18,
+      "title": "Ayub 18",
+      "filename": "0454_AYUB18.mp3",
+      "size_bytes": 4238946,
+      "sha256": "df96fa9fdf020b21765e73408a15aee95b21ff7d9e2df5cda3cb832424d5d58e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0454_AYUB18.mp3"
+    },
+    {
+      "chapter": 19,
+      "title": "Ayub 19",
+      "filename": "0455_AYUB19.mp3",
+      "size_bytes": 6562381,
+      "sha256": "bdc896166ec9ab04e366a69ef711afb1378afdc5d453acdc6909972b2238db2f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0455_AYUB19.mp3"
+    },
+    {
+      "chapter": 20,
+      "title": "Ayub 20",
+      "filename": "0456_AYUB20.mp3",
+      "size_bytes": 5439325,
+      "sha256": "2c3cf85a9369faaac12b2e870b5cf64be8f52df5315f766e887f47461cd55565",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0456_AYUB20.mp3"
+    },
+    {
+      "chapter": 21,
+      "title": "Ayub 21",
+      "filename": "0457_AYUB21.mp3",
+      "size_bytes": 7158809,
+      "sha256": "46701cd6b55f5453367ce8279e53f96dc7da1c2615bfd6fa6c36b7b32c295f54",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0457_AYUB21.mp3"
+    },
+    {
+      "chapter": 22,
+      "title": "Ayub 22",
+      "filename": "0458_AYUB22.mp3",
+      "size_bytes": 5561369,
+      "sha256": "b15af6e373860d355d27e51f3ff5d2fa50024b6554fa9a65d692cbe678753a64",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0458_AYUB22.mp3"
+    },
+    {
+      "chapter": 23,
+      "title": "Ayub 23",
+      "filename": "0459_AYUB23.mp3",
+      "size_bytes": 4419086,
+      "sha256": "ba76251f003d7b4f45b65103ac32739b9b5e7a9c510e39f406d4b4aaf48e90a2",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0459_AYUB23.mp3"
+    },
+    {
+      "chapter": 24,
+      "title": "Ayub 24",
+      "filename": "0460_AYUB24.mp3",
+      "size_bytes": 6889643,
+      "sha256": "49d2fdc451451d361ccaa7d51c81208d472addad31b7b7cdd15221b3292c1072",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0460_AYUB24.mp3"
+    },
+    {
+      "chapter": 25,
+      "title": "Ayub 25",
+      "filename": "0461_AYUB25.mp3",
+      "size_bytes": 1248030,
+      "sha256": "d4deb0844eb13703eb6933e49b1068977dfe5f2eedffd7bb80ff7953667ccf23",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0461_AYUB25.mp3"
+    },
+    {
+      "chapter": 26,
+      "title": "Ayub 26",
+      "filename": "0462_AYUB26.mp3",
+      "size_bytes": 3282655,
+      "sha256": "b4ed165cfd3fc0a3afeff1ef6457c5b5a03b47f5941371bcdd49c21cc7549c5d",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0462_AYUB26.mp3"
+    },
+    {
+      "chapter": 27,
+      "title": "Ayub 27",
+      "filename": "0463_AYUB27.mp3",
+      "size_bytes": 5397947,
+      "sha256": "5baf110a6fff4dcb95d917e00e018fb8e9fff3748b31d23e222c44def7e29724",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0463_AYUB27.mp3"
+    },
+    {
+      "chapter": 28,
+      "title": "Ayub 28",
+      "filename": "0464_AYUB28.mp3",
+      "size_bytes": 5829699,
+      "sha256": "94a57d9491edc581a4e6c06b7118465e607bc5afa130bd1a613c38ea4224cf40",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0464_AYUB28.mp3"
+    },
+    {
+      "chapter": 29,
+      "title": "Ayub 29",
+      "filename": "0465_AYUB29.mp3",
+      "size_bytes": 5299308,
+      "sha256": "e1deb3a94c93eae4b6ff3657475ad38bde10c21b1c5bac3bbb5f52b42fc764f7",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0465_AYUB29.mp3"
+    },
+    {
+      "chapter": 30,
+      "title": "Ayub 30",
+      "filename": "0466_AYUB30.mp3",
+      "size_bytes": 7100295,
+      "sha256": "0261d0abce1cd4474af2cd35f32d9d5fbe9cea75d60843c09e5fbcef9180f121",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0466_AYUB30.mp3"
+    },
+    {
+      "chapter": 31,
+      "title": "Ayub 31",
+      "filename": "0467_AYUB31.mp3",
+      "size_bytes": 8885816,
+      "sha256": "ce74e90cb963afcb9bd6321beaef2e6f84851d234c0bb524656c06d7848828a0",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0467_AYUB31.mp3"
+    },
+    {
+      "chapter": 32,
+      "title": "Ayub 32",
+      "filename": "0468_AYUB32.mp3",
+      "size_bytes": 3823076,
+      "sha256": "12900a6157b6144c1adc39ed8bf43cf033142e876b9e012beec047f589d3a698",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0468_AYUB32.mp3"
+    },
+    {
+      "chapter": 33,
+      "title": "Ayub 33",
+      "filename": "0469_AYUB33.mp3",
+      "size_bytes": 5016768,
+      "sha256": "67b24760c4fa2315dedfaec295a19de1ac829313e792a64fb2e24ab153db1789",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0469_AYUB33.mp3"
+    },
+    {
+      "chapter": 34,
+      "title": "Ayub 34",
+      "filename": "0470_AYUB34.mp3",
+      "size_bytes": 5959266,
+      "sha256": "bc2385abce19a481592bb91bf992d39e86fd356abb6a076cb414aae36e5f819c",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0470_AYUB34.mp3"
+    },
+    {
+      "chapter": 35,
+      "title": "Ayub 35",
+      "filename": "0471_AYUB35.mp3",
+      "size_bytes": 2668673,
+      "sha256": "2a89c309334dace0196b76dad94282f0a75eb3dcd9f1ef77e52664ae482eafac",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0471_AYUB35.mp3"
+    },
+    {
+      "chapter": 36,
+      "title": "Ayub 36",
+      "filename": "0472_AYUB36.mp3",
+      "size_bytes": 4910606,
+      "sha256": "6dae031e3e07f45a4a4da13c5663a7130b4a1e1855357b7879504693d68b2dfb",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0472_AYUB36.mp3"
+    },
+    {
+      "chapter": 37,
+      "title": "Ayub 37",
+      "filename": "0473_AYUB37.mp3",
+      "size_bytes": 4044177,
+      "sha256": "218021fcf645fbabe4b9d4fd1f988f6213406627bc5249fc38aeb2259aa28109",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0473_AYUB37.mp3"
+    },
+    {
+      "chapter": 38,
+      "title": "Ayub 38",
+      "filename": "0474_AYUB38.mp3",
+      "size_bytes": 6978250,
+      "sha256": "785209dce0de7aed160676642d5bb54a5deb15da4df09946ad395032acd73bc6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0474_AYUB38.mp3"
+    },
+    {
+      "chapter": 39,
+      "title": "Ayub 39",
+      "filename": "0475_AYUB39.mp3",
+      "size_bytes": 7482238,
+      "sha256": "fbc6649c7abe10faf7acc6becdac86853bee9a06ad5572d259aea540e0cccd8d",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0475_AYUB39.mp3"
+    },
+    {
+      "chapter": 40,
+      "title": "Ayub 40",
+      "filename": "0476_AYUB40.mp3",
+      "size_bytes": 5582267,
+      "sha256": "e637590df7e871194a90e9d4c315a961474574d36d51a0f234717cd3c005ae0f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0476_AYUB40.mp3"
+    },
+    {
+      "chapter": 41,
+      "title": "Ayub 41",
+      "filename": "0477_AYUB41.mp3",
+      "size_bytes": 4898903,
+      "sha256": "a697e85e7e8f9a891614795514bf60e05071782d6702eb5150c3543989e4c852",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0477_AYUB41.mp3"
+    },
+    {
+      "chapter": 42,
+      "title": "Ayub 42",
+      "filename": "0478_AYUB42.mp3",
+      "size_bytes": 6151109,
+      "sha256": "a66b7c34f9b3ea0b19650af7ffcb37339abb45d0508a74d0cbd85df8b6090b6e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0478_AYUB42.mp3"
+    }
+  ],
+  "images": []
+}

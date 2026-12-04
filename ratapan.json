@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "LAM",
+    "name": "Ratapan",
+    "testament": "old",
+    "chapters": 5
+  },
+  "release": {
+    "tag": "old-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Ratapan 1",
+      "filename": "0798_RATAPAN1.mp3",
+      "size_bytes": 1105920,
+      "sha256": "8c762ecfed58e814ddb2f66a205099bb99f3657d0887d064dd83acee8b7ca57f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0798_RATAPAN1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "Ratapan 2",
+      "filename": "0799_RATAPAN2.mp3",
+      "size_bytes": 983040,
+      "sha256": "ff5c34b290c238b058bbf1afb4e469ce2efea0638ca5a54d520c1ee0133257a6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0799_RATAPAN2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "Ratapan 3",
+      "filename": "0800_RATAPAN3.mp3",
+      "size_bytes": 1044480,
+      "sha256": "987d8225453a1701dfc6a4e9747897c9f24955ec841071b802513c05fc211e96",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0800_RATAPAN3.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "Ratapan 4",
+      "filename": "0801_RATAPAN4.mp3",
+      "size_bytes": 675840,
+      "sha256": "c14038bc132cce2f1689abede7f82461aaf748c7ffd20919d3879ec0c192a501",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0801_RATAPAN4.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "Ratapan 5",
+      "filename": "0802_RATAPAN5.mp3",
+      "size_bytes": 430080,
+      "sha256": "16406cc0f0010be8c0c508643e94f9827b1c4b166132e489971136ea972f0b2f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0802_RATAPAN5.mp3"
+    }
+  ],
+  "images": []
+}

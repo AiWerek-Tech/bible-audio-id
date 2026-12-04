@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "RUT",
+    "name": "Rut",
+    "testament": "old",
+    "chapters": 4
+  },
+  "release": {
+    "tag": "old-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Rut 1",
+      "filename": "0233_RUT01.mp3",
+      "size_bytes": 13239322,
+      "sha256": "610ca62234cd41009ab90d2aefabd1c9ee52c0895a0be969a99d0c49b8d4758c",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0233_RUT01.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "Rut 2",
+      "filename": "0234_RUT02.mp3",
+      "size_bytes": 11786078,
+      "sha256": "065d129229a29ffa9c09cbb1418c6418a7d0b7b8e66c1d69dfff6d966eb5b7f7",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0234_RUT02.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "Rut 3",
+      "filename": "0235_RUT03.mp3",
+      "size_bytes": 9643201,
+      "sha256": "021c9e0316b4da201dd3d80588664dccc87439caef8f88930be208b0a2273cbb",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0235_RUT03.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "Rut 4",
+      "filename": "0236_RUT04.mp3",
+      "size_bytes": 11981683,
+      "sha256": "6cd5dfe47855db6a622284a853614d54535a16281c432a9907b6c903c11ca92e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0236_RUT04.mp3"
+    }
+  ],
+  "images": []
+}
