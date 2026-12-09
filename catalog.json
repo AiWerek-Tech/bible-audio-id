@@ -4,7 +4,11 @@
     "id": "GEN",
     "name": "Kejadian",
     "testament": "old",
-    "chapters": 50
+    "chapters": 50,
+    "audio_quality": {
+      "decode_clean": 50,
+      "needs_repair": 0
+    }
   },
   "release": {
     "tag": "genesis-v1",
@@ -18,7 +22,9 @@
       "filename": "0001_KEJADIAN1.mp3",
       "size_bytes": 14804897,
       "sha256": "a1be0f161edaf77b252bc6d6be5be0f190842c4153569b992bc6a1731b282153",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0001_KEJADIAN1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0001_KEJADIAN1.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 497.058
     },
     {
       "chapter": 2,
@@ -26,7 +32,9 @@
       "filename": "0002_KEJADIAN2.mp3",
       "size_bytes": 11415039,
       "sha256": "5fbf18d532e4ec4509a3a4c205dacd1d622588208ed0d4e9544595892268aef8",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0002_KEJADIAN2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0002_KEJADIAN2.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 355.814
     },
     {
       "chapter": 3,
@@ -34,7 +42,9 @@
       "filename": "0003_KEJADIAN3.mp3",
       "size_bytes": 13663868,
       "sha256": "edb8e53c10cda820f3d3cdefb948dc5a82b2bef6eb85ba3875fbe276ba9aff9f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0003_KEJADIAN3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0003_KEJADIAN3.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 449.515
     },
     {
       "chapter": 4,
@@ -42,7 +52,9 @@
       "filename": "0004_KEJADIAN4.mp3",
       "size_bytes": 13488325,
       "sha256": "c3bb23fb82b104cfcba6b41cf965a90934bfb9370980ffe0f0dd9b8311f37247",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0004_KEJADIAN4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0004_KEJADIAN4.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 442.201
     },
     {
       "chapter": 5,
@@ -50,7 +62,9 @@
       "filename": "0005_KEJADIAN5.mp3",
       "size_bytes": 12345416,
       "sha256": "4dd052a92ee06124db5bff9d75a9b5054dc6794b4a6b7693a8850d3c84614006",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0005_KEJADIAN5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0005_KEJADIAN5.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 394.58
     },
     {
       "chapter": 6,
@@ -58,7 +72,9 @@
       "filename": "0006_KEJADIAN6.mp3",
       "size_bytes": 11937906,
       "sha256": "c0d409a4364e79d69110492710125e93bbf3ec35ad15116c3fd9da8416d66adc",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0006_KEJADIAN6.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0006_KEJADIAN6.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 377.6
     },
     {
       "chapter": 7,
@@ -66,7 +82,9 @@
       "filename": "0007_KEJADIAN7.mp3",
       "size_bytes": 11171786,
       "sha256": "ceaa38c219a34aa1f4f7b50123d86b54abb02b571a10edfbe76e2f5cb5566356",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0007_KEJADIAN7.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0007_KEJADIAN7.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 345.678
     },
     {
       "chapter": 8,
@@ -74,7 +92,9 @@
       "filename": "0008_KEJADIAN8.mp3",
       "size_bytes": 11073984,
       "sha256": "00c3992ced4f20d7a8f9d11975e1c9f33ba3f54f16941555fe459226f6ff8c1c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0008_KEJADIAN8.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0008_KEJADIAN8.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 341.603
     },
     {
       "chapter": 9,
@@ -82,7 +102,9 @@
       "filename": "0009_KEJADIAN9.mp3",
       "size_bytes": 12465788,
       "sha256": "387351dd69f2dc5bae04d6b0f275de58cc51f77b0b8921732e50214198360daf",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0009_KEJADIAN9.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0009_KEJADIAN9.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 399.595
     },
     {
       "chapter": 10,
@@ -90,7 +112,9 @@
       "filename": "0010_KEJADIAN10.mp3",
       "size_bytes": 10642025,
       "sha256": "a42b55a8c219a98c0fec977547321c35513e0a4c225170dc1c26de78197899a6",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0010_KEJADIAN10.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0010_KEJADIAN10.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 323.605
     },
     {
       "chapter": 11,
@@ -98,7 +122,9 @@
       "filename": "0011_KEJADIAN11.mp3",
       "size_bytes": 12204983,
       "sha256": "a6b562f12dcf3e1a33d425090977a13d0433a8b84f7d241d99efd545f7a21449",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0011_KEJADIAN11.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0011_KEJADIAN11.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 388.728
     },
     {
       "chapter": 12,
@@ -106,7 +132,9 @@
       "filename": "0012_KEJADIAN12.mp3",
       "size_bytes": 9920419,
       "sha256": "4ff8739e0fac600b28502ff71e9bc12c69157b2a13ddb0913aceba407aa9dab7",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0012_KEJADIAN12.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0012_KEJADIAN12.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 293.538
     },
     {
       "chapter": 13,
@@ -114,7 +142,9 @@
       "filename": "0013_KEJADIAN13.mp3",
       "size_bytes": 8924213,
       "sha256": "2f2fdf7fc4c1e049db98f33ee28fc7bf961853408faede1bd499195c0864c3ed",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0013_KEJADIAN13.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0013_KEJADIAN13.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 252.029
     },
     {
       "chapter": 14,
@@ -122,7 +152,9 @@
       "filename": "0014_KEJADIAN14.mp3",
       "size_bytes": 11937908,
       "sha256": "3c1459a3d3d2e9e313f81ca83e327b11d4049b32edbe811f1b8f625463c9328b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0014_KEJADIAN14.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0014_KEJADIAN14.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 377.6
     },
     {
       "chapter": 15,
@@ -130,7 +162,9 @@
       "filename": "0015_KEJADIAN15.mp3",
       "size_bytes": 10389369,
       "sha256": "b7ddfccf50593d7d7f60d085244909e3657a219e1b9f03500d3566622d5b5034",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0015_KEJADIAN15.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0015_KEJADIAN15.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 313.078
     },
     {
       "chapter": 16,
@@ -138,7 +172,9 @@
       "filename": "0016_KEJADIAN16.mp3",
       "size_bytes": 8872177,
       "sha256": "9e6e57a251d47fd322c692b8b06f66f3055d25618fc0fd3848445623693346a8",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0016_KEJADIAN16.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0016_KEJADIAN16.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 249.861
     },
     {
       "chapter": 17,
@@ -146,7 +182,9 @@
       "filename": "0017_KEJADIAN17.mp3",
       "size_bytes": 13011854,
       "sha256": "3f680c16215ad470117c3c37890d9a3fb60bee744764967bdf9f612958552e75",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0017_KEJADIAN17.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0017_KEJADIAN17.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 422.348
     },
     {
       "chapter": 18,
@@ -154,7 +192,9 @@
       "filename": "0018_KEJADIAN18.mp3",
       "size_bytes": 14766028,
       "sha256": "f1694846216dd40eaf7fc0ba42aa06a0b13a7629db2fd75a0e805b96096bc97a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0018_KEJADIAN18.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0018_KEJADIAN18.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 495.438
     },
     {
       "chapter": 19,
@@ -162,7 +202,9 @@
       "filename": "0019_KEJADIAN19.mp3",
       "size_bytes": 17730822,
       "sha256": "6ac93185cd3a6005ccab6370383987ea89498aeb4c9aea213253dc8b33b00eab",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0019_KEJADIAN19.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0019_KEJADIAN19.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 618.971
     },
     {
       "chapter": 20,
@@ -170,7 +212,9 @@
       "filename": "0020_KEJADIAN20.mp3",
       "size_bytes": 10003174,
       "sha256": "39b36e113451b4566deb3ed16715f30cac4ab3d65371a6023a36c0386bc8eff3",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0020_KEJADIAN20.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0020_KEJADIAN20.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 296.986
     },
     {
       "chapter": 21,
@@ -178,7 +222,9 @@
       "filename": "0021_KEJADIAN21.mp3",
       "size_bytes": 13436918,
       "sha256": "f13eec4edfda81d03487c9c8b30faa1428b41323aa0a2f54840540c7d75042c3",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0021_KEJADIAN21.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0021_KEJADIAN21.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 440.059
     },
     {
       "chapter": 22,
@@ -186,7 +232,9 @@
       "filename": "0022_KEJADIAN22.mp3",
       "size_bytes": 11494662,
       "sha256": "82274137597543fdf438d85da75dd5df7dfe3028dcc227ceefb713bfed7b036b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0022_KEJADIAN22.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0022_KEJADIAN22.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 359.131
     },
     {
       "chapter": 23,
@@ -194,7 +242,9 @@
       "filename": "0023_KEJADIAN23.mp3",
       "size_bytes": 10054583,
       "sha256": "45c0b499777ed55439d1532aa935cf2f148173ad2931a4ba734dd59ea119681e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0023_KEJADIAN23.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0023_KEJADIAN23.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 299.128
     },
     {
       "chapter": 24,
@@ -202,7 +252,9 @@
       "filename": "0024_KEJADIAN24.mp3",
       "size_bytes": 26717989,
       "sha256": "38425b2ddfcda8fa59a5d73ef227305c53819f7805cdd5f6524a8bb04179abdc",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0024_KEJADIAN24.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0024_KEJADIAN24.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 993.437
     },
     {
       "chapter": 25,
@@ -210,7 +262,9 @@
       "filename": "0025_KEJADIAN25.mp3",
       "size_bytes": 13357924,
       "sha256": "6e6aff1983cedc5089f9c78ec746c8de61e66f844d111db5f9c650a4e5dd0af8",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0025_KEJADIAN25.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0025_KEJADIAN25.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 436.767
     },
     {
       "chapter": 26,
@@ -218,7 +272,9 @@
       "filename": "0026_KEJADIAN26.mp3",
       "size_bytes": 15729006,
       "sha256": "130f97a643de05f039e2e697dde6eb2ecf999e05daff220166aaa2f89a44d836",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0026_KEJADIAN26.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0026_KEJADIAN26.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 535.562
     },
     {
       "chapter": 27,
@@ -226,7 +282,9 @@
       "filename": "0027_KEJADIAN27.mp3",
       "size_bytes": 21362678,
       "sha256": "a1fadfdf2c8fa5bdf5bc4fdc2cf674f3665cc5ed56f9ad8fb7c5e56a902f4039",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0027_KEJADIAN27.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0027_KEJADIAN27.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 770.299
     },
     {
       "chapter": 28,
@@ -234,7 +292,9 @@
       "filename": "0028_KEJADIAN28.mp3",
       "size_bytes": 11438864,
       "sha256": "4b7eb264782247c5b55c2c51e82ec6c6b78f13530529a781b40b5de35a669f01",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0028_KEJADIAN28.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0028_KEJADIAN28.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 356.807
     },
     {
       "chapter": 29,
@@ -242,7 +302,9 @@
       "filename": "0029_KEJADIAN29.mp3",
       "size_bytes": 14623713,
       "sha256": "7c9ffca83f9754d69563d08f650d619621da36026af92e311786a274ef86cff5",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0029_KEJADIAN29.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0029_KEJADIAN29.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 489.509
     },
     {
       "chapter": 30,
@@ -250,7 +312,9 @@
       "filename": "0030_KEJADIAN30.mp3",
       "size_bytes": 17292592,
       "sha256": "83c0eaddb71cc0dc55747383df0d16f13f399e26c28148c187113b17389638b3",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0030_KEJADIAN30.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0030_KEJADIAN30.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 600.712
     },
     {
       "chapter": 31,
@@ -258,7 +322,9 @@
       "filename": "0031_KEJADIAN31.mp3",
       "size_bytes": 20997173,
       "sha256": "f1af46a8744168d937c8961bd50f366ddb3de5e8b6f0179b52f86a7ae3eab39a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0031_KEJADIAN31.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0031_KEJADIAN31.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 755.069
     },
     {
       "chapter": 32,
@@ -266,7 +332,9 @@
       "filename": "0032_KEJADIAN32.mp3",
       "size_bytes": 14035645,
       "sha256": "85ef20bcb79db9bc082105bb369661566f46865f023562e7ec02f023a7b9cb33",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0032_KEJADIAN32.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0032_KEJADIAN32.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 465.006
     },
     {
       "chapter": 33,
@@ -274,7 +342,9 @@
       "filename": "0033_KEJADIAN33.mp3",
       "size_bytes": 9732964,
       "sha256": "6eee68ee2e751b870e18e32aae7bb0c7e6643408a687224f3af070ca2265d31e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0033_KEJADIAN33.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0033_KEJADIAN33.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 285.727
     },
     {
       "chapter": 34,
@@ -282,7 +352,9 @@
       "filename": "0034_KEJADIAN34.mp3",
       "size_bytes": 12993672,
       "sha256": "430f67e755106ad7f0df9f2a51de8fde3f637ccfaf275806a7f1e0de92308cbf",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0034_KEJADIAN34.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0034_KEJADIAN34.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 421.59
     },
     {
       "chapter": 35,
@@ -290,7 +362,9 @@
       "filename": "0035_KEJADIAN35.mp3",
       "size_bytes": 11976151,
       "sha256": "6d5fa32f4ded449267f688684e1f86dd5c0001d93388cea66c231636757eb6ae",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0035_KEJADIAN35.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0035_KEJADIAN35.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 379.193
     },
     {
       "chapter": 36,
@@ -298,7 +372,9 @@
       "filename": "0036_KEJADIAN36.mp3",
       "size_bytes": 15601738,
       "sha256": "a60cf70ab638a72c3da7ee650105951dd7c0dec7db92e212f07c7b2a769c7329",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0036_KEJADIAN36.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0036_KEJADIAN36.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 530.26
     },
     {
       "chapter": 37,
@@ -306,7 +382,9 @@
       "filename": "0037_KEJADIAN37.mp3",
       "size_bytes": 15841855,
       "sha256": "b94826f444dc59dd70b77d20463a8eebe9a519e5da612fcdac41dc99cb53b226",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0037_KEJADIAN37.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0037_KEJADIAN37.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 540.264
     },
     {
       "chapter": 38,
@@ -314,7 +392,9 @@
       "filename": "0038_KEJADIAN38.mp3",
       "size_bytes": 13582368,
       "sha256": "967ccecfdb4df3fa39f10b36daba4065d2a389256773eeaf6c04d1c723b54e9f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0038_KEJADIAN38.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0038_KEJADIAN38.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 446.119
     },
     {
       "chapter": 39,
@@ -322,7 +402,9 @@
       "filename": "0039_KEJADIAN39.mp3",
       "size_bytes": 11438864,
       "sha256": "8af34fa8e4045f790ace7326fbe5eca9b42aa58bb482405df8ff0754f783cd9e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0039_KEJADIAN39.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0039_KEJADIAN39.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 356.807
     },
     {
       "chapter": 40,
@@ -330,7 +412,9 @@
       "filename": "0040_KEJADIAN40.mp3",
       "size_bytes": 10005682,
       "sha256": "16d8ba74d44a211ef0ada2bc8f7cef2e337319fcbc5121349d7c8311e88bd0f1",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0040_KEJADIAN40.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0040_KEJADIAN40.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 297.091
     },
     {
       "chapter": 41,
@@ -338,7 +422,9 @@
       "filename": "0041_KEJADIAN41.mp3",
       "size_bytes": 20977738,
       "sha256": "325f3ab27e307d6285400d596f66f6fd35c42aaeff0b33e9132cf4a8539c544c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0041_KEJADIAN41.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0041_KEJADIAN41.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 754.26
     },
     {
       "chapter": 42,
@@ -346,7 +432,9 @@
       "filename": "0042_KEJADIAN42.mp3",
       "size_bytes": 16411743,
       "sha256": "0d1bc31485a1391dcce9e811fce4b5b449312cb3c8788315f45d41ddf6cb19c5",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0042_KEJADIAN42.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0042_KEJADIAN42.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 564.01
     },
     {
       "chapter": 43,
@@ -354,7 +442,9 @@
       "filename": "0043_KEJADIAN43.mp3",
       "size_bytes": 15580422,
       "sha256": "42d2e7674135b88bf0ffcce966ceee7a07762f711c871b867b5fa0cb606a6e4f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0043_KEJADIAN43.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0043_KEJADIAN43.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 529.371
     },
     {
       "chapter": 44,
@@ -362,7 +452,9 @@
       "filename": "0044_KEJADIAN44.mp3",
       "size_bytes": 15095171,
       "sha256": "9ba8a40a39a736b42026015c62df94f95b71899370c0ba362784c5b96908c24e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0044_KEJADIAN44.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0044_KEJADIAN44.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 509.153
     },
     {
       "chapter": 45,
@@ -370,7 +462,9 @@
       "filename": "0045_KEJADIAN45.mp3",
       "size_bytes": 13313411,
       "sha256": "9ea90e33195f9922434cc1ca22e86d262d2a88019025da4fd30d5f90cb30ae93",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0045_KEJADIAN45.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0045_KEJADIAN45.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 434.913
     },
     {
       "chapter": 46,
@@ -378,7 +472,9 @@
       "filename": "0046_KEJADIAN46.mp3",
       "size_bytes": 13966054,
       "sha256": "3cb5bf6600d813c80846a093b7f70a248e3cd8a993ce78e7f8d2be249cd8b4b1",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0046_KEJADIAN46.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0046_KEJADIAN46.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 462.106
     },
     {
       "chapter": 47,
@@ -386,7 +482,9 @@
       "filename": "0047_KEJADIAN47.mp3",
       "size_bytes": 15711452,
       "sha256": "ab97426c69c78f882ce977281aa4245b54c0b72da2d3602627958134db016197",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0047_KEJADIAN47.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0047_KEJADIAN47.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 534.831
     },
     {
       "chapter": 48,
@@ -394,7 +492,9 @@
       "filename": "0048_KEJADIAN48.mp3",
       "size_bytes": 13669512,
       "sha256": "252d26dc93ab694a9267a85aad49b9f7ff1b9e0f22766cc2bb063b75c61edaa3",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0048_KEJADIAN48.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0048_KEJADIAN48.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 449.75
     },
     {
       "chapter": 49,
@@ -402,7 +502,9 @@
       "filename": "0049_KEJADIAN49.mp3",
       "size_bytes": 18266228,
       "sha256": "27a2aac26c49d319018d6e026a897c5f5ab0929da4f0585ef5b3af0024a92a09",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0049_KEJADIAN49.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0049_KEJADIAN49.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 641.28
     },
     {
       "chapter": 50,
@@ -410,7 +512,9 @@
       "filename": "0050_KEJADIAN50.mp3",
       "size_bytes": 14310244,
       "sha256": "b0e3d59bcc9025fa9c44a661aba314b986876fc5297da5129c320d76f34f1f69",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0050_KEJADIAN50.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/genesis-v1/0050_KEJADIAN50.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 476.447
     }
   ],
   "images": [

@@ -5,7 +5,11 @@
     "name": "Kolose",
     "testament": "new",
     "chapters": 4,
-    "availability": "available"
+    "availability": "available",
+    "audio_quality": {
+      "decode_clean": 0,
+      "needs_repair": 4
+    }
   },
   "release": {
     "tag": "new-testament-v1",
@@ -19,7 +23,8 @@
       "filename": "1108_KOLOSE1.mp3",
       "size_bytes": 1413120,
       "sha256": "f00d1ae88b0fff4a540e2df8699e7084d58a2f475553d6db7e62b8928cef8573",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1108_KOLOSE1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1108_KOLOSE1.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 2,
@@ -27,7 +32,8 @@
       "filename": "1109_KOLOSE2.mp3",
       "size_bytes": 1105920,
       "sha256": "38dfdb2e4777c7d51d988b6c1007538aa05e37287c713799d133f82abade8723",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1109_KOLOSE2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1109_KOLOSE2.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 3,
@@ -35,7 +41,8 @@
       "filename": "1110_KOLOSE3.mp3",
       "size_bytes": 1105920,
       "sha256": "46634ee6984066bc62febf8269a37c9b2e08c2141593a14c209de79fc840bf23",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1110_KOLOSE3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1110_KOLOSE3.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 4,
@@ -43,7 +50,8 @@
       "filename": "1111_KOLOSE4.mp3",
       "size_bytes": 1044480,
       "sha256": "75a1ce74cc8f2d792719e9041b86c09a1c8480590fdd8b35e5fb1a95e8dd252a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1111_KOLOSE4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1111_KOLOSE4.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": []

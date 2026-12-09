@@ -4,7 +4,11 @@
     "id": "LEV",
     "name": "Imamat",
     "testament": "old",
-    "chapters": 27
+    "chapters": 27,
+    "audio_quality": {
+      "decode_clean": 27,
+      "needs_repair": 0
+    }
   },
   "release": {
     "tag": "old-testament-v1",
@@ -18,7 +22,9 @@
       "filename": "0091_IMAMAT1.mp3",
       "size_bytes": 9448849,
       "sha256": "43fbb6944588c991b8e7efc0e98865815b1ba75888731702288f7e9f7616882d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0091_IMAMAT1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0091_IMAMAT1.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 338.155
     },
     {
       "chapter": 2,
@@ -26,7 +32,9 @@
       "filename": "0092_IMAMAT2.mp3",
       "size_bytes": 8823164,
       "sha256": "c4704443418e92129333cc3123c04e4852b8bb61b4ea5b23b9a88824ac40f7ed",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0092_IMAMAT2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0092_IMAMAT2.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 312.085
     },
     {
       "chapter": 3,
@@ -34,7 +42,9 @@
       "filename": "0093_IMAMAT3.mp3",
       "size_bytes": 8741035,
       "sha256": "f89721146fbe20defdb1b65f7cccc2c3418f7c39c19c597e99756fda8d3c4108",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0093_IMAMAT3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0093_IMAMAT3.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 308.663
     },
     {
       "chapter": 4,
@@ -42,7 +52,9 @@
       "filename": "0094_IMAMAT4.mp3",
       "size_bytes": 17325081,
       "sha256": "a67a84434ff190ee0256502611e0bffa9f0a0ba893de31361e3349ff98c92d14",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0094_IMAMAT4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0094_IMAMAT4.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 666.331
     },
     {
       "chapter": 5,
@@ -50,7 +62,9 @@
       "filename": "0095_IMAMAT5.mp3",
       "size_bytes": 12597336,
       "sha256": "0d73b151d151c65e391c81ea63e1176d84371eb6f1478b7c4857622f25ad58f2",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0095_IMAMAT5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0095_IMAMAT5.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 469.342
     },
     {
       "chapter": 6,
@@ -58,7 +72,9 @@
       "filename": "0096_IMAMAT6.mp3",
       "size_bytes": 15560248,
       "sha256": "d74370869d3e29d28a21e0b311c9e0384baaa619ed204e940ba476db314272cf",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0096_IMAMAT6.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0096_IMAMAT6.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 592.797
     },
     {
       "chapter": 7,
@@ -66,7 +82,9 @@
       "filename": "0097_IMAMAT7.mp3",
       "size_bytes": 16969607,
       "sha256": "287ba9814ce912babb4741ad64f1a6e9f2692749ee90c3366072a7ac6f4b1c09",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0097_IMAMAT7.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0097_IMAMAT7.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 651.52
     },
     {
       "chapter": 8,
@@ -74,7 +92,9 @@
       "filename": "0098_IMAMAT8.mp3",
       "size_bytes": 15695040,
       "sha256": "1d7fd5a38e2f857802ab9eefd3fb361442b8588656ace43d09f3dba438d5095f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0098_IMAMAT8.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0098_IMAMAT8.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 598.413
     },
     {
       "chapter": 9,
@@ -82,7 +102,9 @@
       "filename": "0099_IMAMAT9.mp3",
       "size_bytes": 10744731,
       "sha256": "9d0a471f88a391b0a69cacabdea5eee6528798b22dfe7c55c09c2d241595a77b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0099_IMAMAT9.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0099_IMAMAT9.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 392.15
     },
     {
       "chapter": 10,
@@ -90,7 +112,9 @@
       "filename": "0100_IMAMAT10.mp3",
       "size_bytes": 10647558,
       "sha256": "bd6d8b79fd01cafcfbf74f2f0bf803d566b66c5d36c34a83b382b7bce0b26823",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0100_IMAMAT10.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0100_IMAMAT10.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 388.101
     },
     {
       "chapter": 11,
@@ -98,7 +122,9 @@
       "filename": "0101_IMAMAT11.mp3",
       "size_bytes": 21027156,
       "sha256": "1883e00cfe2f31d319494b9f1af225d267adcfde5da06cf5aa298d18e76760b4",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0101_IMAMAT11.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0101_IMAMAT11.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 820.585
     },
     {
       "chapter": 12,
@@ -106,7 +132,9 @@
       "filename": "0102_IMAMAT12.mp3",
       "size_bytes": 6360551,
       "sha256": "be8b8f4273a695f55f3170b3c5ab72f4bc9ac84ac49710fbf2a970749a7aa861",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0102_IMAMAT12.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0102_IMAMAT12.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 209.476
     },
     {
       "chapter": 13,
@@ -114,7 +142,9 @@
       "filename": "0103_IMAMAT13.mp3",
       "size_bytes": 26095956,
       "sha256": "4346fbcc97331097507b34941d473cc0f655959bb53e1e4d2ce471915387661b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0103_IMAMAT13.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0103_IMAMAT13.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 1031.784
     },
     {
       "chapter": 14,
@@ -122,7 +152,9 @@
       "filename": "0104_IMAMAT14.mp3",
       "size_bytes": 25739228,
       "sha256": "ce7240bad8bbdc7b346994857898d9148fa2d7d9ed9861ee584e3c08d8ed8696",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0104_IMAMAT14.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0104_IMAMAT14.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 1016.921
     },
     {
       "chapter": 15,
@@ -130,7 +162,9 @@
       "filename": "0105_IMAMAT15.mp3",
       "size_bytes": 17189037,
       "sha256": "a2aa5606579f2ea1ead48e00796d629a9cd90557f2e4d6d1c9a28de73ff5a00c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0105_IMAMAT15.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0105_IMAMAT15.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 660.663
     },
     {
       "chapter": 16,
@@ -138,7 +172,9 @@
       "filename": "0106_IMAMAT16.mp3",
       "size_bytes": 18719395,
       "sha256": "f7768aea064bb70d56870de9e5e21c6f0cc3e0032557e354526f14aac839bac0",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0106_IMAMAT16.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0106_IMAMAT16.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 724.428
     },
     {
       "chapter": 17,
@@ -146,7 +182,9 @@
       "filename": "0107_IMAMAT17.mp3",
       "size_bytes": 9729720,
       "sha256": "d4cb9bf7f1196426c1ea5052cd2286800fe876d41683083ea7e983f844cc80fd",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0107_IMAMAT17.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0107_IMAMAT17.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 349.858
     },
     {
       "chapter": 18,
@@ -154,7 +192,9 @@
       "filename": "0108_IMAMAT18.mp3",
       "size_bytes": 12199231,
       "sha256": "580c8e21bfc0ed4d17fc603f39498dec00817447913c2e6ec502e36d09f783e0",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0108_IMAMAT18.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0108_IMAMAT18.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 452.754
     },
     {
       "chapter": 19,
@@ -162,7 +202,9 @@
       "filename": "0109_IMAMAT19.mp3",
       "size_bytes": 15948325,
       "sha256": "b07daab1c36df80c5fd031c0cf2d1e26fdf72978e10aac05132603e704cd0934",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0109_IMAMAT19.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0109_IMAMAT19.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 608.967
     },
     {
       "chapter": 20,
@@ -170,7 +212,9 @@
       "filename": "0110_IMAMAT20.mp3",
       "size_bytes": 15011052,
       "sha256": "ca89b2222868a91d0d0f0ea8cb3b60c7af0e77c80e5aeaf595f887c6b07e8b97",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0110_IMAMAT20.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0110_IMAMAT20.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 569.913
     },
     {
       "chapter": 21,
@@ -178,7 +222,9 @@
       "filename": "0111_IMAMAT21.mp3",
       "size_bytes": 11289543,
       "sha256": "50123b2f267b5276306fc12172d886d0c9dd92c11a90ba21b20334add543a456",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0111_IMAMAT21.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0111_IMAMAT21.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 414.851
     },
     {
       "chapter": 22,
@@ -186,7 +232,9 @@
       "filename": "0112_IMAMAT22.mp3",
       "size_bytes": 15690027,
       "sha256": "7f722299d0a75c00569f750c03862c1a5dad2ff2af39810b51bc2300b7ea78e5",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0112_IMAMAT22.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0112_IMAMAT22.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 598.204
     },
     {
       "chapter": 23,
@@ -194,7 +242,9 @@
       "filename": "0113_IMAMAT23.mp3",
       "size_bytes": 20119349,
       "sha256": "25340b88a3674094b0cedd34ff9030b445b8685d7733f8a8c97100394aa97146",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0113_IMAMAT23.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0113_IMAMAT23.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 782.759
     },
     {
       "chapter": 24,
@@ -202,7 +252,9 @@
       "filename": "0114_IMAMAT24.mp3",
       "size_bytes": 9664518,
       "sha256": "2838361f06df0dd781ec230ca6ed0257936d206d730c347a82b72bb77322303b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0114_IMAMAT24.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0114_IMAMAT24.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 347.141
     },
     {
       "chapter": 25,
@@ -210,7 +262,9 @@
       "filename": "0115_IMAMAT25.mp3",
       "size_bytes": 24620769,
       "sha256": "de98c7533c012e49f9286df47429c1530437b0ae1072eb0d168ebfba9a5638de",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0115_IMAMAT25.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0115_IMAMAT25.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 970.318
     },
     {
       "chapter": 26,
@@ -218,7 +272,9 @@
       "filename": "0116_IMAMAT26.mp3",
       "size_bytes": 20602092,
       "sha256": "3c66f8e33bea486fcd85c6eee6bd485fd93600ad36a46a82a686106c05c5ed94",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0116_IMAMAT26.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0116_IMAMAT26.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 802.874
     },
     {
       "chapter": 27,
@@ -226,7 +282,9 @@
       "filename": "0117_IMAMAT27.mp3",
       "size_bytes": 15957102,
       "sha256": "2fe92906a51992454c5f5d2e37a899c7ebcc7512ba1dda4b67b8cf849922a670",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0117_IMAMAT27.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0117_IMAMAT27.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 609.332
     }
   ],
   "images": []

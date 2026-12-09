@@ -4,7 +4,11 @@
     "id": "MIC",
     "name": "Mikha",
     "testament": "old",
-    "chapters": 7
+    "chapters": 7,
+    "audio_quality": {
+      "decode_clean": 0,
+      "needs_repair": 7
+    }
   },
   "release": {
     "tag": "old-testament-v1",
@@ -18,7 +22,8 @@
       "filename": "0894_MIKHA1.mp3",
       "size_bytes": 552960,
       "sha256": "4bd17f2cd1410bf5883e93a691a391dc5ea3b7bbf6b13194ade5ab4e019ca548",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0894_MIKHA1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0894_MIKHA1.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 2,
@@ -26,7 +31,8 @@
       "filename": "0895_MIKHA2.mp3",
       "size_bytes": 491520,
       "sha256": "6898ef710f1f9066e2ae6e6256cba653371adbcb4a6c0e9bc6e6ff0bb89dbcfb",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0895_MIKHA2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0895_MIKHA2.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 3,
@@ -34,7 +40,8 @@
       "filename": "0896_MIKHA3.mp3",
       "size_bytes": 430080,
       "sha256": "5356cdf4b885272bb27caa5e196bdf2d182be1d2e1ed24949d2d7c5999c1db45",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0896_MIKHA3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0896_MIKHA3.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 4,
@@ -42,7 +49,8 @@
       "filename": "0897_MIKHA4.mp3",
       "size_bytes": 552960,
       "sha256": "4f99be02f93368076c826916d79ffea51af5cbd9897f0f41df149452d1cdd998",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0897_MIKHA4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0897_MIKHA4.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 5,
@@ -50,7 +58,8 @@
       "filename": "0898_MIKHA5.mp3",
       "size_bytes": 491520,
       "sha256": "dc75216c4e5f481ead46a0dbdf78e3a10b29743ba1d6227c2679c638a55c322d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0898_MIKHA5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0898_MIKHA5.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 6,
@@ -58,7 +67,8 @@
       "filename": "0899_MIKHA6.mp3",
       "size_bytes": 552960,
       "sha256": "4f97ab51e406ace9f80f5abb71131db29f56a78a532d7d11fa9eb9dfc840cc7d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0899_MIKHA6.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0899_MIKHA6.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 7,
@@ -66,7 +76,8 @@
       "filename": "0900_MIKHA7.mp3",
       "size_bytes": 711384,
       "sha256": "8a90d0c423cca2bdb3c1932e45c43aa410cd5f944400d27764b2f124d8bf40d2",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0900_MIKHA7.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0900_MIKHA7.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": []

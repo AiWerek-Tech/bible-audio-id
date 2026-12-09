@@ -5,7 +5,11 @@
     "name": "Kisah Para Rasul",
     "testament": "new",
     "chapters": 28,
-    "availability": "available"
+    "availability": "available",
+    "audio_quality": {
+      "decode_clean": 0,
+      "needs_repair": 28
+    }
   },
   "release": {
     "tag": "new-testament-v1",
@@ -19,7 +23,8 @@
       "filename": "1019_KISAHPARARASUL01.mp3",
       "size_bytes": 1254308,
       "sha256": "0e43318ec0d375a52d9b2a5d067cb3a1154670e3a2d72b26cfe3a8079858564f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1019_KISAHPARARASUL01.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1019_KISAHPARARASUL01.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 2,
@@ -27,7 +32,8 @@
       "filename": "1020_KISAHPARARASUL02.mp3",
       "size_bytes": 1658880,
       "sha256": "8d6844df5753c06e56d5dd011b5ba3b414634b634780bd49dd103664e500dc6c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1020_KISAHPARARASUL02.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1020_KISAHPARARASUL02.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 3,
@@ -35,7 +41,8 @@
       "filename": "1021_KISAHPARARASUL03.mp3",
       "size_bytes": 1167360,
       "sha256": "366c72f0f7a3cbaad66705bbd09269b20f40693e5edc3f207d6a63306f76c78d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1021_KISAHPARARASUL03.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1021_KISAHPARARASUL03.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 4,
@@ -43,7 +50,8 @@
       "filename": "1022_KISAHPARARASUL04.mp3",
       "size_bytes": 1474560,
       "sha256": "d56e8bff5d26855eafad9427199ffa593e77444132d15f6614b27c67f6b57f68",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1022_KISAHPARARASUL04.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1022_KISAHPARARASUL04.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 5,
@@ -51,7 +59,8 @@
       "filename": "1023_KISAHPARARASUL05.mp3",
       "size_bytes": 1597440,
       "sha256": "a42e683f880a37582e0318ba44fc0c1a3c25cd7b8f80efedc1656e6130851cef",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1023_KISAHPARARASUL05.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1023_KISAHPARARASUL05.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 6,
@@ -59,7 +68,8 @@
       "filename": "1024_KISAHPARARASUL06.mp3",
       "size_bytes": 921600,
       "sha256": "22f3ec2a076ee1df2c1b6ba39b79524c76e0be7ddff044d20c7cfe6b7959f778",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1024_KISAHPARARASUL06.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1024_KISAHPARARASUL06.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 7,
@@ -67,7 +77,8 @@
       "filename": "1025_KISAHPARARASUL07.mp3",
       "size_bytes": 2088960,
       "sha256": "ef6ae6999caa61b3bced22d588025bc60be5321f79d46c67a3caad1a8d59761c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1025_KISAHPARARASUL07.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1025_KISAHPARARASUL07.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 8,
@@ -75,7 +86,8 @@
       "filename": "1026_KISAHPARARASUL08.mp3",
       "size_bytes": 1536000,
       "sha256": "43de6740b63485d8faa4eb94c247c188753fa9ad9b2cc2cf31951c3db5f40579",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1026_KISAHPARARASUL08.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1026_KISAHPARARASUL08.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 9,
@@ -83,7 +95,8 @@
       "filename": "1027_KISAHPARARASUL09.mp3",
       "size_bytes": 1658880,
       "sha256": "10939d2d469ef719692e061da79aabb99d721784f5ed5436af1f0c56de948fcc",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1027_KISAHPARARASUL09.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1027_KISAHPARARASUL09.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 10,
@@ -91,7 +104,8 @@
       "filename": "1028_KISAHPARARASUL10.mp3",
       "size_bytes": 1720320,
       "sha256": "0e7c6995a8f54ae793d70b9dc24f9149af5921c12e2ad11f2bade2d1d581b33c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1028_KISAHPARARASUL10.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1028_KISAHPARARASUL10.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 11,
@@ -99,7 +113,8 @@
       "filename": "1029_KISAHPARARASUL11.mp3",
       "size_bytes": 1167360,
       "sha256": "542047c62de009ef63ce9b79a7f0d1c07be1e48b31ad84da8c17709e0bdb2c3b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1029_KISAHPARARASUL11.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1029_KISAHPARARASUL11.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 12,
@@ -107,7 +122,8 @@
       "filename": "1030_KISAHPARARASUL12.mp3",
       "size_bytes": 1219827,
       "sha256": "87bcbe07fb6cdc894622db04193b61ee8f7a19fa311a614cd7a36e2ac6ce68b0",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1030_KISAHPARARASUL12.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1030_KISAHPARARASUL12.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 13,
@@ -115,7 +131,8 @@
       "filename": "1031_KISAHPARARASUL13.mp3",
       "size_bytes": 1966080,
       "sha256": "8e2c00d92259986bcd83cb1c8380d0893ef3d4c0d0c37c96792c6865c73e4c17",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1031_KISAHPARARASUL13.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1031_KISAHPARARASUL13.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 14,
@@ -123,7 +140,8 @@
       "filename": "1032_KISAHPARARASUL14.mp3",
       "size_bytes": 1290240,
       "sha256": "8ac2be6eeddaa6205f61d3c7162633a2af3dad3ba825cf516217943f13a3e2db",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1032_KISAHPARARASUL14.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1032_KISAHPARARASUL14.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 15,
@@ -131,7 +149,8 @@
       "filename": "1033_KISAHPARARASUL15.mp3",
       "size_bytes": 1536000,
       "sha256": "518a2bff6a0731827f9950984406e2fa0b1a29ccdc9c9646bd4d2655a9519b50",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1033_KISAHPARARASUL15.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1033_KISAHPARARASUL15.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 16,
@@ -139,7 +158,8 @@
       "filename": "1034_KISAHPARARASUL16.mp3",
       "size_bytes": 1658880,
       "sha256": "516f9058e5c1ba620ca60ffe2e2c6fd20a3b8c86cf7bc4b409cae1afd7f481c5",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1034_KISAHPARARASUL16.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1034_KISAHPARARASUL16.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 17,
@@ -147,7 +167,8 @@
       "filename": "1035_KISAHPARARASUL17.mp3",
       "size_bytes": 1536000,
       "sha256": "c8d3e390c55fc7b22276245aec1fffbfa4c76dffeaea70db70457d5d45d8cd52",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1035_KISAHPARARASUL17.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1035_KISAHPARARASUL17.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 18,
@@ -155,7 +176,8 @@
       "filename": "1036_KISAHPARARASUL18.mp3",
       "size_bytes": 1290240,
       "sha256": "458751b695c3012b800ddd5461af469617697987d9d39c79377594d889e14ddd",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1036_KISAHPARARASUL18.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1036_KISAHPARARASUL18.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 19,
@@ -163,7 +185,8 @@
       "filename": "1037_KISAHPARARASUL19.mp3",
       "size_bytes": 1658880,
       "sha256": "cbe685603c925847bda9d2fd2cf47ca28bf683a644be769fea2927b51448fea5",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1037_KISAHPARARASUL19.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1037_KISAHPARARASUL19.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 20,
@@ -171,7 +194,8 @@
       "filename": "1038_KISAHPARARASUL20.mp3",
       "size_bytes": 1531625,
       "sha256": "691fb8174a43d0d030dc47064bf77d58a2c445a5515ef0230e4e4d1acef48b0c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1038_KISAHPARARASUL20.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1038_KISAHPARARASUL20.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 21,
@@ -179,7 +203,8 @@
       "filename": "1039_KISAHPARARASUL21.mp3",
       "size_bytes": 1658880,
       "sha256": "9816458b94a286879e5b1e49c255485f7fa8694c4c35d9483c660a0095453b6c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1039_KISAHPARARASUL21.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1039_KISAHPARARASUL21.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 22,
@@ -187,7 +212,8 @@
       "filename": "1040_KISAHPARARASUL22.mp3",
       "size_bytes": 1351680,
       "sha256": "f4dd68506f748bb10bf6ee9f5f80aa1af3f7763a7e150b8c57f8dfd202890246",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1040_KISAHPARARASUL22.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1040_KISAHPARARASUL22.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 23,
@@ -195,7 +221,8 @@
       "filename": "1041_KISAHPARARASUL23.mp3",
       "size_bytes": 1443652,
       "sha256": "c45d87b850fd865a3559858d0e7b08ac7bfd1b7d0443b1eea19dfda3f35be13d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1041_KISAHPARARASUL23.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1041_KISAHPARARASUL23.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 24,
@@ -203,7 +230,8 @@
       "filename": "1042_KISAHPARARASUL24.mp3",
       "size_bytes": 1167360,
       "sha256": "e8933101cecd70f12732061bcae4d6eb2962c02a9d45d585543d3c7928903d53",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1042_KISAHPARARASUL24.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1042_KISAHPARARASUL24.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 25,
@@ -211,7 +239,8 @@
       "filename": "1043_KISAHPARARASUL25.mp3",
       "size_bytes": 1228800,
       "sha256": "78718be10304765c1e93bad37c206dad7f177492874f900b8e7677d8ccb54641",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1043_KISAHPARARASUL25.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1043_KISAHPARARASUL25.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 26,
@@ -219,7 +248,8 @@
       "filename": "1044_KISAHPARARASUL26.mp3",
       "size_bytes": 1290240,
       "sha256": "ba8a72df8429482b247756b925b5ed8e7aac9b77eb027a3decb51a7ac29fa2a9",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1044_KISAHPARARASUL26.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1044_KISAHPARARASUL26.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 27,
@@ -227,7 +257,8 @@
       "filename": "1045_KISAHPARARASUL27.mp3",
       "size_bytes": 1781572,
       "sha256": "00175bed73be2a56f36447f09027f0add2cf3954ae2d4cf743e9df81666b916b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1045_KISAHPARARASUL27.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1045_KISAHPARARASUL27.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 28,
@@ -235,7 +266,8 @@
       "filename": "1046_KISAHPARARASUL28.mp3",
       "size_bytes": 1351680,
       "sha256": "50b24191b0693e9f2d25d839732298eba348a15312695981e8e0f4fd4432a44a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1046_KISAHPARARASUL28.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1046_KISAHPARARASUL28.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": []

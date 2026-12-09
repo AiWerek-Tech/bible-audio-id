@@ -4,7 +4,11 @@
     "id": "1SA",
     "name": "1 Samuel",
     "testament": "old",
-    "chapters": 31
+    "chapters": 31,
+    "audio_quality": {
+      "decode_clean": 31,
+      "needs_repair": 0
+    }
   },
   "release": {
     "tag": "old-testament-v1",
@@ -18,7 +22,9 @@
       "filename": "0237_1SAMUEL1.mp3",
       "size_bytes": 15791048,
       "sha256": "53c8a18701c602797b6c270a5a1ce90031d39ba00fc238a643e9a336c4948f47",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0237_1SAMUEL1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0237_1SAMUEL1.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 571.69
     },
     {
       "chapter": 2,
@@ -26,7 +32,9 @@
       "filename": "0238_1SAMUEL2.mp3",
       "size_bytes": 18048654,
       "sha256": "b9d66a0ca88b91d0f83571a5eb1284ae48bd05e024a6046130fd768cc8f23b65",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0238_1SAMUEL2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0238_1SAMUEL2.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 665.757
     },
     {
       "chapter": 3,
@@ -34,7 +42,9 @@
       "filename": "0239_1SAMUEL3.mp3",
       "size_bytes": 10630088,
       "sha256": "b70c1538ec58f8340fdf9e817c1592dd61c0422c62e696a43a2271bfd7138448",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0239_1SAMUEL3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0239_1SAMUEL3.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 356.65
     },
     {
       "chapter": 4,
@@ -42,7 +52,9 @@
       "filename": "0240_1SAMUEL4.mp3",
       "size_bytes": 12568582,
       "sha256": "4ec92fa73192a8464f1694636ad841990fd74d0952e66e7d27e5dc47c92259bc",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0240_1SAMUEL4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0240_1SAMUEL4.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 437.42
     },
     {
       "chapter": 5,
@@ -50,7 +62,9 @@
       "filename": "0241_1SAMUEL5.mp3",
       "size_bytes": 7393843,
       "sha256": "e8fdb19a6a81fdb4a46fb5d289375299b75420fc0ee9ade674d5419b9bce3663",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0241_1SAMUEL5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0241_1SAMUEL5.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 221.806
     },
     {
       "chapter": 6,
@@ -58,7 +72,9 @@
       "filename": "0242_1SAMUEL6.mp3",
       "size_bytes": 12087745,
       "sha256": "8dac9ceeb64be9f5bb2e17f329cc7b16b0e114be18699608afbf4157756dfe8c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0242_1SAMUEL6.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0242_1SAMUEL6.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 417.385
     },
     {
       "chapter": 7,
@@ -66,7 +82,9 @@
       "filename": "0243_1SAMUEL7.mp3",
       "size_bytes": 9039569,
       "sha256": "9d3bbda21aef573cb238e1562effa01f7b3e1c9a24289ae80730031543e85f5f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0243_1SAMUEL7.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0243_1SAMUEL7.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 290.377
     },
     {
       "chapter": 8,
@@ -74,7 +92,9 @@
       "filename": "0244_1SAMUEL8.mp3",
       "size_bytes": 9237682,
       "sha256": "8e5dff07cc9357f22140cd495b022afd524ac30e0ec228431bbf66a8ccdd4022",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0244_1SAMUEL8.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0244_1SAMUEL8.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 298.632
     },
     {
       "chapter": 9,
@@ -82,7 +102,9 @@
       "filename": "0245_1SAMUEL9.mp3",
       "size_bytes": 14268865,
       "sha256": "56f246eab95d30a69c2cab70668ee21aa25055fa4c91bb3b821d01b9b545964c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0245_1SAMUEL9.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0245_1SAMUEL9.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 508.264
     },
     {
       "chapter": 10,
@@ -90,7 +112,9 @@
       "filename": "0246_1SAMUEL10.mp3",
       "size_bytes": 13882046,
       "sha256": "c07822c91b99a4ad05c941e4d4e307a3c0030ec712e2f18e761ea6e4ff734bd6",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0246_1SAMUEL10.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0246_1SAMUEL10.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 492.147
     },
     {
       "chapter": 11,
@@ -98,7 +122,9 @@
       "filename": "0247_1SAMUEL11.mp3",
       "size_bytes": 8950546,
       "sha256": "a2a19eb37335deca1ad7c2b5f12969b1ffddbfa113bda30ad1ce56210e6b8df2",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0247_1SAMUEL11.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0247_1SAMUEL11.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 286.668
     },
     {
       "chapter": 12,
@@ -106,7 +132,9 @@
       "filename": "0248_1SAMUEL12.mp3",
       "size_bytes": 12336642,
       "sha256": "7a9ccb32e2a559a7bd1ea639b3c4e1a2f7b2da5873db7b9012bb3707482b92f7",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0248_1SAMUEL12.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0248_1SAMUEL12.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 427.755
     },
     {
       "chapter": 13,
@@ -114,7 +142,9 @@
       "filename": "0249_1SAMUEL13.mp3",
       "size_bytes": 10840766,
       "sha256": "b428d0ca103e51a5c297bc12db64be3c6b219b0eaf2ae696a851c4e019b15e66",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0249_1SAMUEL13.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0249_1SAMUEL13.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 365.427
     },
     {
       "chapter": 14,
@@ -122,7 +152,9 @@
       "filename": "0250_1SAMUEL14.mp3",
       "size_bytes": 22261710,
       "sha256": "9f6ecfa1dc81501d4b3d59ac3110b2d47a6349c89030534b5a4d4cfbfff8f65c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0250_1SAMUEL14.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0250_1SAMUEL14.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 841.3
     },
     {
       "chapter": 15,
@@ -130,7 +162,9 @@
       "filename": "0251_1SAMUEL15.mp3",
       "size_bytes": 16080720,
       "sha256": "48c1d13bfb9f28781bd4e50b1e0717469250b69c8f832ee74e9fe514b67a5dfd",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0251_1SAMUEL15.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0251_1SAMUEL15.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 583.758
     },
     {
       "chapter": 16,
@@ -138,7 +172,9 @@
       "filename": "0252_1SAMUEL16.mp3",
       "size_bytes": 11736662,
       "sha256": "08b1ad295b7d50d955d82a065e7fd8e2405472fd46a37e91bc51a2c384f42c61",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0252_1SAMUEL16.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0252_1SAMUEL16.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 402.756
     },
     {
       "chapter": 17,
@@ -146,7 +182,9 @@
       "filename": "0253_1SAMUEL17.mp3",
       "size_bytes": 23985791,
       "sha256": "3730002b41c62f893bc3e7ffdcd03340a47917a008c6e9f25bb822a972db8f53",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0253_1SAMUEL17.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0253_1SAMUEL17.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 913.136
     },
     {
       "chapter": 18,
@@ -154,7 +192,9 @@
       "filename": "0254_1SAMUEL18.mp3",
       "size_bytes": 13888942,
       "sha256": "839a07d37af00ec9e2a1ec6c1c812ea231fb5cee63ce21c82d12aae766cc7755",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0254_1SAMUEL18.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0254_1SAMUEL18.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 492.434
     },
     {
       "chapter": 19,
@@ -162,7 +202,9 @@
       "filename": "0255_1SAMUEL19.mp3",
       "size_bytes": 12253886,
       "sha256": "01e53e153c08b68a9f085c165caa665627ae892e56b459333c0acaf040e689a3",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0255_1SAMUEL19.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0255_1SAMUEL19.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 424.307
     },
     {
       "chapter": 20,
@@ -170,7 +212,9 @@
       "filename": "0256_1SAMUEL20.mp3",
       "size_bytes": 17549011,
       "sha256": "0aa75897447ae20272f2900d8a89688ef84ce8c38e5745ba2285ea3cd2431ccb",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0256_1SAMUEL20.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0256_1SAMUEL20.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 644.937
     },
     {
       "chapter": 21,
@@ -178,7 +222,9 @@
       "filename": "0257_1SAMUEL21.mp3",
       "size_bytes": 8271571,
       "sha256": "1f59542962eaa4710e107abdff21b590a235c8d791e9512cd1ffedeb8c27d81f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0257_1SAMUEL21.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0257_1SAMUEL21.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 258.377
     },
     {
       "chapter": 22,
@@ -186,7 +232,9 @@
       "filename": "0258_1SAMUEL22.mp3",
       "size_bytes": 12343538,
       "sha256": "416ef696ee15245c965ea5bcae5f1b69fb66db327a666c1b5507bc8f5e729eea",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0258_1SAMUEL22.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0258_1SAMUEL22.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 428.042
     },
     {
       "chapter": 23,
@@ -194,7 +242,9 @@
       "filename": "0259_1SAMUEL23.mp3",
       "size_bytes": 12996182,
       "sha256": "13b9528eb975c3e43c67feb41decf634b4bb91bbe93bea89ce94020e8b3e077c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0259_1SAMUEL23.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0259_1SAMUEL23.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 455.236
     },
     {
       "chapter": 24,
@@ -202,7 +252,9 @@
       "filename": "0260_1SAMUEL24.mp3",
       "size_bytes": 12001230,
       "sha256": "e1a12d94c5cb150473e8d849ad39af42ef355561eb5e6dca7c4178af56d59f86",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0260_1SAMUEL24.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0260_1SAMUEL24.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 413.78
     },
     {
       "chapter": 25,
@@ -210,7 +262,9 @@
       "filename": "0261_1SAMUEL25.mp3",
       "size_bytes": 19493775,
       "sha256": "bf57c2b6125918bc53812b072f0616806a26c284fc810fd3831798d0ed619ce1",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0261_1SAMUEL25.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0261_1SAMUEL25.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 725.969
     },
     {
       "chapter": 26,
@@ -218,7 +272,9 @@
       "filename": "0262_1SAMUEL26.mp3",
       "size_bytes": 12545413,
       "sha256": "8d14d4fa6199f931d2a5d1a4038b80e601e3659058cfc9b700a6e3393a98e2df",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0262_1SAMUEL26.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0262_1SAMUEL26.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 436.454
     },
     {
       "chapter": 27,
@@ -226,7 +282,9 @@
       "filename": "0263_1SAMUEL27.mp3",
       "size_bytes": 7060325,
       "sha256": "3bb0b2695f1ee3e3b1f01d890188b0439e17e4a0242c2aa03cff106a955b537e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0263_1SAMUEL27.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0263_1SAMUEL27.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 207.909
     },
     {
       "chapter": 28,
@@ -234,7 +292,9 @@
       "filename": "0264_1SAMUEL28.mp3",
       "size_bytes": 14213697,
       "sha256": "408b64a197b1cd6b65626ecf89c2f54b584c909a8ea7d80c0ff26bbbd5cc86c4",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0264_1SAMUEL28.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0264_1SAMUEL28.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 505.966
     },
     {
       "chapter": 29,
@@ -242,7 +302,9 @@
       "filename": "0265_1SAMUEL29.mp3",
       "size_bytes": 6762529,
       "sha256": "450d816d551d69eedb5756c77366c6e24d7d9f9760ea5417fe1bfe503e3ed332",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0265_1SAMUEL29.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0265_1SAMUEL29.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 195.5
     },
     {
       "chapter": 30,
@@ -250,7 +312,9 @@
       "filename": "0266_1SAMUEL30.mp3",
       "size_bytes": 13814337,
       "sha256": "67a6ae5bd5ba49de032dc6e3c0314bfdd16390ee8612cc1f99d89c974cdabedd",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0266_1SAMUEL30.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0266_1SAMUEL30.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 489.326
     },
     {
       "chapter": 31,
@@ -258,7 +322,9 @@
       "filename": "0267_1SAMUEL31.mp3",
       "size_bytes": 8795065,
       "sha256": "707e7b0e4018286d922081041975fa5bfc4282b2db4f0c0f2afbdef01843c43c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0267_1SAMUEL31.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0267_1SAMUEL31.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 280.189
     }
   ],
   "images": []

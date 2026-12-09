@@ -8,7 +8,12 @@
       "testament": "old",
       "chapters": 50,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/catalog.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/genesis-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/genesis-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 50,
+        "needs_repair": 0
+      }
     },
     {
       "number": 2,
@@ -17,7 +22,12 @@
       "testament": "old",
       "chapters": 40,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/exodus.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/exodus-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/exodus-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 40,
+        "needs_repair": 0
+      }
     },
     {
       "number": 3,
@@ -26,7 +36,12 @@
       "testament": "old",
       "chapters": 27,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/imamat.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 27,
+        "needs_repair": 0
+      }
     },
     {
       "number": 4,
@@ -35,7 +50,12 @@
       "testament": "old",
       "chapters": 36,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/bilangan.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 36,
+        "needs_repair": 0
+      }
     },
     {
       "number": 5,
@@ -44,7 +64,12 @@
       "testament": "old",
       "chapters": 34,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/ulangan.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 34,
+        "needs_repair": 0
+      }
     },
     {
       "number": 6,
@@ -53,7 +78,12 @@
       "testament": "old",
       "chapters": 24,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yosua.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 24,
+        "needs_repair": 0
+      }
     },
     {
       "number": 7,
@@ -62,7 +92,12 @@
       "testament": "old",
       "chapters": 21,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/hakim-hakim.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 21,
+        "needs_repair": 0
+      }
     },
     {
       "number": 8,
@@ -71,7 +106,12 @@
       "testament": "old",
       "chapters": 4,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/rut.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 4,
+        "needs_repair": 0
+      }
     },
     {
       "number": 9,
@@ -80,7 +120,12 @@
       "testament": "old",
       "chapters": 31,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-samuel.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 31,
+        "needs_repair": 0
+      }
     },
     {
       "number": 10,
@@ -89,7 +134,12 @@
       "testament": "old",
       "chapters": 24,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-samuel.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 24,
+        "needs_repair": 0
+      }
     },
     {
       "number": 11,
@@ -98,7 +148,12 @@
       "testament": "old",
       "chapters": 22,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-raja-raja.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 22,
+        "needs_repair": 0
+      }
     },
     {
       "number": 12,
@@ -107,7 +162,12 @@
       "testament": "old",
       "chapters": 25,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-raja-raja.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 25,
+        "needs_repair": 0
+      }
     },
     {
       "number": 13,
@@ -116,7 +176,12 @@
       "testament": "old",
       "chapters": 29,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-tawarikh.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 29,
+        "needs_repair": 0
+      }
     },
     {
       "number": 14,
@@ -125,7 +190,12 @@
       "testament": "old",
       "chapters": 36,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-tawarikh.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 36,
+        "needs_repair": 0
+      }
     },
     {
       "number": 15,
@@ -134,7 +204,12 @@
       "testament": "old",
       "chapters": 10,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/ezra.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 10,
+        "needs_repair": 0
+      }
     },
     {
       "number": 16,
@@ -143,7 +218,12 @@
       "testament": "old",
       "chapters": 13,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/nehemia.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 13,
+        "needs_repair": 0
+      }
     },
     {
       "number": 17,
@@ -152,7 +232,12 @@
       "testament": "old",
       "chapters": 10,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/ester.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 10,
+        "needs_repair": 0
+      }
     },
     {
       "number": 18,
@@ -161,7 +246,12 @@
       "testament": "old",
       "chapters": 42,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/ayub.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 42,
+        "needs_repair": 0
+      }
     },
     {
       "number": 19,
@@ -170,7 +260,12 @@
       "testament": "old",
       "chapters": 150,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/mazmur.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 98,
+        "needs_repair": 52
+      }
     },
     {
       "number": 20,
@@ -179,7 +274,12 @@
       "testament": "old",
       "chapters": 31,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/amsal.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 31
+      }
     },
     {
       "number": 21,
@@ -188,7 +288,12 @@
       "testament": "old",
       "chapters": 12,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/pengkhotbah.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 12
+      }
     },
     {
       "number": 22,
@@ -197,7 +302,12 @@
       "testament": "old",
       "chapters": 8,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/kidung-agung.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 8
+      }
     },
     {
       "number": 23,
@@ -206,7 +316,12 @@
       "testament": "old",
       "chapters": 66,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yesaya.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 66
+      }
     },
     {
       "number": 24,
@@ -215,7 +330,12 @@
       "testament": "old",
       "chapters": 52,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yeremia.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 52
+      }
     },
     {
       "number": 25,
@@ -224,7 +344,12 @@
       "testament": "old",
       "chapters": 5,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/ratapan.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 5
+      }
     },
     {
       "number": 26,
@@ -233,7 +358,12 @@
       "testament": "old",
       "chapters": 48,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yehezkiel.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 48
+      }
     },
     {
       "number": 27,
@@ -242,7 +372,12 @@
       "testament": "old",
       "chapters": 12,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/daniel.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 12
+      }
     },
     {
       "number": 28,
@@ -251,7 +386,12 @@
       "testament": "old",
       "chapters": 14,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/hosea.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 14
+      }
     },
     {
       "number": 29,
@@ -260,7 +400,12 @@
       "testament": "old",
       "chapters": 3,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yoel.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 3
+      }
     },
     {
       "number": 30,
@@ -269,7 +414,12 @@
       "testament": "old",
       "chapters": 9,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/amos.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 1,
+        "needs_repair": 8
+      }
     },
     {
       "number": 31,
@@ -278,7 +428,12 @@
       "testament": "old",
       "chapters": 1,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/obaja.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 1
+      }
     },
     {
       "number": 32,
@@ -287,7 +442,12 @@
       "testament": "old",
       "chapters": 4,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yunus.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 4
+      }
     },
     {
       "number": 33,
@@ -296,7 +456,12 @@
       "testament": "old",
       "chapters": 7,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/mikha.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 7
+      }
     },
     {
       "number": 34,
@@ -305,7 +470,12 @@
       "testament": "old",
       "chapters": 3,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/nahum.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 3
+      }
     },
     {
       "number": 35,
@@ -314,7 +484,12 @@
       "testament": "old",
       "chapters": 3,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/habakuk.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 3
+      }
     },
     {
       "number": 36,
@@ -323,7 +498,12 @@
       "testament": "old",
       "chapters": 3,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/zefanya.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 3
+      }
     },
     {
       "number": 37,
@@ -332,7 +512,12 @@
       "testament": "old",
       "chapters": 2,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/hagai.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 2
+      }
     },
     {
       "number": 38,
@@ -341,7 +526,12 @@
       "testament": "old",
       "chapters": 14,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/zakharia.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 14
+      }
     },
     {
       "number": 39,
@@ -350,7 +540,12 @@
       "testament": "old",
       "chapters": 4,
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/maleakhi.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 4
+      }
     },
     {
       "number": 40,
@@ -358,9 +553,13 @@
       "name": "Matius",
       "testament": "new",
       "chapters": 28,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/matius.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 28
+      }
     },
     {
       "number": 41,
@@ -368,9 +567,13 @@
       "name": "Markus",
       "testament": "new",
       "chapters": 16,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/markus.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 16
+      }
     },
     {
       "number": 42,
@@ -378,9 +581,13 @@
       "name": "Lukas",
       "testament": "new",
       "chapters": 24,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/lukas.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 24
+      }
     },
     {
       "number": 43,
@@ -388,9 +595,13 @@
       "name": "Yohanes",
       "testament": "new",
       "chapters": 21,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yohanes.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 21
+      }
     },
     {
       "number": 44,
@@ -398,9 +609,13 @@
       "name": "Kisah Para Rasul",
       "testament": "new",
       "chapters": 28,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/kisah-para-rasul.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 28
+      }
     },
     {
       "number": 45,
@@ -408,9 +623,13 @@
       "name": "Roma",
       "testament": "new",
       "chapters": 16,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/roma.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 16
+      }
     },
     {
       "number": 46,
@@ -418,9 +637,13 @@
       "name": "1 Korintus",
       "testament": "new",
       "chapters": 16,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-korintus.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 16
+      }
     },
     {
       "number": 47,
@@ -428,9 +651,13 @@
       "name": "2 Korintus",
       "testament": "new",
       "chapters": 13,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-korintus.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 13
+      }
     },
     {
       "number": 48,
@@ -438,9 +665,13 @@
       "name": "Galatia",
       "testament": "new",
       "chapters": 6,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/galatia.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 6
+      }
     },
     {
       "number": 49,
@@ -448,9 +679,13 @@
       "name": "Efesus",
       "testament": "new",
       "chapters": 6,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/efesus.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 6
+      }
     },
     {
       "number": 50,
@@ -458,9 +693,13 @@
       "name": "Filipi",
       "testament": "new",
       "chapters": 4,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/filipi.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 4
+      }
     },
     {
       "number": 51,
@@ -468,9 +707,13 @@
       "name": "Kolose",
       "testament": "new",
       "chapters": 4,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/kolose.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 4
+      }
     },
     {
       "number": 52,
@@ -478,9 +721,13 @@
       "name": "1 Tesalonika",
       "testament": "new",
       "chapters": 5,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-tesalonika.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 5
+      }
     },
     {
       "number": 53,
@@ -488,9 +735,13 @@
       "name": "2 Tesalonika",
       "testament": "new",
       "chapters": 3,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-tesalonika.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 3
+      }
     },
     {
       "number": 54,
@@ -498,9 +749,13 @@
       "name": "1 Timotius",
       "testament": "new",
       "chapters": 6,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-timotius.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 6
+      }
     },
     {
       "number": 55,
@@ -508,9 +763,13 @@
       "name": "2 Timotius",
       "testament": "new",
       "chapters": 4,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-timotius.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 4
+      }
     },
     {
       "number": 56,
@@ -518,9 +777,13 @@
       "name": "Titus",
       "testament": "new",
       "chapters": 3,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/titus.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 3
+      }
     },
     {
       "number": 57,
@@ -528,9 +791,13 @@
       "name": "Filemon",
       "testament": "new",
       "chapters": 1,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/filemon.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 1
+      }
     },
     {
       "number": 58,
@@ -538,9 +805,13 @@
       "name": "Ibrani",
       "testament": "new",
       "chapters": 13,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/ibrani.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 13
+      }
     },
     {
       "number": 59,
@@ -548,9 +819,13 @@
       "name": "Yakobus",
       "testament": "new",
       "chapters": 5,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yakobus.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 5
+      }
     },
     {
       "number": 60,
@@ -558,9 +833,13 @@
       "name": "1 Petrus",
       "testament": "new",
       "chapters": 5,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-petrus.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 5,
+        "needs_repair": 0
+      }
     },
     {
       "number": 61,
@@ -568,9 +847,13 @@
       "name": "2 Petrus",
       "testament": "new",
       "chapters": 3,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-petrus.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 3,
+        "needs_repair": 0
+      }
     },
     {
       "number": 62,
@@ -578,9 +861,13 @@
       "name": "1 Yohanes",
       "testament": "new",
       "chapters": 5,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-yohanes.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 5,
+        "needs_repair": 0
+      }
     },
     {
       "number": 63,
@@ -588,9 +875,13 @@
       "name": "2 Yohanes",
       "testament": "new",
       "chapters": 1,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-yohanes.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 1,
+        "needs_repair": 0
+      }
     },
     {
       "number": 64,
@@ -598,9 +889,13 @@
       "name": "3 Yohanes",
       "testament": "new",
       "chapters": 1,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/3-yohanes.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 1,
+        "needs_repair": 0
+      }
     },
     {
       "number": 65,
@@ -608,9 +903,13 @@
       "name": "Yudas",
       "testament": "new",
       "chapters": 1,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yudas.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 1,
+        "needs_repair": 0
+      }
     },
     {
       "number": 66,
@@ -618,9 +917,13 @@
       "name": "Wahyu",
       "testament": "new",
       "chapters": 22,
-      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/wahyu.json",
-      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+      "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
+      "availability": "available",
+      "audio_quality": {
+        "decode_clean": 0,
+        "needs_repair": 22
+      }
     }
   ]
 }

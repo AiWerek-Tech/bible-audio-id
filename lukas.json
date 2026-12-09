@@ -5,7 +5,11 @@
     "name": "Lukas",
     "testament": "new",
     "chapters": 24,
-    "availability": "available"
+    "availability": "available",
+    "audio_quality": {
+      "decode_clean": 0,
+      "needs_repair": 24
+    }
   },
   "release": {
     "tag": "new-testament-v1",
@@ -19,7 +23,8 @@
       "filename": "0974_LUKAS1.mp3",
       "size_bytes": 2150400,
       "sha256": "6f7c4b15aa7593426cc2168ac9d2f2f18ba1e3f74b69dc0ded44f831df3d85c2",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0974_LUKAS1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0974_LUKAS1.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 2,
@@ -27,7 +32,8 @@
       "filename": "0975_LUKAS2.mp3",
       "size_bytes": 1597440,
       "sha256": "2da849e33c947ff7786b973bbee8fa5656ae8c476c93e505a33df2e73a0a767c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0975_LUKAS2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0975_LUKAS2.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 3,
@@ -35,7 +41,8 @@
       "filename": "0976_LUKAS3.mp3",
       "size_bytes": 1305776,
       "sha256": "3b0bd433fe1d1003eefdf847db337f60f8d7bd20e257b384d1c88dc72e501b96",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0976_LUKAS3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0976_LUKAS3.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 4,
@@ -43,7 +50,8 @@
       "filename": "0977_LUKAS4.mp3",
       "size_bytes": 1474560,
       "sha256": "92834cf2c11f1cad12382dce704ce8f275bfa5bb015c31e84abacddd43254e09",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0977_LUKAS4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0977_LUKAS4.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 5,
@@ -51,7 +59,8 @@
       "filename": "0978_LUKAS5.mp3",
       "size_bytes": 1413120,
       "sha256": "fc2f93de148d9c023fc223830410313577823abbf8553b3ecfb208a3aa707e7b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0978_LUKAS5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0978_LUKAS5.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 6,
@@ -59,7 +68,8 @@
       "filename": "0979_LUKAS6.mp3",
       "size_bytes": 1658880,
       "sha256": "f4fe4e72117ed0cd7c57283f86c794e13bbb12dd1c88300c4a9dcf0a120f88ec",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0979_LUKAS6.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0979_LUKAS6.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 7,
@@ -67,7 +77,8 @@
       "filename": "0980_LUKAS7.mp3",
       "size_bytes": 1658880,
       "sha256": "32921d33a920dc0f175b9b06b3c9f211686d6b05da22e0555c282cab144173a5",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0980_LUKAS7.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0980_LUKAS7.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 8,
@@ -75,7 +86,8 @@
       "filename": "0981_LUKAS8.mp3",
       "size_bytes": 1966080,
       "sha256": "e4170d85eb3af9218790509579147894316ef2ffffc7302d74957dd329151f8e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0981_LUKAS8.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0981_LUKAS8.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 9,
@@ -83,7 +95,8 @@
       "filename": "0982_LUKAS9.mp3",
       "size_bytes": 1904640,
       "sha256": "1f3697a498e6dbb7f00a9c5215b9887146f31079570936b829d6ea937e4c2be8",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0982_LUKAS9.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0982_LUKAS9.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 10,
@@ -91,7 +104,8 @@
       "filename": "0983_LUKAS10.mp3",
       "size_bytes": 1413120,
       "sha256": "ae2332cc7744c143ebbf2564177f51c2370c9bb35a7be07c2d35f31d7fd18213",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0983_LUKAS10.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0983_LUKAS10.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 11,
@@ -99,7 +113,8 @@
       "filename": "0984_LUKAS11.mp3",
       "size_bytes": 1720320,
       "sha256": "3c6f24dd4f1ccffaa4fb3ea0fb9bdcd1ee0c1f6901871d7664f7d9bd479dc737",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0984_LUKAS11.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0984_LUKAS11.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 12,
@@ -107,7 +122,8 @@
       "filename": "0985_LUKAS12.mp3",
       "size_bytes": 1843200,
       "sha256": "01cea2fab77573a0149369f253090ed9db97b4c1ed8b4bbee963a99989e8c816",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0985_LUKAS12.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0985_LUKAS12.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 13,
@@ -115,7 +131,8 @@
       "filename": "0986_LUKAS13.mp3",
       "size_bytes": 1290240,
       "sha256": "7327709da3bfe1171c5daee0d4d106d8e26d3f9270c8a0871515747c22975f85",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0986_LUKAS13.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0986_LUKAS13.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 14,
@@ -123,7 +140,8 @@
       "filename": "0987_LUKAS14.mp3",
       "size_bytes": 1228800,
       "sha256": "27ac0c6288a08d60d8f83881f5d29938c398d850d6092c7c7ca16ef408650796",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0987_LUKAS14.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0987_LUKAS14.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 15,
@@ -131,7 +149,8 @@
       "filename": "0988_LUKAS15.mp3",
       "size_bytes": 1105920,
       "sha256": "460071d58df134b6c28a0ed2771a3369e612dc1c78dbc4b943a3e4e89bec20f4",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0988_LUKAS15.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0988_LUKAS15.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 16,
@@ -139,7 +158,8 @@
       "filename": "0989_LUKAS16.mp3",
       "size_bytes": 1167360,
       "sha256": "5e3697f2b7457a7ee9995e3f0511d05f5bc4faa7ae7aa8702f346ab081dbd8c0",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0989_LUKAS16.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0989_LUKAS16.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 17,
@@ -147,7 +167,8 @@
       "filename": "0990_LUKAS17.mp3",
       "size_bytes": 1228800,
       "sha256": "3028dc9afc01ded2d1c5d6ca1c41589a3b75441e81a900fa5ce35ce5e5d3aed5",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0990_LUKAS17.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0990_LUKAS17.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 18,
@@ -155,7 +176,8 @@
       "filename": "0991_LUKAS18.mp3",
       "size_bytes": 1290240,
       "sha256": "d7d9e231113b74536592c206172335d0188f74a56974041b3739372d31116c41",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0991_LUKAS18.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0991_LUKAS18.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 19,
@@ -163,7 +185,8 @@
       "filename": "0992_LUKAS19.mp3",
       "size_bytes": 1413120,
       "sha256": "e15950c26aecb34bf36f6b5c82963090e59cd07c06b61b28bb18962a0900d6d6",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0992_LUKAS19.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0992_LUKAS19.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 20,
@@ -171,7 +194,8 @@
       "filename": "0993_LUKAS20.mp3",
       "size_bytes": 1351680,
       "sha256": "f20a054a50548f40b366b5f092089f6a89f46f056fc440fbe9aea60a2dfc6c09",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0993_LUKAS20.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0993_LUKAS20.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 21,
@@ -179,7 +203,8 @@
       "filename": "0994_LUKAS21.mp3",
       "size_bytes": 1228800,
       "sha256": "db72ebaa5598f24698d01f3775dbca87eb08dd83bb7f59b6d63ccead6e64652a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0994_LUKAS21.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0994_LUKAS21.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 22,
@@ -187,7 +212,8 @@
       "filename": "0995_LUKAS22.mp3",
       "size_bytes": 2041178,
       "sha256": "2d872a8c076ce3d34fa33996fa381a92fb8964e898ac7815c724d78fcbe7c25e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0995_LUKAS22.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0995_LUKAS22.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 23,
@@ -195,7 +221,8 @@
       "filename": "0996_LUKAS23.mp3",
       "size_bytes": 1904640,
       "sha256": "74158139155de064e2be8c4b220461abb68fbdbde708232ec9280847dbc658ca",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0996_LUKAS23.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0996_LUKAS23.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 24,
@@ -203,7 +230,8 @@
       "filename": "0997_LUKAS24.mp3",
       "size_bytes": 1614859,
       "sha256": "515a510bba73595081234e8798a1655210eb97cbe3af8beb05e1894ebc8c460e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0997_LUKAS24.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0997_LUKAS24.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": []

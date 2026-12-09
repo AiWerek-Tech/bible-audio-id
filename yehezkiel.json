@@ -4,7 +4,11 @@
     "id": "EZK",
     "name": "Yehezkiel",
     "testament": "old",
-    "chapters": 48
+    "chapters": 48,
+    "audio_quality": {
+      "decode_clean": 0,
+      "needs_repair": 48
+    }
   },
   "release": {
     "tag": "old-testament-v1",
@@ -18,7 +22,8 @@
       "filename": "0803_YEHEZKIEL1.mp3",
       "size_bytes": 983040,
       "sha256": "73c52e30a1df17a775e3fa3e8e2a75d35f7d53631df1f54aaeab11e5fa07a96a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0803_YEHEZKIEL1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0803_YEHEZKIEL1.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 2,
@@ -26,7 +31,8 @@
       "filename": "0804_YEHEZKIEL2.mp3",
       "size_bytes": 368640,
       "sha256": "ab65ea551cfefa702bef430a447212172dff0147e4610f4e0b042983fbc7735e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0804_YEHEZKIEL2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0804_YEHEZKIEL2.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 3,
@@ -34,7 +40,8 @@
       "filename": "0805_YEHEZKIEL3.mp3",
       "size_bytes": 860160,
       "sha256": "fa2691a1afda02dcf09a7466e80bec696a529fe0cb4f4a17275545a1790226f9",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0805_YEHEZKIEL3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0805_YEHEZKIEL3.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 4,
@@ -42,7 +49,8 @@
       "filename": "0806_YEHEZKIEL4.mp3",
       "size_bytes": 614400,
       "sha256": "bb0e353cbd553d14ccf61673ccddd735e4dc727d5da3ed9cfadbeb20a418e918",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0806_YEHEZKIEL4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0806_YEHEZKIEL4.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 5,
@@ -50,7 +58,8 @@
       "filename": "0807_YEHEZKIEL5.mp3",
       "size_bytes": 691077,
       "sha256": "93fffa40d24d538e4765137bd80e41c41e4130cfd3832bdb552297b49a1af59e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0807_YEHEZKIEL5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0807_YEHEZKIEL5.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 6,
@@ -58,7 +67,8 @@
       "filename": "0808_YEHEZKIEL6.mp3",
       "size_bytes": 552960,
       "sha256": "5feac8a8a101f4d14cd45650be71c49a14175efc8adea5d8eda613cc9ab5e252",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0808_YEHEZKIEL6.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0808_YEHEZKIEL6.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 7,
@@ -66,7 +76,8 @@
       "filename": "0809_YEHEZKIEL7.mp3",
       "size_bytes": 860160,
       "sha256": "8ce8c14b3c12d9ade91a0025c9dc84a05b4dee1efcb9b64bc544f7636de739b9",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0809_YEHEZKIEL7.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0809_YEHEZKIEL7.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 8,
@@ -74,7 +85,8 @@
       "filename": "0810_YEHEZKIEL8.mp3",
       "size_bytes": 675840,
       "sha256": "55d9a88a6028bdf7a895e808c0f9460611f5f994150182f4d52cef73d5a7a24c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0810_YEHEZKIEL8.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0810_YEHEZKIEL8.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 9,
@@ -82,7 +94,8 @@
       "filename": "0811_YEHEZKIEL9.mp3",
       "size_bytes": 430080,
       "sha256": "1615d86961afdaa91d2c19d89719603bd60772ed885c7bb8627225ec7d546e5d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0811_YEHEZKIEL9.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0811_YEHEZKIEL9.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 10,
@@ -90,7 +103,8 @@
       "filename": "0812_YEHEZKIEL10.mp3",
       "size_bytes": 675840,
       "sha256": "87c86c66e43917fbf566f6cfed78ce0f826ac09e7be73fedd9ca202f5b2432b0",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0812_YEHEZKIEL10.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0812_YEHEZKIEL10.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 11,
@@ -98,7 +112,8 @@
       "filename": "0813_YEHEZKIEL11.mp3",
       "size_bytes": 733447,
       "sha256": "f9da6bfe4dfcaa4055db00613451b0d035ac95131322a6f89d4140e456b1eae1",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0813_YEHEZKIEL11.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0813_YEHEZKIEL11.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 12,
@@ -106,7 +121,8 @@
       "filename": "0814_YEHEZKIEL12.mp3",
       "size_bytes": 808199,
       "sha256": "b4f6ccf98ba186e84e11c612f94e3e3b5fded705c0b06cdc8756dc2227f8fe78",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0814_YEHEZKIEL12.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0814_YEHEZKIEL12.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 13,
@@ -114,7 +130,8 @@
       "filename": "0815_YEHEZKIEL13.mp3",
       "size_bytes": 737280,
       "sha256": "494bf66cbc8b61f89d11db45b12688a1dd8fdb8ccc344b9f33e54d999e9e5184",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0815_YEHEZKIEL13.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0815_YEHEZKIEL13.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 14,
@@ -122,7 +139,8 @@
       "filename": "0816_YEHEZKIEL14.mp3",
       "size_bytes": 798720,
       "sha256": "173a55637e0a853f42c84396c19b707c0df99db9884e8d4869a4676cd724bc0c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0816_YEHEZKIEL14.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0816_YEHEZKIEL14.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 15,
@@ -130,7 +148,8 @@
       "filename": "0817_YEHEZKIEL15.mp3",
       "size_bytes": 261383,
       "sha256": "02c99be448e0773931518ef79d4693decc27cec3dae4382f31e508a88c535946",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0817_YEHEZKIEL15.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0817_YEHEZKIEL15.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 16,
@@ -138,7 +157,8 @@
       "filename": "0818_YEHEZKIEL16.mp3",
       "size_bytes": 1720320,
       "sha256": "7cf86eda56d5440b1ce5ea90129fcac1ec07d741d74c1a3824e49a695d3939cc",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0818_YEHEZKIEL16.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0818_YEHEZKIEL16.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 17,
@@ -146,7 +166,8 @@
       "filename": "0819_YEHEZKIEL17.mp3",
       "size_bytes": 860160,
       "sha256": "aec4e64e4d0d4cb669453d3c33aa27352c1cce2e20cd0c2349c2f5c87fcb2e82",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0819_YEHEZKIEL17.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0819_YEHEZKIEL17.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 18,
@@ -154,7 +175,8 @@
       "filename": "0820_YEHEZKIEL18.mp3",
       "size_bytes": 860160,
       "sha256": "f4b9a699d6524d814915e0d2e3d7a33b57300cf8a22a12c76d6879f18bdc718d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0820_YEHEZKIEL18.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0820_YEHEZKIEL18.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 19,
@@ -162,7 +184,8 @@
       "filename": "0821_YEHEZKIEL19.mp3",
       "size_bytes": 430080,
       "sha256": "6b78afda5d45b511aed977f89fe0cd58b7bc4f537bfa391adccafffa240e09cb",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0821_YEHEZKIEL19.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0821_YEHEZKIEL19.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 20,
@@ -170,7 +193,8 @@
       "filename": "0822_YEHEZKIEL20.mp3",
       "size_bytes": 1597440,
       "sha256": "75d42f1152e2a6f29ed8e3a108c9310be6fb8a6d197f53b869a3fe1ec2f2945b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0822_YEHEZKIEL20.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0822_YEHEZKIEL20.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 21,
@@ -178,7 +202,8 @@
       "filename": "0823_YEHEZKIEL21.mp3",
       "size_bytes": 921600,
       "sha256": "95efb6b4c20d341fdfd6baad180723483b9736e9101149f9c5a230a53fadf10e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0823_YEHEZKIEL21.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0823_YEHEZKIEL21.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 22,
@@ -186,7 +211,8 @@
       "filename": "0824_YEHEZKIEL22.mp3",
       "size_bytes": 860160,
       "sha256": "1bcb351f463c8119eee3ccf7896e20f4c664e55f5384794f7a238500a08fc424",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0824_YEHEZKIEL22.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0824_YEHEZKIEL22.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 23,
@@ -194,7 +220,8 @@
       "filename": "0825_YEHEZKIEL23.mp3",
       "size_bytes": 1290240,
       "sha256": "ee27b9c43494bdccee7a25d8cf30c705c043075493cc8e441575b4db4e2da6e8",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0825_YEHEZKIEL23.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0825_YEHEZKIEL23.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 24,
@@ -202,7 +229,8 @@
       "filename": "0826_YEHEZKIEL24.mp3",
       "size_bytes": 798720,
       "sha256": "9aac766004a93938a60293e135178c62003132513bd548483edb25db73091ae2",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0826_YEHEZKIEL24.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0826_YEHEZKIEL24.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 25,
@@ -210,7 +238,8 @@
       "filename": "0827_YEHEZKIEL25.mp3",
       "size_bytes": 614400,
       "sha256": "1dd09984cfbd3ea86a39c9e3921df5394c7b44c29a95bcd7401e83cc91a6dfbc",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0827_YEHEZKIEL25.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0827_YEHEZKIEL25.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 26,
@@ -218,7 +247,8 @@
       "filename": "0828_YEHEZKIEL26.mp3",
       "size_bytes": 737280,
       "sha256": "a43c2c6dcca9a4dbe1eef23673223c413fd37bf03422954c9bb0545cdcfc9059",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0828_YEHEZKIEL26.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0828_YEHEZKIEL26.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 27,
@@ -226,7 +256,8 @@
       "filename": "0829_YEHEZKIEL27.mp3",
       "size_bytes": 860160,
       "sha256": "4b67aac0bb9c36aacd2388aed3f35640fde81111475830819748668137841053",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0829_YEHEZKIEL27.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0829_YEHEZKIEL27.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 28,
@@ -234,7 +265,8 @@
       "filename": "0830_YEHEZKIEL28.mp3",
       "size_bytes": 798720,
       "sha256": "a66024945ae39bbfd383b31ac3ad4c7c3794ae48a8c7722c6678f094c24cab2d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0830_YEHEZKIEL28.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0830_YEHEZKIEL28.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 29,
@@ -242,7 +274,8 @@
       "filename": "0831_YEHEZKIEL29.mp3",
       "size_bytes": 723847,
       "sha256": "2a4f8ef84c076908c618a755d8f20bbf58f05e03db43289af7547cbede3060f6",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0831_YEHEZKIEL29.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0831_YEHEZKIEL29.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 30,
@@ -250,7 +283,8 @@
       "filename": "0832_YEHEZKIEL30.mp3",
       "size_bytes": 737280,
       "sha256": "c264efd93c1b3b38142439167499f2bfa09463317c19420f17f56f76ddaddf24",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0832_YEHEZKIEL30.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0832_YEHEZKIEL30.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 31,
@@ -258,7 +292,8 @@
       "filename": "0833_YEHEZKIEL31.mp3",
       "size_bytes": 675840,
       "sha256": "598509fa380e3144f26060a10f1b76eec34e72db5d10ff524872e1710c42be8d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0833_YEHEZKIEL31.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0833_YEHEZKIEL31.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 32,
@@ -266,7 +301,8 @@
       "filename": "0834_YEHEZKIEL32.mp3",
       "size_bytes": 1044480,
       "sha256": "d6a0e045b74a8467b6cf5073630f3168873f93f23ebd52cc5d4be2ee3cdfa61a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0834_YEHEZKIEL32.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0834_YEHEZKIEL32.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 33,
@@ -274,7 +310,8 @@
       "filename": "0835_YEHEZKIEL33.mp3",
       "size_bytes": 1105920,
       "sha256": "12b6304caa62753bbd122d2d40716364becc2a16869286376e0582ae48ab9c4c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0835_YEHEZKIEL33.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0835_YEHEZKIEL33.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 34,
@@ -282,7 +319,8 @@
       "filename": "0836_YEHEZKIEL34.mp3",
       "size_bytes": 983040,
       "sha256": "71b38125cb7e8971bb9a505df2ad0979f13da6249c963f3d2b66663ef0677584",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0836_YEHEZKIEL34.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0836_YEHEZKIEL34.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 35,
@@ -290,7 +328,8 @@
       "filename": "0837_YEHEZKIEL35.mp3",
       "size_bytes": 491520,
       "sha256": "ce1453b3a391a41bcf6de89e33284123f635e1938c62c77c8c5ed18b4223d807",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0837_YEHEZKIEL35.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0837_YEHEZKIEL35.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 36,
@@ -298,7 +337,8 @@
       "filename": "0838_YEHEZKIEL36.mp3",
       "size_bytes": 1167360,
       "sha256": "a9c8b73e60c62d69b95c5224ad1822a0af4039db84293d572a8d0fcad40f50f1",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0838_YEHEZKIEL36.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0838_YEHEZKIEL36.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 37,
@@ -306,7 +346,8 @@
       "filename": "0839_YEHEZKIEL37.mp3",
       "size_bytes": 983040,
       "sha256": "f57bc904ecdf012aa23dd605e8df84cf3ac589c37b2d774759ebae775e5ba9b7",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0839_YEHEZKIEL37.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0839_YEHEZKIEL37.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 38,
@@ -314,7 +355,8 @@
       "filename": "0840_YEHEZKIEL38.mp3",
       "size_bytes": 758151,
       "sha256": "7f03b3f327a97154025f994df30cf8ba9c18801d41dd2df5ec72fc128ba22056",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0840_YEHEZKIEL38.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0840_YEHEZKIEL38.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 39,
@@ -322,7 +364,8 @@
       "filename": "0841_YEHEZKIEL39.mp3",
       "size_bytes": 921600,
       "sha256": "1646e925648173550a5bae59e056864e11ec05625d7d31951a286ebe2d590c7c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0841_YEHEZKIEL39.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0841_YEHEZKIEL39.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 40,
@@ -330,7 +373,8 @@
       "filename": "0842_YEHEZKIEL40.mp3",
       "size_bytes": 1474560,
       "sha256": "502eeaa2586e176b3333f67570318d6c8f9dec6d6eb5dd541583e7b3537994f6",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0842_YEHEZKIEL40.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0842_YEHEZKIEL40.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 41,
@@ -338,7 +382,8 @@
       "filename": "0843_YEHEZKIEL41.mp3",
       "size_bytes": 798720,
       "sha256": "a5606cfa0cb968959a7dd084eec5bb9fd5814c5120d51c6376a50ef9c43fc32f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0843_YEHEZKIEL41.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0843_YEHEZKIEL41.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 42,
@@ -346,7 +391,8 @@
       "filename": "0844_YEHEZKIEL42.mp3",
       "size_bytes": 614400,
       "sha256": "9e2422a63cb030000bd443de08af89acc4b92e89917a7ee0c7c56b12076aacb0",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0844_YEHEZKIEL42.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0844_YEHEZKIEL42.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 43,
@@ -354,7 +400,8 @@
       "filename": "0845_YEHEZKIEL43.mp3",
       "size_bytes": 921600,
       "sha256": "9f270ef30910fb6114bd6855c7b00e1818197f6a21094ced3460ef9d61925ae8",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0845_YEHEZKIEL43.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0845_YEHEZKIEL43.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 44,
@@ -362,7 +409,8 @@
       "filename": "0846_YEHEZKIEL44.mp3",
       "size_bytes": 1044480,
       "sha256": "18a2590e339bbce1d112888616a541dddcfaec50321e51016d02c7a43445cf1e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0846_YEHEZKIEL44.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0846_YEHEZKIEL44.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 45,
@@ -370,7 +418,8 @@
       "filename": "0847_YEHEZKIEL45.mp3",
       "size_bytes": 798720,
       "sha256": "c2e681a2ab28bc0200a9b174ced9e4c244bb9f747f82675febe2c977bbba1dde",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0847_YEHEZKIEL45.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0847_YEHEZKIEL45.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 46,
@@ -378,7 +427,8 @@
       "filename": "0848_YEHEZKIEL46.mp3",
       "size_bytes": 860160,
       "sha256": "fbdd31cc1013f8d99105d806f4535e6f5de81c4881738968b31f73ba091bc0fe",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0848_YEHEZKIEL46.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0848_YEHEZKIEL46.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 47,
@@ -386,7 +436,8 @@
       "filename": "0849_YEHEZKIEL47.mp3",
       "size_bytes": 798720,
       "sha256": "d15a8177c5a3202c03b1cb4b2b67e1643cef8b5b8f3dcea1eaafcebe36265b0c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0849_YEHEZKIEL47.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0849_YEHEZKIEL47.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 48,
@@ -394,7 +445,8 @@
       "filename": "0850_YEHEZKIEL48.mp3",
       "size_bytes": 1105920,
       "sha256": "1005e6975779a0c9eef1ddbfc600f6df476f29ba2df3120a2f68c8814cdae499",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0850_YEHEZKIEL48.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0850_YEHEZKIEL48.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": []

@@ -4,7 +4,11 @@
     "id": "JOL",
     "name": "Yoel",
     "testament": "old",
-    "chapters": 3
+    "chapters": 3,
+    "audio_quality": {
+      "decode_clean": 0,
+      "needs_repair": 3
+    }
   },
   "release": {
     "tag": "old-testament-v1",
@@ -18,7 +22,8 @@
       "filename": "0877_YOEL1.mp3",
       "size_bytes": 685887,
       "sha256": "256345eb589e9f8d75e2c6c37a4ff4561387315453a93b3005ebbfa1cb556817",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0877_YOEL1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0877_YOEL1.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 2,
@@ -26,7 +31,8 @@
       "filename": "0878_YOEL2.mp3",
       "size_bytes": 1044480,
       "sha256": "26feefb62b37c98693cf846a8b00bf6cf960b2acada42302ce405d68eeab0cd2",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0878_YOEL2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0878_YOEL2.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 3,
@@ -34,7 +40,8 @@
       "filename": "0879_YOEL3.mp3",
       "size_bytes": 614400,
       "sha256": "f16e082764e5251ef7fde718d6c3d8ceeed9620354db57b6fb70387de565e32f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0879_YOEL3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0879_YOEL3.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": []

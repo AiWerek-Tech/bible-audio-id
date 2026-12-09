@@ -4,7 +4,11 @@
     "id": "NAM",
     "name": "Nahum",
     "testament": "old",
-    "chapters": 3
+    "chapters": 3,
+    "audio_quality": {
+      "decode_clean": 0,
+      "needs_repair": 3
+    }
   },
   "release": {
     "tag": "old-testament-v1",
@@ -18,7 +22,8 @@
       "filename": "0901_NAHUM1.mp3",
       "size_bytes": 552960,
       "sha256": "dc4a3281bdd0c071842125a68d9d2c76b16f070c563070a32a8745668fb38e6b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0901_NAHUM1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0901_NAHUM1.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 2,
@@ -26,7 +31,8 @@
       "filename": "0902_NAHUM2.mp3",
       "size_bytes": 430080,
       "sha256": "ae1b3ebcdfbf90573b0374234e4d1078ffb6332ef55f8c36342ddbdf7327ac71",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0902_NAHUM2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0902_NAHUM2.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 3,
@@ -34,7 +40,8 @@
       "filename": "0903_NAHUM3.mp3",
       "size_bytes": 675840,
       "sha256": "e6cdb03c9f5e30b40ec0ac0ff2da4d9514969e72481e2c0926ceae299bb0ece2",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0903_NAHUM3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0903_NAHUM3.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": []

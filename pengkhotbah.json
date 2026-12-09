@@ -4,7 +4,11 @@
     "id": "ECC",
     "name": "Pengkhotbah",
     "testament": "old",
-    "chapters": 12
+    "chapters": 12,
+    "audio_quality": {
+      "decode_clean": 0,
+      "needs_repair": 12
+    }
   },
   "release": {
     "tag": "old-testament-v1",
@@ -18,7 +22,8 @@
       "filename": "0660_PENGKOTBAH1.mp3",
       "size_bytes": 737280,
       "sha256": "604f563e5215eacef4ce9e2e82ac2c4d477ea0ef48b7a8dba25965255ac9ad94",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0660_PENGKOTBAH1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0660_PENGKOTBAH1.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 2,
@@ -26,7 +31,8 @@
       "filename": "0661_PENGKOTBAH2.mp3",
       "size_bytes": 983040,
       "sha256": "dbab60a2e7e179da1316727d63dc18bdf14f89bf86ca4e1c591a5fe3526fd5e0",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0661_PENGKOTBAH2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0661_PENGKOTBAH2.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 3,
@@ -34,7 +40,8 @@
       "filename": "0662_PENGKOTBAH3.mp3",
       "size_bytes": 860160,
       "sha256": "f5f46f45245662db68ba11be60e17144b424b64854851ae474a3595efd7dbbd7",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0662_PENGKOTBAH3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0662_PENGKOTBAH3.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 4,
@@ -42,7 +49,8 @@
       "filename": "0663_PENGKOTBAH4.mp3",
       "size_bytes": 614400,
       "sha256": "464c1ac7bdd32204e80bcfc6e8bd59fdad70edfb32d73bce8601b84611214338",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0663_PENGKOTBAH4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0663_PENGKOTBAH4.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 5,
@@ -50,7 +58,8 @@
       "filename": "0664_PENGKOTBAH5.mp3",
       "size_bytes": 675840,
       "sha256": "c8ee6dfffe0372050c7b5543c4554ff7fed2324516687e94c089781e525d7335",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0664_PENGKOTBAH5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0664_PENGKOTBAH5.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 6,
@@ -58,7 +67,8 @@
       "filename": "0665_PENGKOTBAH6.mp3",
       "size_bytes": 430080,
       "sha256": "88cda7b235e1a47b86bec74b63d41e06523b11b1618d5f1c682d095ff921d4c7",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0665_PENGKOTBAH6.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0665_PENGKOTBAH6.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 7,
@@ -66,7 +76,8 @@
       "filename": "0666_PENGKOTBAH7.mp3",
       "size_bytes": 798720,
       "sha256": "df1860a34c2e25c858cdbbd57b0610c1c14421850a126731f808cfa344ce758b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0666_PENGKOTBAH7.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0666_PENGKOTBAH7.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 8,
@@ -74,7 +85,8 @@
       "filename": "0667_PENGKOTBAH8.mp3",
       "size_bytes": 614400,
       "sha256": "e2c1024e03f3cbdb1f367bad1c8f77b966255985b25fa0dc067d26388ee4232f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0667_PENGKOTBAH8.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0667_PENGKOTBAH8.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 9,
@@ -82,7 +94,8 @@
       "filename": "0668_PENGKOTBAH9.mp3",
       "size_bytes": 675840,
       "sha256": "941bf2581f2c483dc9cd26e4b94cf48dfb1f93d02e8b4d8436befda3beaf9646",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0668_PENGKOTBAH9.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0668_PENGKOTBAH9.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 10,
@@ -90,7 +103,8 @@
       "filename": "0669_PENGKOTBAH10.mp3",
       "size_bytes": 540367,
       "sha256": "0117d2c109d8dd9a6184bb3ba6451ec3a5f6868b6c5ab4513b5c0dbf351f4ccb",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0669_PENGKOTBAH10.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0669_PENGKOTBAH10.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 11,
@@ -98,7 +112,8 @@
       "filename": "0670_PENGKOTBAH11.mp3",
       "size_bytes": 368640,
       "sha256": "f06f2a6858c4da79c6b0fd0ebfca8a4470c1fd1533702581207c379b38c86ece",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0670_PENGKOTBAH11.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0670_PENGKOTBAH11.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 12,
@@ -106,7 +121,8 @@
       "filename": "0671_PENGKOTBAH12.mp3",
       "size_bytes": 491520,
       "sha256": "9c29ff32099f646fe2a117c78b40a5e23f42d3335d47aed1df86459318284052",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0671_PENGKOTBAH12.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0671_PENGKOTBAH12.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": [

@@ -4,7 +4,11 @@
     "id": "NUM",
     "name": "Bilangan",
     "testament": "old",
-    "chapters": 36
+    "chapters": 36,
+    "audio_quality": {
+      "decode_clean": 36,
+      "needs_repair": 0
+    }
   },
   "release": {
     "tag": "old-testament-v1",
@@ -18,7 +22,9 @@
       "filename": "0118_BILANGAN1.mp3",
       "size_bytes": 19781034,
       "sha256": "ce52e24a96a10ce9543e7fc681b19937be8d75707aba9f256d5d57c90b69ba08",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0118_BILANGAN1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0118_BILANGAN1.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 708.467
     },
     {
       "chapter": 2,
@@ -26,7 +32,9 @@
       "filename": "0119_BILANGAN2.mp3",
       "size_bytes": 12693491,
       "sha256": "e275e930aff2abc231bb670513a0b6d1534e0c6cc8e513d3aa6c6fcd42875d14",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0119_BILANGAN2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0119_BILANGAN2.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 413.153
     },
     {
       "chapter": 3,
@@ -34,7 +42,9 @@
       "filename": "0120_BILANGAN3.mp3",
       "size_bytes": 18680757,
       "sha256": "9bcd36925f065abd437787350da3df8ef66b00b0708e615448a584728647fca7",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0120_BILANGAN3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0120_BILANGAN3.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 662.622
     },
     {
       "chapter": 4,
@@ -42,7 +52,9 @@
       "filename": "0121_BILANGAN4.mp3",
       "size_bytes": 22961495,
       "sha256": "e28d257c97a0172f82ae29f3c22d8fbb4b1815ef8dce10872a9822878ad43e63",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0121_BILANGAN4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0121_BILANGAN4.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 840.986
     },
     {
       "chapter": 5,
@@ -50,7 +62,9 @@
       "filename": "0122_BILANGAN5.mp3",
       "size_bytes": 17286445,
       "sha256": "e56e8c81686b1d7c69ea6dfd5644494ed362a165e57d006ec3ed1f5a84dd4f52",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0122_BILANGAN5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0122_BILANGAN5.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 604.526
     },
     {
       "chapter": 6,
@@ -58,7 +72,9 @@
       "filename": "0123_BILANGAN6.mp3",
       "size_bytes": 14677752,
       "sha256": "adff8ebfb1b229c1a2172f413bef9d39020e8520552d03bf4b09f7af0dd66ccf",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0123_BILANGAN6.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0123_BILANGAN6.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 495.83
     },
     {
       "chapter": 7,
@@ -66,7 +82,9 @@
       "filename": "0124_BILANGAN7.mp3",
       "size_bytes": 31786912,
       "sha256": "ca08c7f0e837173b3254e700a2754bb76366f0ca1d35ab239c9960b4d1a117a5",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0124_BILANGAN7.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0124_BILANGAN7.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 1208.712
     },
     {
       "chapter": 8,
@@ -74,7 +92,9 @@
       "filename": "0125_BILANGAN8.mp3",
       "size_bytes": 13816966,
       "sha256": "e1acd00a29e7f3498dcc709b63e4ef276281ccd89fb02eeac6c86ce9c910e31d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0125_BILANGAN8.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0125_BILANGAN8.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 459.964
     },
     {
       "chapter": 9,
@@ -82,7 +102,9 @@
       "filename": "0126_BILANGAN9.mp3",
       "size_bytes": 11973765,
       "sha256": "b24881c35ec5e3c0cc3a0765c4d97c52259e4ca8c3c00562dc946381091329f2",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0126_BILANGAN9.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0126_BILANGAN9.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 383.164
     },
     {
       "chapter": 10,
@@ -90,7 +112,9 @@
       "filename": "0127_BILANGAN10.mp3",
       "size_bytes": 14658319,
       "sha256": "4b43c09976e067d3d55edd70d4da658d8e0c0eb115e0a297ba74d430068ad959",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0127_BILANGAN10.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0127_BILANGAN10.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 495.02
     },
     {
       "chapter": 11,
@@ -98,7 +122,9 @@
       "filename": "0128_BILANGAN11.mp3",
       "size_bytes": 18078270,
       "sha256": "e18130da022f435a7ebce007c445c12fee3bbe2b2674e7de64bce920f90bb163",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0128_BILANGAN11.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0128_BILANGAN11.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 637.518
     },
     {
       "chapter": 12,
@@ -106,7 +132,9 @@
       "filename": "0129_BILANGAN12.mp3",
       "size_bytes": 8393320,
       "sha256": "9c8ef091946a02d04920774c15df1bee03a4604ed8478e9d8db3af14eedc73a7",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0129_BILANGAN12.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0129_BILANGAN12.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 233.979
     },
     {
       "chapter": 13,
@@ -114,7 +142,9 @@
       "filename": "0130_BILANGAN13.mp3",
       "size_bytes": 12154953,
       "sha256": "0e7ffd93aa5944c83ed53e26f52f3b2ac74e7b4a842958bccaa2593e68f64a09",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0130_BILANGAN13.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0130_BILANGAN13.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 390.714
     },
     {
       "chapter": 14,
@@ -122,7 +152,9 @@
       "filename": "0131_BILANGAN14.mp3",
       "size_bytes": 20092625,
       "sha256": "9c3805c25dbb46c984c423123d81bd37f610923deec065da78618a7c4511df34",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0131_BILANGAN14.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0131_BILANGAN14.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 721.45
     },
     {
       "chapter": 15,
@@ -130,7 +162,9 @@
       "filename": "0132_BILANGAN15.mp3",
       "size_bytes": 19352837,
       "sha256": "1f8c2922c4c535c8f11addc20d2072bacc6d79f239b26f2879fe423a3836e4d9",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0132_BILANGAN15.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0132_BILANGAN15.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 690.625
     },
     {
       "chapter": 16,
@@ -138,7 +172,9 @@
       "filename": "0133_BILANGAN16.mp3",
       "size_bytes": 20801692,
       "sha256": "048f761666af235135b34af24ee7582795b49eccd7447537472f577f53587d90",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0133_BILANGAN16.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0133_BILANGAN16.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 750.994
     },
     {
       "chapter": 17,
@@ -146,7 +182,9 @@
       "filename": "0134_BILANGAN17.mp3",
       "size_bytes": 7648517,
       "sha256": "5b900ca82b0c07e5cbcf117d74ab4111b674c585cc735fa4bec3fd77720ad98e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0134_BILANGAN17.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0134_BILANGAN17.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 202.945
     },
     {
       "chapter": 18,
@@ -154,7 +192,9 @@
       "filename": "0135_BILANGAN18.mp3",
       "size_bytes": 20396063,
       "sha256": "2f7a91834f135514c5e331cdf8927615f74b3d1d118a70bcd3721fdb41c38c6a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0135_BILANGAN18.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0135_BILANGAN18.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 734.093
     },
     {
       "chapter": 19,
@@ -162,7 +202,9 @@
       "filename": "0136_BILANGAN19.mp3",
       "size_bytes": 12858378,
       "sha256": "f839a51b7d5fdeb51f08bc7a4e7d89d7ccaf4a7fa015cb62a31d2fc05bb3607b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0136_BILANGAN19.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0136_BILANGAN19.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 420.023
     },
     {
       "chapter": 20,
@@ -170,7 +212,9 @@
       "filename": "0137_BILANGAN20.mp3",
       "size_bytes": 12898502,
       "sha256": "3706ddd3ba3cd2063c0e34d04440b7cd92c57c0b7bbb2f596357b4f63e196104",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0137_BILANGAN20.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0137_BILANGAN20.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 421.695
     },
     {
       "chapter": 21,
@@ -178,7 +222,9 @@
       "filename": "0138_BILANGAN21.mp3",
       "size_bytes": 16260775,
       "sha256": "04588fdee210ae959a10ddc18e5b0ea1499be06cc949e617cc502526b97f5669",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0138_BILANGAN21.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0138_BILANGAN21.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 561.789
     },
     {
       "chapter": 22,
@@ -186,7 +232,9 @@
       "filename": "0139_BILANGAN22.mp3",
       "size_bytes": 18633111,
       "sha256": "08e5505b8f33d04fb4b12f608728b4d0b710eb435cf146d34588ee5254aaa28f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0139_BILANGAN22.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0139_BILANGAN22.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 660.637
     },
     {
       "chapter": 23,
@@ -194,7 +242,9 @@
       "filename": "0140_BILANGAN23.mp3",
       "size_bytes": 14556755,
       "sha256": "ff9051318e2b5fb1ce76818929b32dd5316fbde0392b987591cffae206511f07",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0140_BILANGAN23.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0140_BILANGAN23.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 490.789
     },
     {
       "chapter": 24,
@@ -202,7 +252,9 @@
       "filename": "0141_BILANGAN24.mp3",
       "size_bytes": 12480961,
       "sha256": "068ca56e76cd2cbc39cea763bff402d63f049134dab705f0067626102010b734",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0141_BILANGAN24.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0141_BILANGAN24.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 404.297
     },
     {
       "chapter": 25,
@@ -210,7 +262,9 @@
       "filename": "0142_BILANGAN25.mp3",
       "size_bytes": 8666665,
       "sha256": "8006e7108c81c10aa0d7e6cae37057c6187267860f048ec36c73ddb15ff0fd37",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0142_BILANGAN25.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0142_BILANGAN25.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 245.368
     },
     {
       "chapter": 26,
@@ -218,7 +272,9 @@
       "filename": "0143_BILANGAN26.mp3",
       "size_bytes": 21942721,
       "sha256": "4991d60afe6987f7d738d69c855133ddc787e1cf40fc1ca6607d2aa1089bb7d4",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0143_BILANGAN26.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0143_BILANGAN26.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 798.537
     },
     {
       "chapter": 27,
@@ -226,7 +282,9 @@
       "filename": "0144_BILANGAN27.mp3",
       "size_bytes": 11737412,
       "sha256": "330adf619155a0d62614df9138b0a5e036b6592b10c1cf741f6d5a7ab787c761",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0144_BILANGAN27.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0144_BILANGAN27.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 373.316
     },
     {
       "chapter": 28,
@@ -234,7 +292,9 @@
       "filename": "0145_BILANGAN28.mp3",
       "size_bytes": 15331652,
       "sha256": "c5d79d3eb9771bc7f2a8e3713f62aa91e25b746df47c553261c6595f9286fec4",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0145_BILANGAN28.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0145_BILANGAN28.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 523.076
     },
     {
       "chapter": 29,
@@ -242,7 +302,9 @@
       "filename": "0146_BILANGAN29.mp3",
       "size_bytes": 19081999,
       "sha256": "1ca9b026bcc76f33ad9bf73715e8be460edd2719f717b7fcb1413c8d34fd749a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0146_BILANGAN29.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0146_BILANGAN29.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 679.34
     },
     {
       "chapter": 30,
@@ -250,7 +312,9 @@
       "filename": "0147_BILANGAN30.mp3",
       "size_bytes": 9402065,
       "sha256": "225024445276251469540568d308b5a397db5b8980491271f2b4a5f7c6a86f4d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0147_BILANGAN30.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0147_BILANGAN30.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 276.01
     },
     {
       "chapter": 31,
@@ -258,7 +322,9 @@
       "filename": "0148_BILANGAN31.mp3",
       "size_bytes": 19370391,
       "sha256": "4e0ca01af9b195a2e7597d4faee010bc4a64fe6f413c97e19c416830e515c4c9",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0148_BILANGAN31.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0148_BILANGAN31.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 691.357
     },
     {
       "chapter": 32,
@@ -266,7 +332,9 @@
       "filename": "0149_BILANGAN32.mp3",
       "size_bytes": 15118492,
       "sha256": "706c2bba9df908f9c6034814dd1d811360ffc91ee6f78fc8a1a47be267e855d2",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0149_BILANGAN32.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0149_BILANGAN32.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 514.194
     },
     {
       "chapter": 33,
@@ -274,7 +342,9 @@
       "filename": "0150_BILANGAN33.mp3",
       "size_bytes": 15966114,
       "sha256": "c943f6a0091e6ed20f20c406aec20620143f02c2524fcfb6c7d1a9fac404e504",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0150_BILANGAN33.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0150_BILANGAN33.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 549.512
     },
     {
       "chapter": 34,
@@ -282,7 +352,9 @@
       "filename": "0151_BILANGAN34.mp3",
       "size_bytes": 10422721,
       "sha256": "57a05ec45e9efd626b573ff03ca0bcfff31f8485a6eff8c6c0f9992179dc03fb",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0151_BILANGAN34.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0151_BILANGAN34.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 318.537
     },
     {
       "chapter": 35,
@@ -290,7 +362,9 @@
       "filename": "0152_BILANGAN35.mp3",
       "size_bytes": 16803077,
       "sha256": "ae4fa584d639730b3675155e11bc7a56a204b29359002f65e0f3237e468a285b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0152_BILANGAN35.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0152_BILANGAN35.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 584.385
     },
     {
       "chapter": 36,
@@ -298,7 +372,9 @@
       "filename": "0153_BILANGAN36.mp3",
       "size_bytes": 8622153,
       "sha256": "2abe3b5870ebf842b8b0bbdff0ed51e8edd68c1305e528ea059e077dd9f14a94",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0153_BILANGAN36.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0153_BILANGAN36.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 243.513
     }
   ],
   "images": []

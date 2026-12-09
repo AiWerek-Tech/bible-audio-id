@@ -5,7 +5,11 @@
     "name": "Roma",
     "testament": "new",
     "chapters": 16,
-    "availability": "available"
+    "availability": "available",
+    "audio_quality": {
+      "decode_clean": 0,
+      "needs_repair": 16
+    }
   },
   "release": {
     "tag": "new-testament-v1",
@@ -19,7 +23,8 @@
       "filename": "1047_ROMA1.mp3",
       "size_bytes": 1351680,
       "sha256": "706e63bd9d26f839f5b1738fd9f2a18cd7d95669601cbf1fee5af6a3cb4db8b7",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1047_ROMA1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1047_ROMA1.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 2,
@@ -27,7 +32,8 @@
       "filename": "1048_ROMA2.mp3",
       "size_bytes": 1167360,
       "sha256": "6eff0e1097e9ea31286259cd5240ccc9a3e5895fee24be45377499f9b5eb3c8d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1048_ROMA2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1048_ROMA2.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 3,
@@ -35,7 +41,8 @@
       "filename": "1049_ROMA3.mp3",
       "size_bytes": 1105920,
       "sha256": "13c318935a23cf53c5dc6dd2a7d8117af3afb171533d2061b6203fe7fea3200f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1049_ROMA3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1049_ROMA3.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 4,
@@ -43,7 +50,8 @@
       "filename": "1050_ROMA4.mp3",
       "size_bytes": 1015629,
       "sha256": "cb3da21c569c490f9be3591169e0abf798115052737c86293d02bc3cb5d7d380",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1050_ROMA4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1050_ROMA4.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 5,
@@ -51,7 +59,8 @@
       "filename": "1051_ROMA5.mp3",
       "size_bytes": 1062023,
       "sha256": "c9115b23ccb2913711e492b155a04aa63e760e69c7ed3a97711f1292ce7925c7",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1051_ROMA5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1051_ROMA5.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 6,
@@ -59,7 +68,8 @@
       "filename": "1052_ROMA6.mp3",
       "size_bytes": 1044480,
       "sha256": "870467d65ca165159a99dffe794eb9c684c30aa6b1ad4c0c1195d39341ae64b2",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1052_ROMA6.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1052_ROMA6.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 7,
@@ -67,7 +77,8 @@
       "filename": "1053_ROMA7.mp3",
       "size_bytes": 1105920,
       "sha256": "a9c9d3ebc9ad01ae03f0b1233004dc64a7c7bec07f9119d50472d13629aa0355",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1053_ROMA7.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1053_ROMA7.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 8,
@@ -75,7 +86,8 @@
       "filename": "1054_ROMA8.mp3",
       "size_bytes": 1474560,
       "sha256": "212646e85e8322e78154d273b48a9ec404d6832bb6b1708debb404beec5d8661",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1054_ROMA8.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1054_ROMA8.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 9,
@@ -83,7 +95,8 @@
       "filename": "1055_ROMA9.mp3",
       "size_bytes": 1228800,
       "sha256": "0c3cfcac84d6d6a3ed6db283540f1bbb07720cda5b799616974b1d6fe66569a6",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1055_ROMA9.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1055_ROMA9.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 10,
@@ -91,7 +104,8 @@
       "filename": "1056_ROMA10.mp3",
       "size_bytes": 921600,
       "sha256": "34ad58b896cb45cf252c433e89bc1689cf3a4f45edeab372042b6bc0e2862a10",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1056_ROMA10.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1056_ROMA10.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 11,
@@ -99,7 +113,8 @@
       "filename": "1057_ROMA11.mp3",
       "size_bytes": 1351680,
       "sha256": "30d751dee76d3050e539efc48cc020530b6dffd219ec4f48b4d34bc30aae5208",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1057_ROMA11.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1057_ROMA11.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 12,
@@ -107,7 +122,8 @@
       "filename": "1058_ROMA12.mp3",
       "size_bytes": 921600,
       "sha256": "9a9d615fc064383014264072648c0f1c4e180abe555d8c8ce58eb2d6080fb1a2",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1058_ROMA12.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1058_ROMA12.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 13,
@@ -115,7 +131,8 @@
       "filename": "1059_ROMA13.mp3",
       "size_bytes": 885855,
       "sha256": "abdc622263e3ea627f497a28426480aaac188854d8b0fb72a66133bb5f2f003c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1059_ROMA13.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1059_ROMA13.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 14,
@@ -123,7 +140,8 @@
       "filename": "1060_ROMA14.mp3",
       "size_bytes": 1044480,
       "sha256": "e347f64535190ed772d94d19e17c9bd333cc8c7ae76af872e1bd080d051b3195",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1060_ROMA14.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1060_ROMA14.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 15,
@@ -131,7 +149,8 @@
       "filename": "1061_ROMA15.mp3",
       "size_bytes": 1278737,
       "sha256": "edafad5d9de9b7cc1951d8305c9c80fc2275d049124c68dd080495f04c126d41",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1061_ROMA15.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1061_ROMA15.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 16,
@@ -139,7 +158,8 @@
       "filename": "1062_ROMA16.mp3",
       "size_bytes": 1167360,
       "sha256": "fb9e8803f5c6de756c68d031f40ed7cf951a214467b12deb2479a4bc67919898",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1062_ROMA16.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1062_ROMA16.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": []

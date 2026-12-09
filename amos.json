@@ -4,7 +4,11 @@
     "id": "AMO",
     "name": "Amos",
     "testament": "old",
-    "chapters": 9
+    "chapters": 9,
+    "audio_quality": {
+      "decode_clean": 1,
+      "needs_repair": 8
+    }
   },
   "release": {
     "tag": "old-testament-v1",
@@ -18,7 +22,8 @@
       "filename": "0880_AMOS1.mp3",
       "size_bytes": 552960,
       "sha256": "5e5750076fc839c861105be65b1475e23db69b168e6e000212db863d65ce79c6",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0880_AMOS1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0880_AMOS1.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 2,
@@ -26,7 +31,8 @@
       "filename": "0881_AMOS2.mp3",
       "size_bytes": 491520,
       "sha256": "e7c760f4dc15a409eb715bc550e72a546288361c61b25de7a574173011c1396c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0881_AMOS2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0881_AMOS2.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 3,
@@ -34,7 +40,8 @@
       "filename": "0882_AMOS3.mp3",
       "size_bytes": 430080,
       "sha256": "1dc11bf5951452f53cdf78b3e3f4ebcf76d18b51efe8392c4d48be4ac5e18846",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0882_AMOS3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0882_AMOS3.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 4,
@@ -42,7 +49,8 @@
       "filename": "0883_AMOS4.mp3",
       "size_bytes": 578890,
       "sha256": "01a39d1ea44a8bcde47022a27fe51eba1d8cc3f7cda9db5d5f8698c635243bf1",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0883_AMOS4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0883_AMOS4.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 5,
@@ -50,7 +58,8 @@
       "filename": "0884_AMOS5.mp3",
       "size_bytes": 861848,
       "sha256": "9fd97b8a5b57deedd9295577c655dfbcbcc36e2974df6f5d2be900d59649ebd4",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0884_AMOS5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0884_AMOS5.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 6,
@@ -58,7 +67,8 @@
       "filename": "0885_AMOS6.mp3",
       "size_bytes": 491520,
       "sha256": "5fd67c3878c5d234de654f619a8246c909f71b4cb6dac2cbb9c8307c07103d2a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0885_AMOS6.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0885_AMOS6.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 7,
@@ -66,7 +76,9 @@
       "filename": "0886_AMOS7.mp3",
       "size_bytes": 552960,
       "sha256": "6430ecb7058094f4e7beb66fb05b90f687533ab15e998adb28226a415db52e05",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0886_AMOS7.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0886_AMOS7.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 29.126
     },
     {
       "chapter": 8,
@@ -74,7 +86,8 @@
       "filename": "0887_AMOS8.mp3",
       "size_bytes": 491520,
       "sha256": "3f9a2173877c2a2d36fe0ed2994ff2ee169bde6a78650a0e894920935ea4f53a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0887_AMOS8.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0887_AMOS8.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 9,
@@ -82,7 +95,8 @@
       "filename": "0888_AMOS9.mp3",
       "size_bytes": 614400,
       "sha256": "a56a5db7f6bc507569a7c2baae05541810e3351694b13d86c63ec885c770abef",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0888_AMOS9.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0888_AMOS9.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": []

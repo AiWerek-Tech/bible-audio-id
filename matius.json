@@ -5,7 +5,11 @@
     "name": "Matius",
     "testament": "new",
     "chapters": 28,
-    "availability": "available"
+    "availability": "available",
+    "audio_quality": {
+      "decode_clean": 0,
+      "needs_repair": 28
+    }
   },
   "release": {
     "tag": "new-testament-v1",
@@ -19,7 +23,8 @@
       "filename": "0930_MATIUS1.mp3",
       "size_bytes": 921600,
       "sha256": "26705249354bf93554da6924ca0e1d16e28f59a7302d99bb2a15f0dfa843d0b6",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0930_MATIUS1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0930_MATIUS1.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 2,
@@ -27,7 +32,8 @@
       "filename": "0931_MATIUS2.mp3",
       "size_bytes": 921600,
       "sha256": "4afc7623a9785b171c59d7d06d5f51d5d62b04c9d37a3f398b11a40de2ba91b6",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0931_MATIUS2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0931_MATIUS2.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 3,
@@ -35,7 +41,8 @@
       "filename": "0932_MATIUS3.mp3",
       "size_bytes": 737280,
       "sha256": "589d53230666dbb598c5f63efcd4417a672f7056c84ccc209a27978928d33e02",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0932_MATIUS3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0932_MATIUS3.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 4,
@@ -43,7 +50,8 @@
       "filename": "0933_MATIUS4.mp3",
       "size_bytes": 921600,
       "sha256": "52978706c437aaceea4327966ebccdcdf20d8131bcf7b73529321176a8fdaa04",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0933_MATIUS4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0933_MATIUS4.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 5,
@@ -51,7 +59,8 @@
       "filename": "0934_MATIUS5.mp3",
       "size_bytes": 1351680,
       "sha256": "bc95e9f787569caa6e999bccf20760e9fdee9e8cb308c9d4a86e65926450fc23",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0934_MATIUS5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0934_MATIUS5.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 6,
@@ -59,7 +68,8 @@
       "filename": "0935_MATIUS6.mp3",
       "size_bytes": 1228800,
       "sha256": "77f155600509ece7ef72225dc405897905dfe59863011c075b31e3cd7534caf0",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0935_MATIUS6.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0935_MATIUS6.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 7,
@@ -67,7 +77,8 @@
       "filename": "0936_MATIUS7.mp3",
       "size_bytes": 921600,
       "sha256": "b0b400b6e5b4901e1ea12508f2f5941e7996d67dd1ee9b76a098d73f9b1a29f3",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0936_MATIUS7.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0936_MATIUS7.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 8,
@@ -75,7 +86,8 @@
       "filename": "0937_MATIUS8.mp3",
       "size_bytes": 1044480,
       "sha256": "19092f2139dc2c3b4cd1f081037f3e146a07b9615688a4473e15c6262e48c31e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0937_MATIUS8.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0937_MATIUS8.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 9,
@@ -83,7 +95,8 @@
       "filename": "0938_MATIUS9.mp3",
       "size_bytes": 1167360,
       "sha256": "78a248eec0986357cfdf153eb351266a19a57e77224022899299c46030825ade",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0938_MATIUS9.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0938_MATIUS9.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 10,
@@ -91,7 +104,8 @@
       "filename": "0939_MATIUS10.mp3",
       "size_bytes": 1167360,
       "sha256": "77c9ebef28ebf98df6f10356dcbb47a4b478d262ccf91bbe85c4b96f9e388cb2",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0939_MATIUS10.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0939_MATIUS10.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 11,
@@ -99,7 +113,8 @@
       "filename": "0940_MATIUS11.mp3",
       "size_bytes": 921600,
       "sha256": "9d494e2476ec1b8ca540bc48ba9239b25283e904768551f6870220de7741c83e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0940_MATIUS11.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0940_MATIUS11.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 12,
@@ -107,7 +122,8 @@
       "filename": "0941_MATIUS12.mp3",
       "size_bytes": 1413120,
       "sha256": "1baf83ac44cf5a1bc86e2d661e25f11e30d72befcc1665317e50c64e4d49f8c1",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0941_MATIUS12.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0941_MATIUS12.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 13,
@@ -115,7 +131,8 @@
       "filename": "0942_MATIUS13.mp3",
       "size_bytes": 1536000,
       "sha256": "4508ee7badcc93fb769f8c0fa7641e2c28b80042fc7cfb74d396ef25c4208235",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0942_MATIUS13.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0942_MATIUS13.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 14,
@@ -123,7 +140,8 @@
       "filename": "0943_MATIUS14.mp3",
       "size_bytes": 983040,
       "sha256": "5d9803bf4473fba77aeed8235ca67f71737ba6597093524aa24201bfb1fa5902",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0943_MATIUS14.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0943_MATIUS14.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 15,
@@ -131,7 +149,8 @@
       "filename": "0944_MATIUS15.mp3",
       "size_bytes": 983040,
       "sha256": "cb0c6e89a2add4bc4a6c8a18896412f79cec561e1673c05319cd4cb5820fc744",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0944_MATIUS15.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0944_MATIUS15.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 16,
@@ -139,7 +158,8 @@
       "filename": "0945_MATIUS16.mp3",
       "size_bytes": 921600,
       "sha256": "40ad834c3f380afd2535b516322700acc149da68941c6949ce93167e685db050",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0945_MATIUS16.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0945_MATIUS16.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 17,
@@ -147,7 +167,8 @@
       "filename": "0946_MATIUS17.mp3",
       "size_bytes": 983040,
       "sha256": "4be9f5df0e681c4c1fe408df3ed0ac91163244a66e901e67506efb4f437a2f4b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0946_MATIUS17.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0946_MATIUS17.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 18,
@@ -155,7 +176,8 @@
       "filename": "0947_MATIUS18.mp3",
       "size_bytes": 1105920,
       "sha256": "808c912bd8aa4fec169ad047912bca418f8d4f30089fa5427d5e2919a7a5c422",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0947_MATIUS18.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0947_MATIUS18.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 19,
@@ -163,7 +185,8 @@
       "filename": "0948_MATIUS19.mp3",
       "size_bytes": 1002700,
       "sha256": "1c9877735b68df6d44d93fec587f6a703c41afbf7af0db7e342a01b908eb13d1",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0948_MATIUS19.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0948_MATIUS19.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 20,
@@ -171,7 +194,8 @@
       "filename": "0949_MATIUS20.mp3",
       "size_bytes": 1041570,
       "sha256": "41f7e9457586e8a3df5789778bd9f68a26d7375da7dd41413c9ab83587305296",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0949_MATIUS20.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0949_MATIUS20.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 21,
@@ -179,7 +203,8 @@
       "filename": "0950_MATIUS21.mp3",
       "size_bytes": 1413120,
       "sha256": "de9a53ba6c1e83701cff2a6b4d5d4ce09102b92aa22881f2af360ca683f0d594",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0950_MATIUS21.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0950_MATIUS21.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 22,
@@ -187,7 +212,8 @@
       "filename": "0951_MATIUS22.mp3",
       "size_bytes": 1192871,
       "sha256": "ce04990d50c531df28f47cb282819f353521238369fe8ce1c62ab760765b49e6",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0951_MATIUS22.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0951_MATIUS22.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 23,
@@ -195,7 +221,8 @@
       "filename": "0952_MATIUS23.mp3",
       "size_bytes": 1228800,
       "sha256": "4591379a180387e4b816e1cae50c70a99d2b23b7fba11cbddcb1b62fa776eaae",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0952_MATIUS23.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0952_MATIUS23.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 24,
@@ -203,7 +230,8 @@
       "filename": "0953_MATIUS24.mp3",
       "size_bytes": 1351680,
       "sha256": "ae586d6561394eba53fcb485e966f9e2d915565cf877be8d88020ea8cb81636a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0953_MATIUS24.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0953_MATIUS24.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 25,
@@ -211,7 +239,8 @@
       "filename": "0954_MATIUS25.mp3",
       "size_bytes": 1351680,
       "sha256": "91ca52cf695a7ffacbf03fe64c905719d6ffec5ce165774055b8de6ac353e402",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0954_MATIUS25.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0954_MATIUS25.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 26,
@@ -219,7 +248,8 @@
       "filename": "0955_MATIUS26.mp3",
       "size_bytes": 2012489,
       "sha256": "7ab74f66ee14d0f15e9f9e5756b565a48a893d713ef45301616381a84d03434a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0955_MATIUS26.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0955_MATIUS26.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 27,
@@ -227,7 +257,8 @@
       "filename": "0956_MATIUS27.mp3",
       "size_bytes": 1781760,
       "sha256": "ca92e342354456140cee53f5efdc12f3722a3cf8a2f788b4f9ba6c3c9eb1b79e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0956_MATIUS27.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0956_MATIUS27.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 28,
@@ -235,7 +266,8 @@
       "filename": "0957_MATIUS28.mp3",
       "size_bytes": 860160,
       "sha256": "ee67dc13a424d00988ea9fc4523790eb4239ed33fce339552fec6cf48409fbb8",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0957_MATIUS28.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0957_MATIUS28.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": []

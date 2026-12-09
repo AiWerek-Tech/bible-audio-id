@@ -4,7 +4,11 @@
     "id": "EZR",
     "name": "Ezra",
     "testament": "old",
-    "chapters": 10
+    "chapters": 10,
+    "audio_quality": {
+      "decode_clean": 10,
+      "needs_repair": 0
+    }
   },
   "release": {
     "tag": "old-testament-v1",
@@ -18,7 +22,9 @@
       "filename": "0404_EZRA1.mp3",
       "size_bytes": 4991365,
       "sha256": "cd605ffc62029b9f7737c676bf4921c82f1678c5b48d3a39b0c3dbced67b47d5",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0404_EZRA1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0404_EZRA1.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 273.768
     },
     {
       "chapter": 2,
@@ -26,7 +32,9 @@
       "filename": "0405_EZRA2.mp3",
       "size_bytes": 10541701,
       "sha256": "696388b4a6f5cc0c09458e4e891a40993c057fe4c27508fbd4b6f49182859add",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0405_EZRA2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0405_EZRA2.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 620.664
     },
     {
       "chapter": 3,
@@ -34,7 +42,9 @@
       "filename": "0406_EZRA3.mp3",
       "size_bytes": 6225541,
       "sha256": "122cc1e41839af26e11bd433c098da6b63610be42002f4edcb4503d90b4ce8e1",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0406_EZRA3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0406_EZRA3.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 350.904
     },
     {
       "chapter": 4,
@@ -42,7 +52,9 @@
       "filename": "0407_EZRA4.mp3",
       "size_bytes": 8160517,
       "sha256": "be620477b520c5e9af615619dcf6d8ae8c5bbd91bd20878d500b00a084c101bd",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0407_EZRA4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0407_EZRA4.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 471.84
     },
     {
       "chapter": 5,
@@ -50,7 +62,9 @@
       "filename": "0408_EZRA5.mp3",
       "size_bytes": 6371077,
       "sha256": "6d8903e79ce0ff6a96df0ebf597f8a153b2c8dc1651f3c34afea31848a06caf8",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0408_EZRA5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0408_EZRA5.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 360.0
     },
     {
       "chapter": 6,
@@ -58,7 +72,9 @@
       "filename": "0409_EZRA6.mp3",
       "size_bytes": 8443909,
       "sha256": "2e5fdcea8c0c9bc4bee28fa9c11f98480c4d0e8cf255c3c088c8754eb23a0b72",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0409_EZRA6.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0409_EZRA6.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 489.552
     },
     {
       "chapter": 7,
@@ -66,7 +82,9 @@
       "filename": "0410_EZRA7.mp3",
       "size_bytes": 8836741,
       "sha256": "4e9d02fdecd4caefba784aa9f8eb00abfb92ba89a5002a5aa2e16f095cdf2736",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0410_EZRA7.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0410_EZRA7.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 514.104
     },
     {
       "chapter": 8,
@@ -75,7 +93,9 @@
       "size_bytes": 12160645,
       "sha256": "74d67f689446800d825fb47e347f7cbd07de9713278a3b5f26a297129a2a0fdf",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0411_EZRA9.mp3",
-      "filename_note": "Nama sumber berakhiran pasal 9; nomor track berurutan menunjukkan pasal 8."
+      "filename_note": "Nama sumber berakhiran pasal 9; nomor track berurutan menunjukkan pasal 8.",
+      "playback_check": "decode_clean",
+      "duration_seconds": 721.848
     },
     {
       "chapter": 9,
@@ -83,7 +103,9 @@
       "filename": "0412_EZRA9.mp3",
       "size_bytes": 7914373,
       "sha256": "6b1c6a43aa25e13e22cf85e45da879a51a648def032c626e6b1a1a029959f38c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0412_EZRA9.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0412_EZRA9.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 456.456
     },
     {
       "chapter": 10,
@@ -91,7 +113,9 @@
       "filename": "0413_EZRA10.mp3",
       "size_bytes": 11149189,
       "sha256": "a71e3b959b611c4206b8154adfcf961151d1dbae0068368dc6b1dc9ec8e44229",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0413_EZRA10.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0413_EZRA10.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 658.632
     }
   ],
   "images": []

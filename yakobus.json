@@ -5,7 +5,11 @@
     "name": "Yakobus",
     "testament": "new",
     "chapters": 5,
-    "availability": "available"
+    "availability": "available",
+    "audio_quality": {
+      "decode_clean": 0,
+      "needs_repair": 5
+    }
   },
   "release": {
     "tag": "new-testament-v1",
@@ -19,7 +23,8 @@
       "filename": "1147_YAKOBUS1.mp3",
       "size_bytes": 1167360,
       "sha256": "2246c1001c53133672f3a76f469fe1364763775225f2f580d83ae05f9d113394",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1147_YAKOBUS1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1147_YAKOBUS1.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 2,
@@ -27,7 +32,8 @@
       "filename": "1148_YAKOBUS2.mp3",
       "size_bytes": 1044480,
       "sha256": "b46d7c236e0eabfcb69b7005a989b2e7d8aa28bad88686db469096f995beeea9",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1148_YAKOBUS2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1148_YAKOBUS2.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 3,
@@ -35,7 +41,8 @@
       "filename": "1149_YAKOBUS3.mp3",
       "size_bytes": 860160,
       "sha256": "943669b03f80e3f9fdbf8c798829be1eb440d010cfd1c945ea1b3889ce4a5732",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1149_YAKOBUS3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1149_YAKOBUS3.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 4,
@@ -43,7 +50,8 @@
       "filename": "1150_YAKOBUS4.mp3",
       "size_bytes": 876267,
       "sha256": "11f8c3eb0619e1c49f4cdc1888f2e6a3e4389dbf4c862416489fc23696e6c33c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1150_YAKOBUS4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1150_YAKOBUS4.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 5,
@@ -51,7 +59,8 @@
       "filename": "1151_YAKOBUS5.mp3",
       "size_bytes": 983040,
       "sha256": "063a4ac024e3f95f7a99383ada2b96f5e232dee82d9b6633063897ed35766714",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1151_YAKOBUS5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1151_YAKOBUS5.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": []

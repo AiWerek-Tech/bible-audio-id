@@ -5,7 +5,11 @@
     "name": "1 Timotius",
     "testament": "new",
     "chapters": 6,
-    "availability": "available"
+    "availability": "available",
+    "audio_quality": {
+      "decode_clean": 0,
+      "needs_repair": 6
+    }
   },
   "release": {
     "tag": "new-testament-v1",
@@ -19,7 +23,8 @@
       "filename": "1120_1TIMOTIUS1.mp3",
       "size_bytes": 983040,
       "sha256": "dbcbb22d1cf3e2f67eb3dd8b1c01db7cf7101b4a1ea35b184c9549d1236c6aed",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1120_1TIMOTIUS1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1120_1TIMOTIUS1.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 2,
@@ -27,7 +32,8 @@
       "filename": "1121_1TIMOTIUS2.mp3",
       "size_bytes": 675840,
       "sha256": "5bcd90578c4a10e234aea3726f8589751b52c1acba1b692ae5648bd5fb69506e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1121_1TIMOTIUS2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1121_1TIMOTIUS2.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 3,
@@ -35,7 +41,8 @@
       "filename": "1122_1TIMOTIUS3.mp3",
       "size_bytes": 737280,
       "sha256": "07f4d06e71f00b6a4980beb67c237174a3b1084ba3ba120f4bac984f8fd1598d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1122_1TIMOTIUS3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1122_1TIMOTIUS3.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 4,
@@ -43,7 +50,8 @@
       "filename": "1123_1TIMOTIUS4.mp3",
       "size_bytes": 759502,
       "sha256": "8735602a150f5053788264498e85d86dbb327c03475329e8d6ea4e76d277f1fb",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1123_1TIMOTIUS4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1123_1TIMOTIUS4.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 5,
@@ -51,7 +59,8 @@
       "filename": "1124_1TIMOTIUS5.mp3",
       "size_bytes": 921600,
       "sha256": "588dc62353a4e3ce17a6ba323f19c76de27a1ae86015e4ce0f6a81f5d2984161",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1124_1TIMOTIUS5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1124_1TIMOTIUS5.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 6,
@@ -59,7 +68,8 @@
       "filename": "1125_1TIMOTIUS6.mp3",
       "size_bytes": 1044480,
       "sha256": "3551dfaffac1bd6a134347d07fd3e12636f8cf75b514e4ca19c86ff8a437ac02",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1125_1TIMOTIUS6.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1125_1TIMOTIUS6.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": []

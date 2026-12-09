@@ -5,7 +5,11 @@
     "name": "3 Yohanes",
     "testament": "new",
     "chapters": 1,
-    "availability": "available"
+    "availability": "available",
+    "audio_quality": {
+      "decode_clean": 1,
+      "needs_repair": 0
+    }
   },
   "release": {
     "tag": "new-testament-v1",
@@ -19,7 +23,9 @@
       "filename": "1166_3YOHANES1.mp3",
       "size_bytes": 4761110,
       "sha256": "06250692bc60c89a32ae1f9321f1b990b6f286ce4c3e80931221db2134702097",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1166_3YOHANES1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1166_3YOHANES1.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 297.535
     }
   ],
   "images": []

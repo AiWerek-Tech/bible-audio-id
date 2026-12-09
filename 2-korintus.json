@@ -5,7 +5,11 @@
     "name": "2 Korintus",
     "testament": "new",
     "chapters": 13,
-    "availability": "available"
+    "availability": "available",
+    "audio_quality": {
+      "decode_clean": 0,
+      "needs_repair": 13
+    }
   },
   "release": {
     "tag": "new-testament-v1",
@@ -19,7 +23,8 @@
       "filename": "1079_2KORINTUS1.mp3",
       "size_bytes": 1351680,
       "sha256": "e4fc7d9e30ef6d12b90a86ae211b9127fd10f654ba6967c3874e116e63fb3ee3",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1079_2KORINTUS1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1079_2KORINTUS1.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 2,
@@ -27,7 +32,8 @@
       "filename": "1080_2KORINTUS2.mp3",
       "size_bytes": 921600,
       "sha256": "c673801a37a184308c6274615aee7734bd0cd180f36020aa87eb5d9e33532224",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1080_2KORINTUS2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1080_2KORINTUS2.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 3,
@@ -35,7 +41,8 @@
       "filename": "1081_2KORINTUS3.mp3",
       "size_bytes": 921600,
       "sha256": "b4306f0a8e00b3aba29be1cb93570cc968c1aeca172bbbf2f9581407fec5a5f2",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1081_2KORINTUS3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1081_2KORINTUS3.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 4,
@@ -43,7 +50,8 @@
       "filename": "1082_2KORINTUS4.mp3",
       "size_bytes": 921600,
       "sha256": "122c9965ffe8755e33f6f1faf28e98fec3d9750adf930829ab185d3f8a71f58e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1082_2KORINTUS4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1082_2KORINTUS4.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 5,
@@ -51,7 +59,8 @@
       "filename": "1083_2KORINTUS5.mp3",
       "size_bytes": 1105920,
       "sha256": "cdef9c7c1a68336dc14823f899357a4f8c52a5675716d22b42ebcfa9bb8d6004",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1083_2KORINTUS5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1083_2KORINTUS5.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 6,
@@ -59,7 +68,8 @@
       "filename": "1084_2KORINTUS6.mp3",
       "size_bytes": 985309,
       "sha256": "633d4c8531e402d633e75273976bc3af8bb59f8620c0ab1be671f63b78937b4a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1084_2KORINTUS6.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1084_2KORINTUS6.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 7,
@@ -67,7 +77,8 @@
       "filename": "1085_2KORINTUS7.mp3",
       "size_bytes": 1015194,
       "sha256": "11b06e6f3febb33447e42ec4f5aa2ee4825beb7f9ba6c535b49c44b73da1239f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1085_2KORINTUS7.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1085_2KORINTUS7.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 8,
@@ -75,7 +86,8 @@
       "filename": "1086_2KORINTUS8.mp3",
       "size_bytes": 1105920,
       "sha256": "282bb4086ed54543649f2aff1f90c960838e86093afbaf54ace57ac50054919a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1086_2KORINTUS8.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1086_2KORINTUS8.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 9,
@@ -83,7 +95,8 @@
       "filename": "1087_2KORINTUS9.mp3",
       "size_bytes": 860160,
       "sha256": "2876bc2616fbc8452c8feb4d478b984847f1af2ea45cb102d48ea5ef343ec6fb",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1087_2KORINTUS9.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1087_2KORINTUS9.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 10,
@@ -91,7 +104,8 @@
       "filename": "1088_2KORINTUS10.mp3",
       "size_bytes": 983040,
       "sha256": "cb0ecf45b3916a618c048c9e9725a0111e16cdac19e868b1cceef558bcca8299",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1088_2KORINTUS10.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1088_2KORINTUS10.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 11,
@@ -99,7 +113,8 @@
       "filename": "1089_2KORINTUS11.mp3",
       "size_bytes": 1413120,
       "sha256": "d277c91e32158023ba2b620b5341504459bae147a223f18dddbad1cd70237ab8",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1089_2KORINTUS11.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1089_2KORINTUS11.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 12,
@@ -107,7 +122,8 @@
       "filename": "1090_2KORINTUS12.mp3",
       "size_bytes": 1228800,
       "sha256": "e5226832aa3fcb0f2651c8463b6f92ff4173684729be62acbf97845e09810546",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1090_2KORINTUS12.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1090_2KORINTUS12.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 13,
@@ -115,7 +131,8 @@
       "filename": "1091_2KORINTUS13.mp3",
       "size_bytes": 944559,
       "sha256": "5fb3fbeb007e97ac53eb6e8eab332445ee64a22016867d63ecc7384bbfaf96f9",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1091_2KORINTUS13.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1091_2KORINTUS13.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": []

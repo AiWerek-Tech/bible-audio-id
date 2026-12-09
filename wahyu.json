@@ -5,7 +5,11 @@
     "name": "Wahyu",
     "testament": "new",
     "chapters": 22,
-    "availability": "available"
+    "availability": "available",
+    "audio_quality": {
+      "decode_clean": 0,
+      "needs_repair": 22
+    }
   },
   "release": {
     "tag": "new-testament-v1",
@@ -19,7 +23,8 @@
       "filename": "1168_WAHYU1.mp3",
       "size_bytes": 1290240,
       "sha256": "ab8a14b499b95138aeee693d69646333857d45822cfa41367b7cb2ab9a0aa175",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1168_WAHYU1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1168_WAHYU1.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 2,
@@ -27,7 +32,8 @@
       "filename": "1169_WAHYU2.mp3",
       "size_bytes": 1526664,
       "sha256": "ab745a1f8e8cafc58401c6ec5ee17247b3aad91f643322e9115943ca7b9de8d3",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1169_WAHYU2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1169_WAHYU2.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 3,
@@ -35,7 +41,8 @@
       "filename": "1170_WAHYU3.mp3",
       "size_bytes": 1167360,
       "sha256": "985a2da3833beb9ed1ff98e9035a2f40574f16b48e78ed80aeeaafcd2aef293c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1170_WAHYU3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1170_WAHYU3.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 4,
@@ -43,7 +50,8 @@
       "filename": "1171_WAHYU4.mp3",
       "size_bytes": 909338,
       "sha256": "d83c67a25c32cf01b33277a9cf2cd5a59aa3179f62b82cdb571ede1c29b867ff",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1171_WAHYU4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1171_WAHYU4.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 5,
@@ -51,7 +59,8 @@
       "filename": "1172_WAHYU5.mp3",
       "size_bytes": 1044480,
       "sha256": "e4962768b1d20385239a8d079f9bb57eb3b11c03ce141487c2fc74549ac38ec6",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1172_WAHYU5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1172_WAHYU5.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 6,
@@ -59,7 +68,8 @@
       "filename": "1173_WAHYU6.mp3",
       "size_bytes": 1105920,
       "sha256": "1ca6acd0cec3a1dfdbd68b10637de9b562d29a690eeea4878f89a1350680c5f3",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1173_WAHYU6.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1173_WAHYU6.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 7,
@@ -67,7 +77,8 @@
       "filename": "1174_WAHYU7.mp3",
       "size_bytes": 1044480,
       "sha256": "9da41818048c4923a181eb5a54a86dfdef3a3bae8f491e836eb368cce60b3dba",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1174_WAHYU7.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1174_WAHYU7.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 8,
@@ -75,7 +86,8 @@
       "filename": "1175_WAHYU8.mp3",
       "size_bytes": 921600,
       "sha256": "c78eb57081da7e723cbda5e7c3dfb03510d97d2f9356f2854a9bd02418d7ada7",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1175_WAHYU8.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1175_WAHYU8.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 9,
@@ -83,7 +95,8 @@
       "filename": "1176_WAHYU9.mp3",
       "size_bytes": 1167360,
       "sha256": "527c3d6c605644e5745a9fff0340717d59deb120afea29735718fd84db689705",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1176_WAHYU9.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1176_WAHYU9.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 10,
@@ -91,7 +104,8 @@
       "filename": "1177_WAHYU10.mp3",
       "size_bytes": 739231,
       "sha256": "ba91d90fd792100296821b63f29b8eedff88108a0b7494579d58c2d90125875f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1177_WAHYU10.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1177_WAHYU10.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 11,
@@ -99,7 +113,8 @@
       "filename": "1178_WAHYU11.mp3",
       "size_bytes": 1198150,
       "sha256": "359e87239dd4d130191fa23fda15f3fd1302444258cea511e447affff6c0e84b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1178_WAHYU11.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1178_WAHYU11.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 12,
@@ -107,7 +122,8 @@
       "filename": "1179_WAHYU12.mp3",
       "size_bytes": 983040,
       "sha256": "473981251a0e451149d35168c83e2d3742f9dae304fa1eb12bf7d9658eced19a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1179_WAHYU12.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1179_WAHYU12.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 13,
@@ -115,7 +131,8 @@
       "filename": "1180_WAHYU13.mp3",
       "size_bytes": 1105920,
       "sha256": "935405e65e4e86e8af524fdb4dfaaded6122ca4e51d345b3c5322701192f937b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1180_WAHYU13.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1180_WAHYU13.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 14,
@@ -123,7 +140,8 @@
       "filename": "1181_WAHYU14.mp3",
       "size_bytes": 1178506,
       "sha256": "ff3498f5a5b1077c90666c00decd303d83e9a8b858cb638e1812f5966c7c7beb",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1181_WAHYU14.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1181_WAHYU14.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 15,
@@ -131,7 +149,8 @@
       "filename": "1182_WAHYU15.mp3",
       "size_bytes": 798720,
       "sha256": "63a30c17df14c557c72b428e11279ac081fbdd6a29ccccb088231fc510767e90",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1182_WAHYU15.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1182_WAHYU15.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 16,
@@ -139,7 +158,8 @@
       "filename": "1183_WAHYU16.mp3",
       "size_bytes": 1105920,
       "sha256": "482d682799bc8f00d08ed15a919894c34c2f4aedc83bc55cdfbd86ae20f1797e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1183_WAHYU16.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1183_WAHYU16.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 17,
@@ -147,7 +167,8 @@
       "filename": "1184_WAHYU17.mp3",
       "size_bytes": 1105920,
       "sha256": "28c1c0825cd381daf4cf591717a816f33782cba480a9eb6936dd7e1ac67964fb",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1184_WAHYU17.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1184_WAHYU17.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 18,
@@ -155,7 +176,8 @@
       "filename": "1185_WAHYU18.mp3",
       "size_bytes": 1351680,
       "sha256": "48f2640309e09353759492b408d92dd856259a799db7a86004b1c88b5f39b0ea",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1185_WAHYU18.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1185_WAHYU18.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 19,
@@ -163,7 +185,8 @@
       "filename": "1186_WAHYU19.mp3",
       "size_bytes": 1228800,
       "sha256": "61b2e7a72cd238dffc49fe4a6e48c8765435832e2802b178c3cf222d0567ea2b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1186_WAHYU19.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1186_WAHYU19.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 20,
@@ -171,7 +194,8 @@
       "filename": "1187_WAHYU20.mp3",
       "size_bytes": 1044480,
       "sha256": "9fcf505bbadc9d429061de38fe2db20b2f521f5bb642dad7cee593d51c54bb67",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1187_WAHYU20.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1187_WAHYU20.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 21,
@@ -179,7 +203,8 @@
       "filename": "1188_WAHYU21.mp3",
       "size_bytes": 1413120,
       "sha256": "39ac8fe57276b198460c68ee07ccd79416dc454ed38cfeb20fab39c941d2185f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1188_WAHYU21.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1188_WAHYU21.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 22,
@@ -187,7 +212,8 @@
       "filename": "1189_WAHYU22.mp3",
       "size_bytes": 1299296,
       "sha256": "e15a71c12f939d1088fa7872b31691f3ff78d1c738c1da7a3c96bceb75610123",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1189_WAHYU22.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1189_WAHYU22.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": []

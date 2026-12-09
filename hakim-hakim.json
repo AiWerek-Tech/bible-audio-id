@@ -4,7 +4,11 @@
     "id": "JDG",
     "name": "Hakim-Hakim",
     "testament": "old",
-    "chapters": 21
+    "chapters": 21,
+    "audio_quality": {
+      "decode_clean": 21,
+      "needs_repair": 0
+    }
   },
   "release": {
     "tag": "old-testament-v1",
@@ -18,7 +22,9 @@
       "filename": "0212_HAKIM01.mp3",
       "size_bytes": 14202317,
       "sha256": "890353163bdb4ddda3ac1a61407fd728dbb80da1d35c40601f1f47b6e038f39e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0212_HAKIM01.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0212_HAKIM01.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 527.099
     },
     {
       "chapter": 2,
@@ -26,7 +32,9 @@
       "filename": "0213_HAKIM02.mp3",
       "size_bytes": 10131604,
       "sha256": "3b45232b736843d7beaa2b7b1f8b24ec1f21c2bfcf6436996759f521dc501b74",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0213_HAKIM02.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0213_HAKIM02.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 357.486
     },
     {
       "chapter": 3,
@@ -34,7 +42,9 @@
       "filename": "0214_HAKIM03.mp3",
       "size_bytes": 12446262,
       "sha256": "f48c65bb65e18a8d8c9439788b879695788882d568cf115cd34636c67a5eaf72",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0214_HAKIM03.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0214_HAKIM03.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 453.93
     },
     {
       "chapter": 4,
@@ -42,7 +52,9 @@
       "filename": "0215_HAKIM04.mp3",
       "size_bytes": 10240691,
       "sha256": "cc47f04e00a3280eeda20e1c173b3d55cc1a7ed311548b41d9072b62231b96d5",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0215_HAKIM04.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0215_HAKIM04.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 362.031
     },
     {
       "chapter": 5,
@@ -50,7 +62,9 @@
       "filename": "0216_HAKIM05.mp3",
       "size_bytes": 17800319,
       "sha256": "6cdf58e6e340c32718f165e475f1aa4a302b93f162a943b2dfb7bdd94f91707b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0216_HAKIM05.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0216_HAKIM05.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 677.016
     },
     {
       "chapter": 6,
@@ -58,7 +72,9 @@
       "filename": "0217_HAKIM06.mp3",
       "size_bytes": 17504404,
       "sha256": "53b0cda1e23c992c8925cecaa53e184c1d9f59b284e05abfe55adffe29595067",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0217_HAKIM06.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0217_HAKIM06.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 664.686
     },
     {
       "chapter": 7,
@@ -66,7 +82,9 @@
       "filename": "0218_HAKIM07.mp3",
       "size_bytes": 13620518,
       "sha256": "5696923f76323fb06215ad122eda48ddf0e8895d1ec87d92edd6934272467499",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0218_HAKIM07.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0218_HAKIM07.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 502.857
     },
     {
       "chapter": 8,
@@ -74,7 +92,9 @@
       "filename": "0219_HAKIM08.mp3",
       "size_bytes": 13088874,
       "sha256": "3ffd42aff5715239ab844bef21c090a79bc9c4cba8f5c3b022f0497fcb57f7ff",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0219_HAKIM08.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0219_HAKIM08.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 480.705
     },
     {
       "chapter": 9,
@@ -82,7 +102,9 @@
       "filename": "0220_HAKIM09.mp3",
       "size_bytes": 21729344,
       "sha256": "32868b98b9faf18f5ea22cacf6980c3769a807fc9e66fc305021d31bfa5f41b5",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0220_HAKIM09.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0220_HAKIM09.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 840.725
     },
     {
       "chapter": 10,
@@ -90,7 +112,9 @@
       "filename": "0221_HAKIM10.mp3",
       "size_bytes": 7525421,
       "sha256": "a1f71f8eed9782c240debfe45d78ab2978df6b91e9397895222199abecf88531",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0221_HAKIM10.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0221_HAKIM10.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 248.895
     },
     {
       "chapter": 11,
@@ -98,7 +122,9 @@
       "filename": "0222_HAKIM11.mp3",
       "size_bytes": 16231093,
       "sha256": "2093e3fbfa5254f8ab1cf2733b3a3d799ac78918f293dfcf7818860db595166d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0222_HAKIM11.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0222_HAKIM11.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 611.631
     },
     {
       "chapter": 12,
@@ -106,7 +132,9 @@
       "filename": "0223_HAKIM12.mp3",
       "size_bytes": 6980611,
       "sha256": "7565b3f606ae8875e8e7362066bfc6ba0460aa1967c84c281fe95149e9e90fd1",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0223_HAKIM12.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0223_HAKIM12.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 226.194
     },
     {
       "chapter": 13,
@@ -114,7 +142,9 @@
       "filename": "0224_HAKIM13.mp3",
       "size_bytes": 11351629,
       "sha256": "fa1d503ca1407965cd4e2e19d02f3c55a9095ae3a5fc765bfc90d5281a52660f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0224_HAKIM13.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0224_HAKIM13.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 408.32
     },
     {
       "chapter": 14,
@@ -122,7 +152,9 @@
       "filename": "0225_HAKIM14.mp3",
       "size_bytes": 10355423,
       "sha256": "65922b6caaaf3d5cca8ee6c2c5acce7ae0d1474fac4e38d1091c611126e7440b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0225_HAKIM14.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0225_HAKIM14.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 366.811
     },
     {
       "chapter": 15,
@@ -130,7 +162,9 @@
       "filename": "0226_HAKIM15.mp3",
       "size_bytes": 9554195,
       "sha256": "a3a7bb0dcbf55c40b10ef2e69dc7577083b8a13069edd5ebd7442a7e71ad6a14",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0226_HAKIM15.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0226_HAKIM15.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 333.427
     },
     {
       "chapter": 16,
@@ -138,7 +172,9 @@
       "filename": "0227_HAKIM16.mp3",
       "size_bytes": 16852389,
       "sha256": "2bca35f193805652687db68be8e2dff22382c6d1b8962e1a3b6def94329a2d00",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0227_HAKIM16.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0227_HAKIM16.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 637.518
     },
     {
       "chapter": 17,
@@ -146,7 +182,9 @@
       "filename": "0228_HAKIM17.mp3",
       "size_bytes": 6206342,
       "sha256": "864292437f10a3d439c5e483951d8a1ce59427f1990b46dc99aef18ba378c4fc",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0228_HAKIM17.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0228_HAKIM17.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 193.933
     },
     {
       "chapter": 18,
@@ -154,7 +192,9 @@
       "filename": "0229_HAKIM18.mp3",
       "size_bytes": 13265673,
       "sha256": "0fdd90ca4f84819c436dbf7a3f26959ced85f7f93be5abeb9053ee0655f41ce1",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0229_HAKIM18.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0229_HAKIM18.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 488.072
     },
     {
       "chapter": 19,
@@ -162,7 +202,9 @@
       "filename": "0230_HAKIM19.mp3",
       "size_bytes": 14626757,
       "sha256": "54b708cce1237cf2e2484e6a4c11897d8058d2c86fe4396804fe99755acce882",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0230_HAKIM19.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0230_HAKIM19.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 544.784
     },
     {
       "chapter": 20,
@@ -170,7 +212,9 @@
       "filename": "0231_HAKIM20.mp3",
       "size_bytes": 18885552,
       "sha256": "54918e32a00f7fecaf4d76145cc5cba962058df778569e7a31cd0ab2f405ee13",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0231_HAKIM20.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0231_HAKIM20.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 722.234
     },
     {
       "chapter": 21,
@@ -178,7 +222,9 @@
       "filename": "0232_HAKIM21.mp3",
       "size_bytes": 13264419,
       "sha256": "44adc06e69f6a62bdfc041d40cd01f18e60ba3d4c8bf8567371882d278f399e4",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0232_HAKIM21.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0232_HAKIM21.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 488.02
     }
   ],
   "images": []

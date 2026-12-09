@@ -5,7 +5,11 @@
     "name": "Yohanes",
     "testament": "new",
     "chapters": 21,
-    "availability": "available"
+    "availability": "available",
+    "audio_quality": {
+      "decode_clean": 0,
+      "needs_repair": 21
+    }
   },
   "release": {
     "tag": "new-testament-v1",
@@ -19,7 +23,8 @@
       "filename": "0998_YOHANES1.mp3",
       "size_bytes": 1351680,
       "sha256": "7fb65f9c36b2388439faeb7d5d65a11a3b1321d5bdce9bb4772c3295b7cb6aee",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0998_YOHANES1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0998_YOHANES1.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 2,
@@ -27,7 +32,8 @@
       "filename": "0999_YOHANES2.mp3",
       "size_bytes": 737280,
       "sha256": "5c3708abafe1d4d5b648e289b946362d659ddc1e11fca552492e70188411c4ff",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0999_YOHANES2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0999_YOHANES2.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 3,
@@ -35,7 +41,8 @@
       "filename": "1000_YOHANES3.mp3",
       "size_bytes": 1044480,
       "sha256": "383e41dcf152763c3b38d295b8da775f2449f8f29123056e73356d78c6671d27",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1000_YOHANES3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1000_YOHANES3.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 4,
@@ -43,7 +50,8 @@
       "filename": "1001_YOHANES4.mp3",
       "size_bytes": 1290240,
       "sha256": "bab7f69d11f3e8bd3b820e63b9cfc46a9a2f8b3ba49b59d2133b6b4413c1ef42",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1001_YOHANES4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1001_YOHANES4.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 5,
@@ -51,7 +59,8 @@
       "filename": "1002_YOHANES5.mp3",
       "size_bytes": 1366179,
       "sha256": "ca2e848db3f12512557d01564f07fdf0faad500c0b633bc8cd37b9ed455f4047",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1002_YOHANES5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1002_YOHANES5.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 6,
@@ -59,7 +68,8 @@
       "filename": "1003_YOHANES6.mp3",
       "size_bytes": 1720320,
       "sha256": "a21644639e754d95a65d6a1c82c51f94bb1aa4e12d62b104eabf4feb81aa6d62",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1003_YOHANES6.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1003_YOHANES6.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 7,
@@ -67,7 +77,8 @@
       "filename": "1004_YOHANES7.mp3",
       "size_bytes": 1290240,
       "sha256": "4e81ae9c3cfd9d9c59051f664ebf97571936f2ef2991cf3e10674e29793cf1ac",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1004_YOHANES7.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1004_YOHANES7.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 8,
@@ -75,7 +86,8 @@
       "filename": "1005_YOHANES8.mp3",
       "size_bytes": 1597440,
       "sha256": "969f21552000e832e7029bf0188b91cdb822c1aefcc18cc8247479e46815490b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1005_YOHANES8.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1005_YOHANES8.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 9,
@@ -83,7 +95,8 @@
       "filename": "1006_YOHANES9.mp3",
       "size_bytes": 1105920,
       "sha256": "9e0f4ee08c4fb6d1b38a7d2f81ce75c01aa23faa4c8b6bdecc6649ecf0fd8cb3",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1006_YOHANES9.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1006_YOHANES9.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 10,
@@ -91,7 +104,8 @@
       "filename": "1007_YOHANES10.mp3",
       "size_bytes": 1044480,
       "sha256": "9050bb55c46a61591427909c7d957676da7dcbfb793409f7b38ad366eab44a2d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1007_YOHANES10.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1007_YOHANES10.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 11,
@@ -99,7 +113,8 @@
       "filename": "1008_YOHANES11.mp3",
       "size_bytes": 1425950,
       "sha256": "25c81d788367b278f6054974519d345664d4e71ab87396ded15ab2b52d101fad",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1008_YOHANES11.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1008_YOHANES11.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 12,
@@ -107,7 +122,8 @@
       "filename": "1009_YOHANES12.mp3",
       "size_bytes": 1413120,
       "sha256": "6045a3228136b92425ca81d4176f484a7ad3616873edf838e5101149a0083f7b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1009_YOHANES12.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1009_YOHANES12.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 13,
@@ -115,7 +131,8 @@
       "filename": "1010_YOHANES13.mp3",
       "size_bytes": 1167360,
       "sha256": "39b600733b88a0b2b19c9244186fd07f152cf1dab244915d61b2469271e1402b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1010_YOHANES13.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1010_YOHANES13.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 14,
@@ -123,7 +140,8 @@
       "filename": "1011_YOHANES14.mp3",
       "size_bytes": 1044480,
       "sha256": "d54893f3568477a0b87cd8b1b1225737f0d609854f87c1fd051179492a145014",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1011_YOHANES14.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1011_YOHANES14.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 15,
@@ -131,7 +149,8 @@
       "filename": "1012_YOHANES15.mp3",
       "size_bytes": 945087,
       "sha256": "5d6caf762fb4ee2e92cb43910950b69f2351ae65577c017434510461ca4a3399",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1012_YOHANES15.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1012_YOHANES15.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 16,
@@ -139,7 +158,8 @@
       "filename": "1013_YOHANES16.mp3",
       "size_bytes": 1044480,
       "sha256": "0fcc489d9ad1a904e0fe545fffb8d0deaf6aef4c7a193eef6a1ffb57b7198501",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1013_YOHANES16.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1013_YOHANES16.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 17,
@@ -147,7 +167,8 @@
       "filename": "1014_YOHANES17.mp3",
       "size_bytes": 983040,
       "sha256": "500fd15a8d87dde06f3c2a7d81402c634eace04313e61a7b1ef6c31f3130c1f7",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1014_YOHANES17.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1014_YOHANES17.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 18,
@@ -155,7 +176,8 @@
       "filename": "1015_YOHANES18.mp3",
       "size_bytes": 1167360,
       "sha256": "b1befd85fe947142432c59c877cc143e70bcca2ac07960148a13b8d930635c82",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1015_YOHANES18.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1015_YOHANES18.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 19,
@@ -163,7 +185,8 @@
       "filename": "1016_YOHANES19.mp3",
       "size_bytes": 1413120,
       "sha256": "4c4a1cb1542d10e39d00013781ba1252be7618488305690f9eef19bd1be2d1b0",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1016_YOHANES19.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1016_YOHANES19.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 20,
@@ -171,7 +194,8 @@
       "filename": "1017_YOHANES20.mp3",
       "size_bytes": 1044480,
       "sha256": "0e8d14cb9bb5170c0233f7cccfdd9753a1eb20e3edc046249b7f92a545102aed",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1017_YOHANES20.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1017_YOHANES20.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 21,
@@ -179,7 +203,8 @@
       "filename": "1018_YOHANES21.mp3",
       "size_bytes": 1044480,
       "sha256": "ffadf2a3699ed38b776c097644ce75a7346a36361b4e85f51ca10f9508a8ce4e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1018_YOHANES21.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1018_YOHANES21.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": []

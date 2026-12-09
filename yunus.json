@@ -4,7 +4,11 @@
     "id": "JON",
     "name": "Yunus",
     "testament": "old",
-    "chapters": 4
+    "chapters": 4,
+    "audio_quality": {
+      "decode_clean": 0,
+      "needs_repair": 4
+    }
   },
   "release": {
     "tag": "old-testament-v1",
@@ -18,7 +22,8 @@
       "filename": "0890_YUNUS1.mp3",
       "size_bytes": 552960,
       "sha256": "ac84baa8099e0b8d37e2666a187304a3b91ea74fe6f873fd388a07a3adfa9328",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0890_YUNUS1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0890_YUNUS1.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 2,
@@ -26,7 +31,8 @@
       "filename": "0891_YUNUS2.mp3",
       "size_bytes": 323936,
       "sha256": "30c6072ec94fa9dd9dd039faa15c4b36cd29ac131026505cbf3af897f83ca1c1",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0891_YUNUS2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0891_YUNUS2.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 3,
@@ -34,7 +40,8 @@
       "filename": "0892_YUNUS3.mp3",
       "size_bytes": 370329,
       "sha256": "8dd84a0e69fc65dba18402cbb537c69dd97132daa7af08471b5729deef30a7bd",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0892_YUNUS3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0892_YUNUS3.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 4,
@@ -42,7 +49,8 @@
       "filename": "0893_YUNUS4.mp3",
       "size_bytes": 430080,
       "sha256": "66a02e6d6891db8ffb1676e7e7682c777badc9a55f6f5cc3ab9039be85a6dd8a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0893_YUNUS4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0893_YUNUS4.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": []

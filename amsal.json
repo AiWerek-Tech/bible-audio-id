@@ -4,7 +4,11 @@
     "id": "PRO",
     "name": "Amsal",
     "testament": "old",
-    "chapters": 31
+    "chapters": 31,
+    "audio_quality": {
+      "decode_clean": 0,
+      "needs_repair": 31
+    }
   },
   "release": {
     "tag": "old-testament-v1",
@@ -18,7 +22,8 @@
       "filename": "0629_AMSAL1.mp3",
       "size_bytes": 798720,
       "sha256": "2d65707b706a8cf1f8d64bd65a529a41d209a6bc7959f46bb657c20a95ad4e71",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0629_AMSAL1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0629_AMSAL1.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 2,
@@ -26,7 +31,8 @@
       "filename": "0630_AMSAL2.mp3",
       "size_bytes": 552960,
       "sha256": "adb197382ebf34abeb4a9a3b841a2c6e7ad7b56103848ed7828fc421505b99e5",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0630_AMSAL2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0630_AMSAL2.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 3,
@@ -34,7 +40,8 @@
       "filename": "0631_AMSAL3.mp3",
       "size_bytes": 798720,
       "sha256": "6c06df45b2aaeb379257787bbb85bede50a86c59dcf2e1c45647d40d80ec1f4e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0631_AMSAL3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0631_AMSAL3.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 4,
@@ -42,7 +49,8 @@
       "filename": "0632_AMSAL4.mp3",
       "size_bytes": 675840,
       "sha256": "ad03e423e205b223e23322394517bbe7f1a49a528dab30935954e5cc3c6ddc58",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0632_AMSAL4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0632_AMSAL4.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 5,
@@ -50,7 +58,8 @@
       "filename": "0633_AMSAL5.mp3",
       "size_bytes": 614400,
       "sha256": "d97c4cf7e03708c90032a871b78f7d8e85146b518cae2bbe7b5ffc1e0a6b3347",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0633_AMSAL5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0633_AMSAL5.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 6,
@@ -58,7 +67,8 @@
       "filename": "0634_AMSAL6.mp3",
       "size_bytes": 798720,
       "sha256": "0dfb6a2ecec4e3c99f871e24e4e35aac191a490560a29c931b3c47639e96a4cb",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0634_AMSAL6.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0634_AMSAL6.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 7,
@@ -66,7 +76,8 @@
       "filename": "0635_AMSAL7.mp3",
       "size_bytes": 675840,
       "sha256": "4edfa9f784e9a0cdf85404432833fe1d40ab94a729c06067bf772f86cf54bf28",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0635_AMSAL7.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0635_AMSAL7.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 8,
@@ -74,7 +85,8 @@
       "filename": "0636_AMSAL8.mp3",
       "size_bytes": 798720,
       "sha256": "9b9032820f0ee0949f61113e6d8d26584a0718958f7aeebbf15355f73c240864",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0636_AMSAL8.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0636_AMSAL8.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 9,
@@ -82,7 +94,8 @@
       "filename": "0637_AMSAL9.mp3",
       "size_bytes": 552960,
       "sha256": "c4491edb33f06558df5b9d47794fb2f019d7fc4caca477e3eaa3687e66cc0e54",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0637_AMSAL9.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0637_AMSAL9.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 10,
@@ -90,7 +103,8 @@
       "filename": "0638_AMSAL10.mp3",
       "size_bytes": 798720,
       "sha256": "e6937489e0cc5e1d35c40d361050036a94878c3939ddb93f7eccf87d85a90329",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0638_AMSAL10.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0638_AMSAL10.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 11,
@@ -98,7 +112,8 @@
       "filename": "0639_AMSAL11.mp3",
       "size_bytes": 737280,
       "sha256": "9a9e9f5b052d7a66ffbb01e8cddfa05e0f955347efc801c20cc16e3cd160395a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0639_AMSAL11.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0639_AMSAL11.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 12,
@@ -106,7 +121,8 @@
       "filename": "0640_AMSAL12.mp3",
       "size_bytes": 675840,
       "sha256": "87a9de69280be329dab2ca88fa8584b00dafb90e9a57d03a56e9fe45b786fef2",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0640_AMSAL12.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0640_AMSAL12.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 13,
@@ -114,7 +130,8 @@
       "filename": "0641_AMSAL13.mp3",
       "size_bytes": 675840,
       "sha256": "502441a92c46192b25c5a4f8ed87ec60e256234eff9af377fe8b262818f85738",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0641_AMSAL13.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0641_AMSAL13.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 14,
@@ -122,7 +139,8 @@
       "filename": "0642_AMSAL14.mp3",
       "size_bytes": 860160,
       "sha256": "c5f64efb725e742153526c8371909598bd45c3721aa731b86b74bc96f6077c1a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0642_AMSAL14.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0642_AMSAL14.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 15,
@@ -130,7 +148,8 @@
       "filename": "0643_AMSAL15.mp3",
       "size_bytes": 798720,
       "sha256": "10f45f6ea603d6f4d1de0bc5dd3edfa35a12eb31dbbf27937af396618e1171cb",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0643_AMSAL15.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0643_AMSAL15.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 16,
@@ -138,7 +157,8 @@
       "filename": "0644_AMSAL16.mp3",
       "size_bytes": 798720,
       "sha256": "e94a8c99c4d9195061a033820e889369cbc067d44b417bd6745447c8978aec93",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0644_AMSAL16.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0644_AMSAL16.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 17,
@@ -146,7 +166,8 @@
       "filename": "0645_AMSAL17.mp3",
       "size_bytes": 737280,
       "sha256": "cbd38982dbbf99329d2749bcf45f5c2bb741b5bd6a8901d8bb2315fabbcc6b81",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0645_AMSAL17.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0645_AMSAL17.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 18,
@@ -154,7 +175,8 @@
       "filename": "0646_AMSAL18.mp3",
       "size_bytes": 614400,
       "sha256": "63beadc013b96c7930f6165ca3b34efa1ee8a770a3d8e80c9620ac98745af391",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0646_AMSAL18.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0646_AMSAL18.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 19,
@@ -162,7 +184,8 @@
       "filename": "0647_AMSAL19.mp3",
       "size_bytes": 737280,
       "sha256": "eeb01c350ca85e29bd9eadad92aa9b8ca8449406fbbaffe526f0eca9de9629b8",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0647_AMSAL19.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0647_AMSAL19.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 20,
@@ -170,7 +193,8 @@
       "filename": "0648_AMSAL20.mp3",
       "size_bytes": 737280,
       "sha256": "f8f5139ff20c0f8611fdfe79bc17825ef1d956476d0543a88a296fe1337e7207",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0648_AMSAL20.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0648_AMSAL20.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 21,
@@ -178,7 +202,8 @@
       "filename": "0649_AMSAL21.mp3",
       "size_bytes": 737280,
       "sha256": "76285e91fbec3b6f936cfb076e40177c575b69e188f26a812eb3a35ad1b4478b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0649_AMSAL21.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0649_AMSAL21.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 22,
@@ -186,7 +211,8 @@
       "filename": "0650_AMSAL22.mp3",
       "size_bytes": 737280,
       "sha256": "c36901f3c8d1df17a771e38585915427e67105261ad7ead59c4e36a7f435870d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0650_AMSAL22.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0650_AMSAL22.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 23,
@@ -194,7 +220,8 @@
       "filename": "0651_AMSAL23.mp3",
       "size_bytes": 798720,
       "sha256": "2465cd412b714d6044e3de4993666102743c88abaedeef1723984b2d98dadce2",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0651_AMSAL23.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0651_AMSAL23.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 24,
@@ -202,7 +229,8 @@
       "filename": "0652_AMSAL24.mp3",
       "size_bytes": 798720,
       "sha256": "edb93fcb42a9b3df77fab4a204de579068cf99c91b122b4ff334183ebd13ef33",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0652_AMSAL24.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0652_AMSAL24.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 25,
@@ -210,7 +238,8 @@
       "filename": "0653_AMSAL25.mp3",
       "size_bytes": 737280,
       "sha256": "15028b35211fa3932f7dc833c1ea29a09938f43c2be5a3ae1a7a9229ad317e89",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0653_AMSAL25.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0653_AMSAL25.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 26,
@@ -218,7 +247,8 @@
       "filename": "0654_AMSAL26.mp3",
       "size_bytes": 675840,
       "sha256": "04820362f196a7e59eec732f850bc49ff417edba864b5f6c000f936a760b7769",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0654_AMSAL26.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0654_AMSAL26.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 27,
@@ -226,7 +256,8 @@
       "filename": "0655_AMSAL27.mp3",
       "size_bytes": 737280,
       "sha256": "0e5bd7b6fcbf01ba9379ea0f13015eb67c3850b603a4033e35625b69be95fa3e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0655_AMSAL27.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0655_AMSAL27.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 28,
@@ -234,7 +265,8 @@
       "filename": "0656_AMSAL28.mp3",
       "size_bytes": 798720,
       "sha256": "599d4d6e65b8118db82eda8d5f5898d3eff5b7753a87651aaaca37024daff92e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0656_AMSAL28.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0656_AMSAL28.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 29,
@@ -242,7 +274,8 @@
       "filename": "0657_AMSAL29.mp3",
       "size_bytes": 737280,
       "sha256": "6722e742028f8e35b17e5e93c78d5e5d35835bee88935aa62c376321cb1fa973",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0657_AMSAL29.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0657_AMSAL29.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 30,
@@ -250,7 +283,8 @@
       "filename": "0658_AMSAL30.mp3",
       "size_bytes": 922187,
       "sha256": "76b13fc2017d415cf506f4fb63f3533ffcacdeef5c68c452d46d84f34635ceb1",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0658_AMSAL30.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0658_AMSAL30.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 31,
@@ -258,7 +292,8 @@
       "filename": "0659_AMSAL31.mp3",
       "size_bytes": 798720,
       "sha256": "18992c6473aff571936f7afd435f737e6430c0ec793625a1bb4a87e7e99a7166",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0659_AMSAL31.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0659_AMSAL31.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": []

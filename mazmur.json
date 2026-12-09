@@ -4,7 +4,11 @@
     "id": "PSA",
     "name": "Mazmur",
     "testament": "old",
-    "chapters": 150
+    "chapters": 150,
+    "audio_quality": {
+      "decode_clean": 98,
+      "needs_repair": 52
+    }
   },
   "release": {
     "tag": "old-testament-v1",
@@ -18,7 +22,9 @@
       "filename": "0479_MAZMUR1.mp3",
       "size_bytes": 3114160,
       "sha256": "63c0171dd1b4491c3c634fe51795abaaed8931dc82b8582567246d1f767c1b7f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0479_MAZMUR1.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0479_MAZMUR1.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 184.872
     },
     {
       "chapter": 2,
@@ -26,7 +32,9 @@
       "filename": "0480_MAZMUR2.mp3",
       "size_bytes": 2728240,
       "sha256": "387553614295f7554147a9553dfff54b69f21784dfd05c593fc812db56920951",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0480_MAZMUR2.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0480_MAZMUR2.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 160.752
     },
     {
       "chapter": 3,
@@ -34,7 +42,9 @@
       "filename": "0481_MAZMUR3.mp3",
       "size_bytes": 2494000,
       "sha256": "0b05f453d2fd7a09c2dc66b31986b36a8cab5fc9327064d0fcc732ea22db640d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0481_MAZMUR3.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0481_MAZMUR3.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 146.112
     },
     {
       "chapter": 4,
@@ -42,7 +52,9 @@
       "filename": "0482_MAZMUR4.mp3",
       "size_bytes": 2702128,
       "sha256": "db9a23088e708f2d4e6bb5f65a9780d2ebe11d85a7ea7e964da6f3ca132613c9",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0482_MAZMUR4.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0482_MAZMUR4.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 159.12
     },
     {
       "chapter": 5,
@@ -50,7 +62,9 @@
       "filename": "0483_MAZMUR5.mp3",
       "size_bytes": 3567280,
       "sha256": "3fe3a6ee993ac831f4bf73c2657fc8903371213b62a9a1fe554bbb49c33b624e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0483_MAZMUR5.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0483_MAZMUR5.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 213.192
     },
     {
       "chapter": 6,
@@ -58,7 +72,9 @@
       "filename": "0484_MAZMUR6.mp3",
       "size_bytes": 2592304,
       "sha256": "62d611bdae2034e620fe7838b4500bb1c5f6fea9d2011bc4352686424ef66904",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0484_MAZMUR6.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0484_MAZMUR6.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 152.256
     },
     {
       "chapter": 7,
@@ -66,7 +82,9 @@
       "filename": "0485_MAZMUR7.mp3",
       "size_bytes": 4822960,
       "sha256": "961306ee5e10eb3cf1f3375ea65d5c1c7f8e149ff642a4f922dc0b3d176b5ffb",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0485_MAZMUR7.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0485_MAZMUR7.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 291.672
     },
     {
       "chapter": 8,
@@ -74,7 +92,9 @@
       "filename": "0486_MAZMUR8.mp3",
       "size_bytes": 2936368,
       "sha256": "bb357a49c406700ce66b9bb373f24ee7ce63e4d251b3c2685042a85da7d8b082",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0486_MAZMUR8.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0486_MAZMUR8.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 173.76
     },
     {
       "chapter": 9,
@@ -82,7 +102,9 @@
       "filename": "0487_MAZMUR9.mp3",
       "size_bytes": 4922032,
       "sha256": "f50f97a6dc76f324805b94722591014c9f25798e0fb7061ed415b2636bf8105f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0487_MAZMUR9.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0487_MAZMUR9.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 297.864
     },
     {
       "chapter": 10,
@@ -90,7 +112,9 @@
       "filename": "0488_MAZMUR10.mp3",
       "size_bytes": 4470833,
       "sha256": "e719e87cc48e861193b4636201310486f585d4018339c15bf50aef008f2948e5",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0488_MAZMUR10.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0488_MAZMUR10.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 269.664
     },
     {
       "chapter": 11,
@@ -98,7 +122,9 @@
       "filename": "0489_MAZMUR11.mp3",
       "size_bytes": 1874609,
       "sha256": "be770b80098742430f8746f33baeb404ebb1111f38060de4abf658d838a67933",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0489_MAZMUR11.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0489_MAZMUR11.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 107.4
     },
     {
       "chapter": 12,
@@ -106,7 +132,9 @@
       "filename": "0490_MAZMUR12.mp3",
       "size_bytes": 2251697,
       "sha256": "f0df4e7c35692541cd44bf6453d011bf38e19919e12e7a63fff690c70ba0bd72",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0490_MAZMUR12.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0490_MAZMUR12.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 130.968
     },
     {
       "chapter": 13,
@@ -114,7 +142,9 @@
       "filename": "0491_MAZMUR13.mp3",
       "size_bytes": 1798577,
       "sha256": "da8ace6847cf4bd9bf38c9251bddb5dd2191c892d12a1b63d391f6f25f4fbdbb",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0491_MAZMUR13.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0491_MAZMUR13.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 102.648
     },
     {
       "chapter": 14,
@@ -122,7 +152,9 @@
       "filename": "0492_MAZMUR14.mp3",
       "size_bytes": 2074673,
       "sha256": "61c6c8883f5c7d1c53c76555800d37e44a668b64f912c3a999caffc5a9ee3447",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0492_MAZMUR14.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0492_MAZMUR14.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 119.904
     },
     {
       "chapter": 15,
@@ -130,7 +162,9 @@
       "filename": "0493_MAZMUR15.mp3",
       "size_bytes": 1583153,
       "sha256": "4450a33a5e3f9b13a0fbd8b53fcbb4c8d3dff57ab69ca8974845929b791ec514",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0493_MAZMUR15.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0493_MAZMUR15.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 89.184
     },
     {
       "chapter": 16,
@@ -138,7 +172,9 @@
       "filename": "0494_MAZMUR16.mp3",
       "size_bytes": 2780465,
       "sha256": "8a32169eb099e61fbda6d5f4c68c8099ea59e7139d71ed25a4422b42555b8cfa",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0494_MAZMUR16.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0494_MAZMUR16.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 164.016
     },
     {
       "chapter": 17,
@@ -146,7 +182,9 @@
       "filename": "0495_MAZMUR17.mp3",
       "size_bytes": 4303025,
       "sha256": "fbae5bc546c67278d7da0febf70150c78da5e78d61018412b4142f5ad3f1a0c3",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0495_MAZMUR17.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0495_MAZMUR17.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 259.176
     },
     {
       "chapter": 18,
@@ -154,7 +192,9 @@
       "filename": "0496_MAZMUR18.mp3",
       "size_bytes": 11393585,
       "sha256": "6ed84b7bf02615d4f2a4d8405c652b10cddf7bba970b498cb655eafdbb5970d8",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0496_MAZMUR18.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0496_MAZMUR18.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 702.336
     },
     {
       "chapter": 19,
@@ -162,7 +202,9 @@
       "filename": "0497_MAZMUR19.mp3",
       "size_bytes": 3641009,
       "sha256": "2ef713c6c8cfe020e6d0a71aa93a230ddbd93e852b66a82bde79d95e783ee9ec",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0497_MAZMUR19.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0497_MAZMUR19.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 217.8
     },
     {
       "chapter": 20,
@@ -170,7 +212,9 @@
       "filename": "0498_MAZMUR20.mp3",
       "size_bytes": 3944753,
       "sha256": "d16bb3d181713ecd970fe1f1974fd128e591b10e81614707176f7ccae1b0b496",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0498_MAZMUR20.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0498_MAZMUR20.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 236.784
     },
     {
       "chapter": 21,
@@ -178,7 +222,9 @@
       "filename": "0499_MAZMUR21.mp3",
       "size_bytes": 3266609,
       "sha256": "b5943fde463db8b580bc8c6820b753cc39d42b83ec886f7bf5ba28eb3a55cc2e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0499_MAZMUR21.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0499_MAZMUR21.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 194.4
     },
     {
       "chapter": 22,
@@ -186,7 +232,9 @@
       "filename": "0500_MAZMUR22.mp3",
       "size_bytes": 7835441,
       "sha256": "8f3f6785d8361e6430e4f0b0b1d6fb76de081d40d7236343fcec8276cce96f6f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0500_MAZMUR22.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0500_MAZMUR22.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 479.952
     },
     {
       "chapter": 23,
@@ -194,7 +242,9 @@
       "filename": "0501_MAZMUR23.mp3",
       "size_bytes": 2379185,
       "sha256": "ed51c9f57ebbdee344b1e24b7af92394b66b7bbeb1eff35a989cfb492b483f2f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0501_MAZMUR23.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0501_MAZMUR23.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 138.936
     },
     {
       "chapter": 24,
@@ -202,7 +252,9 @@
       "filename": "0502_MAZMUR24.mp3",
       "size_bytes": 2578865,
       "sha256": "6f5bc86d77806e978a9875dd3d966d759c86841729b9a646d02ea5114b04cb09",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0502_MAZMUR24.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0502_MAZMUR24.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 151.416
     },
     {
       "chapter": 25,
@@ -210,7 +262,9 @@
       "filename": "0503_MAZMUR25.mp3",
       "size_bytes": 5331377,
       "sha256": "a4a3551353cee1dd1c0fc8666112d1b73bd7b893a8311058c2dd1f2b2d046c5a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0503_MAZMUR25.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0503_MAZMUR25.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 323.448
     },
     {
       "chapter": 26,
@@ -218,7 +272,9 @@
       "filename": "0504_MAZMUR26.mp3",
       "size_bytes": 2527025,
       "sha256": "262a63cb0c8656c37d1c4ea4f4221aeaf51928dd176c9c667f04f92a299d2926",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0504_MAZMUR26.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0504_MAZMUR26.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 148.176
     },
     {
       "chapter": 27,
@@ -226,7 +282,9 @@
       "filename": "0505_MAZMUR27.mp3",
       "size_bytes": 4054193,
       "sha256": "85bd46ca1727f0bd3ffa4f176710a22476f9731f3d3b4a4ffef34fff3fcdfb49",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0505_MAZMUR27.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0505_MAZMUR27.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 243.624
     },
     {
       "chapter": 28,
@@ -234,7 +292,9 @@
       "filename": "0506_MAZMUR28.mp3",
       "size_bytes": 3022769,
       "sha256": "cbdc8b505789dde619baf3297a8016fe237a9d15b4922a9e01492eec87ab1750",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0506_MAZMUR28.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0506_MAZMUR28.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 179.16
     },
     {
       "chapter": 29,
@@ -242,7 +302,9 @@
       "filename": "0507_MAZMUR29.mp3",
       "size_bytes": 2402609,
       "sha256": "2856e5ba2eb4fb50f6b5ecc3329e48c651e86cbd7f232e04bb6f070e32e30acc",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0507_MAZMUR29.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0507_MAZMUR29.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 140.4
     },
     {
       "chapter": 30,
@@ -250,7 +312,9 @@
       "filename": "0508_MAZMUR30.mp3",
       "size_bytes": 3257009,
       "sha256": "80bcbca2c3cf84537e0ce5b454e3ac0b379f1b838995f94c464c780fe9208aa9",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0508_MAZMUR30.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0508_MAZMUR30.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 193.8
     },
     {
       "chapter": 31,
@@ -258,7 +322,9 @@
       "filename": "0509_MAZMUR31.mp3",
       "size_bytes": 6335153,
       "sha256": "576fb5b1f2fc7031e48e2885ec9360831338ab6886798a69810dac354e9ef327",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0509_MAZMUR31.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0509_MAZMUR31.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 386.184
     },
     {
       "chapter": 32,
@@ -266,7 +332,9 @@
       "filename": "0510_MAZMUR32.mp3",
       "size_bytes": 3110321,
       "sha256": "2bd51a4beaa1a5739a2d56444999961a49e7baefe40064b7808164751ea48a0c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0510_MAZMUR32.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0510_MAZMUR32.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 184.632
     },
     {
       "chapter": 33,
@@ -274,7 +342,9 @@
       "filename": "0511_MAZMUR33.mp3",
       "size_bytes": 5125937,
       "sha256": "d354540274bed838c151d410a81ab6d67e8b2ba2977189325bd0573414611f2b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0511_MAZMUR33.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0511_MAZMUR33.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 310.608
     },
     {
       "chapter": 34,
@@ -282,7 +352,9 @@
       "filename": "0512_MAZMUR34.mp3",
       "size_bytes": 5052209,
       "sha256": "7c2b26ac26061ef5be61bf8956f7ba838b542b31c5f4cef38a507a8c334e7366",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0512_MAZMUR34.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0512_MAZMUR34.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 306.0
     },
     {
       "chapter": 35,
@@ -290,7 +362,9 @@
       "filename": "0513_MAZMUR35.mp3",
       "size_bytes": 7573169,
       "sha256": "66b7b97e8d307a8969be621df09b8b75b49932802e4dd1dd33e6cd7887c8aff1",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0513_MAZMUR35.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0513_MAZMUR35.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 463.56
     },
     {
       "chapter": 36,
@@ -298,7 +372,9 @@
       "filename": "0514_MAZMUR36.mp3",
       "size_bytes": 2975153,
       "sha256": "bf0dc2b414be5e7bda59b6a8fe997021da73362da64f4caeacf28cab3208d09c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0514_MAZMUR36.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0514_MAZMUR36.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 176.184
     },
     {
       "chapter": 37,
@@ -306,7 +382,9 @@
       "filename": "0515_MAZMUR37.mp3",
       "size_bytes": 9460913,
       "sha256": "ea0f25028c9b4448289dd809c8d6d73181078f1861ad2f1568142bab2ad80de7",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0515_MAZMUR37.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0515_MAZMUR37.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 581.544
     },
     {
       "chapter": 38,
@@ -314,7 +392,9 @@
       "filename": "0516_MAZMUR38.mp3",
       "size_bytes": 5244593,
       "sha256": "0be506912f3ad28e2e12574b1d2039bf1002d1589239a4724c9125b2a7731764",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0516_MAZMUR38.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0516_MAZMUR38.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 318.024
     },
     {
       "chapter": 39,
@@ -322,7 +402,9 @@
       "filename": "0517_MAZMUR39.mp3",
       "size_bytes": 4145585,
       "sha256": "9016a39d817d4cf0fa1ee8b99d8188d9bb4420bb931c2b521cfd41367a5d5a2f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0517_MAZMUR39.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0517_MAZMUR39.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 249.336
     },
     {
       "chapter": 40,
@@ -330,7 +412,9 @@
       "filename": "0518_MAZMUR40.mp3",
       "size_bytes": 7391921,
       "sha256": "f6a9606e94f032e1dbeb5f69812b94cc6c9853a7cc2764c8592ce5e90b74fa4f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0518_MAZMUR40.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0518_MAZMUR40.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 452.232
     },
     {
       "chapter": 41,
@@ -338,7 +422,9 @@
       "filename": "0519_MAZMUR41.mp3",
       "size_bytes": 4819121,
       "sha256": "9746795f6f86998b155f830eb29f6911c9ed1acf3517acb48b88245ededdafeb",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0519_MAZMUR41.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0519_MAZMUR41.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 291.432
     },
     {
       "chapter": 42,
@@ -346,7 +432,9 @@
       "filename": "0520_MAZMUR42.mp3",
       "size_bytes": 3922097,
       "sha256": "c3e54669dac72c03ac1e12501d9421e06a5e803021194e14f004248bf82a04c3",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0520_MAZMUR42.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0520_MAZMUR42.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 235.368
     },
     {
       "chapter": 43,
@@ -354,7 +442,9 @@
       "filename": "0521_MAZMUR43.mp3",
       "size_bytes": 1883441,
       "sha256": "a72c32dd0d8016f657715244d4a0c4469e02e6b4a6c846b6e28b8afa096276b8",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0521_MAZMUR43.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0521_MAZMUR43.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 107.952
     },
     {
       "chapter": 44,
@@ -362,7 +452,9 @@
       "filename": "0522_MAZMUR44.mp3",
       "size_bytes": 5280305,
       "sha256": "7db588471a1374b5941b1f3d618e075bb2fbe942cb4ecfc9be18235194697d59",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0522_MAZMUR44.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0522_MAZMUR44.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 320.256
     },
     {
       "chapter": 45,
@@ -370,7 +462,9 @@
       "filename": "0523_MAZMUR45.mp3",
       "size_bytes": 3521969,
       "sha256": "037665d61f39f208c609036d9d1fc3c9e7661365a642c9e598172ab66ec0471d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0523_MAZMUR45.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0523_MAZMUR45.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 210.36
     },
     {
       "chapter": 46,
@@ -378,7 +472,9 @@
       "filename": "0524_MAZMUR46.mp3",
       "size_bytes": 2826161,
       "sha256": "b344ff22ecbc27fcf0737f005d0e7243de3c35e50b5e95c443324def363d3ce6",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0524_MAZMUR46.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0524_MAZMUR46.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 166.872
     },
     {
       "chapter": 47,
@@ -386,7 +482,9 @@
       "filename": "0525_MAZMUR47.mp3",
       "size_bytes": 2484017,
       "sha256": "69dd6f9a7590e0790ddac53940da8db9f1fc25eff262956da795c69b5b4af8b6",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0525_MAZMUR47.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0525_MAZMUR47.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 145.488
     },
     {
       "chapter": 48,
@@ -394,7 +492,9 @@
       "filename": "0526_MAZMUR48.mp3",
       "size_bytes": 4662065,
       "sha256": "8df3754242e9be5efda295f563ba106f169f72ff3847f9b48e1f8e06cf590a64",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0526_MAZMUR48.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0526_MAZMUR48.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 281.616
     },
     {
       "chapter": 49,
@@ -402,7 +502,9 @@
       "filename": "0527_MAZMUR49.mp3",
       "size_bytes": 6637361,
       "sha256": "8126fc6db91c6bc6f94455d2f6111c08633eb1622531d69e154c42d25e8efd6b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0527_MAZMUR49.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0527_MAZMUR49.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 405.072
     },
     {
       "chapter": 50,
@@ -410,7 +512,9 @@
       "filename": "0528_MAZMUR50.mp3",
       "size_bytes": 5486897,
       "sha256": "ad690b482fafdecd7db02b4640ffceb1f3539aefaf7b3e4a48ee416fa1df019d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0528_MAZMUR50.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0528_MAZMUR50.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 333.168
     },
     {
       "chapter": 51,
@@ -418,7 +522,9 @@
       "filename": "0529_MAZMUR51.mp3",
       "size_bytes": 5803697,
       "sha256": "1c030aafe20aeea28e8e23ce1bba4c9b6ec2c2e3ce37987acae3809e58930abd",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0529_MAZMUR51.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0529_MAZMUR51.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 352.968
     },
     {
       "chapter": 52,
@@ -426,7 +532,9 @@
       "filename": "0530_MAZMUR52.mp3",
       "size_bytes": 2940593,
       "sha256": "0a0948465bcd883a835f5dc40618ca0610d19b257a53df90e0bdd1a4dcebde6e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0530_MAZMUR52.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0530_MAZMUR52.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 174.024
     },
     {
       "chapter": 53,
@@ -434,7 +542,9 @@
       "filename": "0531_MAZMUR53.mp3",
       "size_bytes": 2310065,
       "sha256": "a293cb82beadd166b9abeb2321c0bb70db1926621e1475ff29a4af35bb5b2883",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0531_MAZMUR53.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0531_MAZMUR53.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 134.616
     },
     {
       "chapter": 54,
@@ -442,7 +552,9 @@
       "filename": "0532_MAZMUR54.mp3",
       "size_bytes": 2097713,
       "sha256": "c14801ef3139a88bf51c6908e600e6527eac9e90e3a1037bedf86fb97374a18f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0532_MAZMUR54.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0532_MAZMUR54.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 121.344
     },
     {
       "chapter": 55,
@@ -450,7 +562,9 @@
       "filename": "0533_MAZMUR55.mp3",
       "size_bytes": 6003377,
       "sha256": "c67bc711d188cb74859ee8858ef697d6e6a0bcdf083efa2ffad1f3ccc316a965",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0533_MAZMUR55.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0533_MAZMUR55.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 365.448
     },
     {
       "chapter": 56,
@@ -458,7 +572,9 @@
       "filename": "0534_MAZMUR56.mp3",
       "size_bytes": 3659441,
       "sha256": "77ca22083f9818c7683a06323e65fff1492c860d09505771d99ffb1dfa88e3c2",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0534_MAZMUR56.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0534_MAZMUR56.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 218.952
     },
     {
       "chapter": 57,
@@ -466,7 +582,9 @@
       "filename": "0535_MAZMUR57.mp3",
       "size_bytes": 3331121,
       "sha256": "94205586b15d8e04fcd7808317fd924c791354a89bbc9090988b42823e0b0fbf",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0535_MAZMUR57.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0535_MAZMUR57.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 198.432
     },
     {
       "chapter": 58,
@@ -474,7 +592,9 @@
       "filename": "0536_MAZMUR58.mp3",
       "size_bytes": 2840753,
       "sha256": "3db96d38be56701746ec1097dcbf8119e4abf64dd3cbe26a1a7cfe388c6cc4aa",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0536_MAZMUR58.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0536_MAZMUR58.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 167.784
     },
     {
       "chapter": 59,
@@ -482,7 +602,9 @@
       "filename": "0537_MAZMUR59.mp3",
       "size_bytes": 5284145,
       "sha256": "992c8c9c42afa8e3cda5157fd1f492792a8bcfa472b8c99689b297114bb0ab8b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0537_MAZMUR59.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0537_MAZMUR59.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 320.496
     },
     {
       "chapter": 60,
@@ -490,7 +612,9 @@
       "filename": "0538_MAZMUR60.mp3",
       "size_bytes": 3510449,
       "sha256": "aba633f4bdb031daa8fe8f98a4987c17bf1925c336bda838d1574bf7378a2336",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0538_MAZMUR60.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0538_MAZMUR60.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 209.64
     },
     {
       "chapter": 61,
@@ -498,7 +622,9 @@
       "filename": "0539_MAZMUR61.mp3",
       "size_bytes": 3217073,
       "sha256": "3c595b8218bc833ea61b9e28ef61f6d2be7b6e3a66b33e0849e6b151ed6652c1",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0539_MAZMUR61.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0539_MAZMUR61.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 191.304
     },
     {
       "chapter": 62,
@@ -506,7 +632,9 @@
       "filename": "0540_MAZMUR62.mp3",
       "size_bytes": 3599537,
       "sha256": "9704b193ff99b2eb9b03aedba0e2a80b92072b00996d61e60eb2c330820f2140",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0540_MAZMUR62.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0540_MAZMUR62.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 215.208
     },
     {
       "chapter": 63,
@@ -514,7 +642,9 @@
       "filename": "0541_MAZMUR63.mp3",
       "size_bytes": 3038513,
       "sha256": "9b01432d77a29b367d60d33866b0852ce2ff0cfeeb8ecf441fe50d55581c2def",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0541_MAZMUR63.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0541_MAZMUR63.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 180.144
     },
     {
       "chapter": 64,
@@ -522,7 +652,9 @@
       "filename": "0542_MAZMUR64.mp3",
       "size_bytes": 2694833,
       "sha256": "4dba6315771028ca6bd7e68b9246b4e37b43ee968eeb0cb9b39d9f55488a1fa1",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0542_MAZMUR64.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0542_MAZMUR64.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 158.664
     },
     {
       "chapter": 65,
@@ -530,7 +662,9 @@
       "filename": "0543_MAZMUR65.mp3",
       "size_bytes": 3943601,
       "sha256": "ac1116519924f03667a0d3015662b308f84128e794136299c7f8bfdc765d17b3",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0543_MAZMUR65.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0543_MAZMUR65.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 236.712
     },
     {
       "chapter": 66,
@@ -538,7 +672,9 @@
       "filename": "0544_MAZMUR66.mp3",
       "size_bytes": 4915889,
       "sha256": "a3bdca4c02ccb49ff71981c582ce20fc1b3d123c1eef9c4ef2e80e4ca2d3831d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0544_MAZMUR66.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0544_MAZMUR66.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 297.48
     },
     {
       "chapter": 67,
@@ -546,7 +682,9 @@
       "filename": "0545_MAZMUR67.mp3",
       "size_bytes": 2177969,
       "sha256": "6e8c4e88e9beae29e30347fe2b9b9bd9b4ac8813d91fd7f8ff366f9bc5600fb5",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0545_MAZMUR67.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0545_MAZMUR67.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 126.36
     },
     {
       "chapter": 68,
@@ -554,7 +692,9 @@
       "filename": "0546_MAZMUR68.mp3",
       "size_bytes": 9897905,
       "sha256": "5d0432f2f1e8dd680446be05a9eb4d3bb9e09b239ba6f60ca54255d876ce9a64",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0546_MAZMUR68.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0546_MAZMUR68.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 608.856
     },
     {
       "chapter": 69,
@@ -562,7 +702,9 @@
       "filename": "0547_MAZMUR69.mp3",
       "size_bytes": 9144497,
       "sha256": "e4d0883bd53a6857d6508f69a79910be8c9bff79352d27f0535e237bfc792357",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0547_MAZMUR69.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0547_MAZMUR69.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 561.768
     },
     {
       "chapter": 70,
@@ -570,7 +712,9 @@
       "filename": "0548_MAZMUR70.mp3",
       "size_bytes": 1878449,
       "sha256": "19ec47d855dfa2386760f2c05f3f70909c1e319f3955883c4e8e999eae2ce655",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0548_MAZMUR70.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0548_MAZMUR70.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 107.64
     },
     {
       "chapter": 71,
@@ -578,7 +722,9 @@
       "filename": "0549_MAZMUR71.mp3",
       "size_bytes": 6773681,
       "sha256": "b3b85d37d5f6dc429b3fc4d89d6df6e7aaa028869cbfb64fca32872746a95d9a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0549_MAZMUR71.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0549_MAZMUR71.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 413.592
     },
     {
       "chapter": 72,
@@ -586,7 +732,9 @@
       "filename": "0550_MAZMUR72.mp3",
       "size_bytes": 4683953,
       "sha256": "0645490b5a1e72dfe35d98df0fd5d6a5063f6b342ef2aa341b4248a28893249e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0550_MAZMUR72.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0550_MAZMUR72.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 282.984
     },
     {
       "chapter": 73,
@@ -594,7 +742,9 @@
       "filename": "0551_MAZMUR73.mp3",
       "size_bytes": 5679665,
       "sha256": "928fa36bb96e5df20558892c881cd6c06a55b1415774e97f28bf63148d781616",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0551_MAZMUR73.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0551_MAZMUR73.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 345.216
     },
     {
       "chapter": 74,
@@ -602,7 +752,9 @@
       "filename": "0552_MAZMUR74.mp3",
       "size_bytes": 5650097,
       "sha256": "0a5bca7c2d60a4ad3a88531d8e62e517699b3318321cd2b340b32a06fd047d73",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0552_MAZMUR74.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0552_MAZMUR74.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 343.368
     },
     {
       "chapter": 75,
@@ -610,7 +762,9 @@
       "filename": "0553_MAZMUR75.mp3",
       "size_bytes": 2791601,
       "sha256": "8cedea3c7778ec1639dc0cb14de4ff6adc3d1de8e16aa058ed328917a59fe5e4",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0553_MAZMUR75.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0553_MAZMUR75.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 164.712
     },
     {
       "chapter": 76,
@@ -618,7 +772,9 @@
       "filename": "0554_MAZMUR76.mp3",
       "size_bytes": 2590001,
       "sha256": "748b0918959b162bcf4b40da517feae6b03de929d2413a6f30d1707305218dfe",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0554_MAZMUR76.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0554_MAZMUR76.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 152.112
     },
     {
       "chapter": 77,
@@ -626,7 +782,9 @@
       "filename": "0555_MAZMUR77.mp3",
       "size_bytes": 4477745,
       "sha256": "3405f37bd492842eb6f1cc3c4915638e99ada60ecff3e893685cc6787ede7568",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0555_MAZMUR77.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0555_MAZMUR77.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 270.096
     },
     {
       "chapter": 78,
@@ -634,7 +792,9 @@
       "filename": "0556_MAZMUR78.mp3",
       "size_bytes": 13294769,
       "sha256": "bd7ecda63737ae05af630d21dcfea0e69e5faa2fb162d888ad0b932c10acef2f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0556_MAZMUR78.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0556_MAZMUR78.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 821.16
     },
     {
       "chapter": 79,
@@ -642,7 +802,8 @@
       "filename": "0557_MAZMUR79.mp3",
       "size_bytes": 901120,
       "sha256": "14ce826bfcda245e411bb3a6e83d0e97bb0d5f5d004896bfdc4c1ee39e3e81ff",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0557_MAZMUR79.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0557_MAZMUR79.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 80,
@@ -650,7 +811,9 @@
       "filename": "0558_MAZMUR80.mp3",
       "size_bytes": 5158961,
       "sha256": "0634121d6c7d9a8e9c4995dca7b05a1c381a0c03872bde3fac8ae7e95e66ec4a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0558_MAZMUR80.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0558_MAZMUR80.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 312.672
     },
     {
       "chapter": 81,
@@ -658,7 +821,9 @@
       "filename": "0559_MAZMUR81.mp3",
       "size_bytes": 3935537,
       "sha256": "b6880c502d8c854fa6f052de36829989007f683c49ca8bfb7c780b7620cb9184",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0559_MAZMUR81.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0559_MAZMUR81.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 236.208
     },
     {
       "chapter": 82,
@@ -666,7 +831,9 @@
       "filename": "0560_MAZMUR82.mp3",
       "size_bytes": 2272433,
       "sha256": "a8efe2a0633061c3262d8c588e93b6df22d600b0cf6bd8ee37ec63da6669e61d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0560_MAZMUR82.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0560_MAZMUR82.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 132.264
     },
     {
       "chapter": 83,
@@ -674,7 +841,9 @@
       "filename": "0561_MAZMUR83.mp3",
       "size_bytes": 4361777,
       "sha256": "a42f79ae02655335597ab373c439bb13680ccb5fd18dde1fbfec1418993943e6",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0561_MAZMUR83.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0561_MAZMUR83.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 262.848
     },
     {
       "chapter": 84,
@@ -682,7 +851,9 @@
       "filename": "0562_MAZMUR84.mp3",
       "size_bytes": 3079217,
       "sha256": "619f4dd9b1f8b4821204e0536e665c551d4929815d067c46d0ac1a1a4901cb8d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0562_MAZMUR84.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0562_MAZMUR84.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 182.688
     },
     {
       "chapter": 85,
@@ -690,7 +861,9 @@
       "filename": "0563_MAZMUR85.mp3",
       "size_bytes": 3667889,
       "sha256": "75725a1a4ea6d0d9c6054131f45ff6f9a5d345937ea6d0eebbad5c8c6990c228",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0563_MAZMUR85.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0563_MAZMUR85.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 219.48
     },
     {
       "chapter": 86,
@@ -698,7 +871,9 @@
       "filename": "0564_MAZMUR86.mp3",
       "size_bytes": 4584881,
       "sha256": "5bf3d195383a43defa00494697246ca1693fb8806728b432b0617661c0c47e8d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0564_MAZMUR86.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0564_MAZMUR86.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 276.792
     },
     {
       "chapter": 87,
@@ -706,7 +881,9 @@
       "filename": "0565_MAZMUR87.mp3",
       "size_bytes": 1446833,
       "sha256": "2929bbe7c0390a7a4a24e78f6a89782c436346b7c30ee2bff56c8a4835beb770",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0565_MAZMUR87.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0565_MAZMUR87.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 80.664
     },
     {
       "chapter": 88,
@@ -714,7 +891,9 @@
       "filename": "0566_MAZMUR88.mp3",
       "size_bytes": 4632113,
       "sha256": "27bb551c0b5db782fde94a1b4702b0adb087253eb11786a493861a9a74b2bdc5",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0566_MAZMUR88.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0566_MAZMUR88.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 279.744
     },
     {
       "chapter": 89,
@@ -722,7 +901,8 @@
       "filename": "0567_MAZMUR89.mp3",
       "size_bytes": 798720,
       "sha256": "312ba337a85ececc36e0da9ab2240b6f5bb42ebd4a0b1f8d35ba172967925c04",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0567_MAZMUR89.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0567_MAZMUR89.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 90,
@@ -730,7 +910,8 @@
       "filename": "0568_MAZMUR90.mp3",
       "size_bytes": 430080,
       "sha256": "5a28d49b552ea4e9bcf3731939560586caa28d22c691f57fa2e370972fc4bfcd",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0568_MAZMUR90.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0568_MAZMUR90.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 91,
@@ -738,7 +919,8 @@
       "filename": "0569_MAZMUR91.mp3",
       "size_bytes": 368640,
       "sha256": "53205d0f3fbb0ef1581a547514d93e23e919f95938f4d736a89481f6df3fb216",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0569_MAZMUR91.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0569_MAZMUR91.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 92,
@@ -746,7 +928,8 @@
       "filename": "0570_MAZMUR92.mp3",
       "size_bytes": 307200,
       "sha256": "1a6ad1a96aa40e32b86d08eeaeb780a13f82b99e1006fb69881d4973a108f017",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0570_MAZMUR92.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0570_MAZMUR92.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 93,
@@ -754,7 +937,8 @@
       "filename": "0571_MAZMUR93.mp3",
       "size_bytes": 122880,
       "sha256": "fc66cb971598c15fd38223e58de2ffebc9166342cf52060c46110e889822d1ff",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0571_MAZMUR93.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0571_MAZMUR93.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 94,
@@ -762,7 +946,8 @@
       "filename": "0572_MAZMUR94.mp3",
       "size_bytes": 491520,
       "sha256": "b127d51e8788c7ffee03a44b27243979880da7448a9f36e0c18be64dd8249e53",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0572_MAZMUR94.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0572_MAZMUR94.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 95,
@@ -770,7 +955,8 @@
       "filename": "0573_MAZMUR95.mp3",
       "size_bytes": 278321,
       "sha256": "887c3f5e77dda5ebdd6758bc3a28b02728dfd52df4ddafc7b16c2815d2c58c2e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0573_MAZMUR95.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0573_MAZMUR95.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 96,
@@ -778,7 +964,8 @@
       "filename": "0574_MAZMUR96.mp3",
       "size_bytes": 430080,
       "sha256": "30d515261645babd12d5d12bb2c7947774e8d3ae7e1ce2b651653f08bf6e8a69",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0574_MAZMUR96.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0574_MAZMUR96.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 97,
@@ -786,7 +973,8 @@
       "filename": "0575_MAZMUR97.mp3",
       "size_bytes": 322993,
       "sha256": "6c2ce40f89d21698f972afa0b4194e8ad522d06f4dac014e8d7f6ec9734d4e63",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0575_MAZMUR97.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0575_MAZMUR97.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 98,
@@ -794,7 +982,8 @@
       "filename": "0576_MAZMUR98.mp3",
       "size_bytes": 245760,
       "sha256": "ad52150848394cf83db61a1f2971d0e7686f6f8f919752328ee3c7d67da81f96",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0576_MAZMUR98.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0576_MAZMUR98.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 99,
@@ -802,7 +991,8 @@
       "filename": "0577_MAZMUR99.mp3",
       "size_bytes": 245760,
       "sha256": "3d0fabe9e304b749ba39e5ea3cb18e05c47297aac2eea03d26a72d1f1e359b3f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0577_MAZMUR99.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0577_MAZMUR99.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 100,
@@ -810,7 +1000,8 @@
       "filename": "0578_MAZMUR100.mp3",
       "size_bytes": 122880,
       "sha256": "356651e733cc998fc5825a5af8fcb6f9d58a79939bdcac6e46aba86e65a2bab6",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0578_MAZMUR100.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0578_MAZMUR100.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 101,
@@ -818,7 +1009,8 @@
       "filename": "0579_MAZMUR101.mp3",
       "size_bytes": 245760,
       "sha256": "0536a924be00f00ee4da2e8893a484862593e9b029027aaf8a97a892c59c0d5e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0579_MAZMUR101.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0579_MAZMUR101.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 102,
@@ -826,7 +1018,8 @@
       "filename": "0580_MAZMUR102.mp3",
       "size_bytes": 614400,
       "sha256": "63be029ff0d331357c8aad2a5fa33fca9e07a283fb1194dfc50f6e2040e7bd00",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0580_MAZMUR102.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0580_MAZMUR102.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 103,
@@ -834,7 +1027,8 @@
       "filename": "0581_MAZMUR103.mp3",
       "size_bytes": 491520,
       "sha256": "f1837200e995a9331ec9cc41567251b8bee0f10f1cfd1293fe8d3dff6990718c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0581_MAZMUR103.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0581_MAZMUR103.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 104,
@@ -842,7 +1036,8 @@
       "filename": "0582_MAZMUR104.mp3",
       "size_bytes": 675840,
       "sha256": "4a8c24310f5148a2887fdcbba9f0331b3550184bd82ea999904327b074bd7dc2",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0582_MAZMUR104.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0582_MAZMUR104.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 105,
@@ -850,7 +1045,8 @@
       "filename": "0583_MAZMUR105.mp3",
       "size_bytes": 675840,
       "sha256": "3e431a8feb4522f51d1318edd11fba2f9892844693d906a1ea4c1448304719f7",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0583_MAZMUR105.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0583_MAZMUR105.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 106,
@@ -858,7 +1054,8 @@
       "filename": "0584_MAZMUR106.mp3",
       "size_bytes": 798720,
       "sha256": "d787d1d44a39edcf68bd7f3058cb3a5c22a40827936041cd3cbb4b74665954d6",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0584_MAZMUR106.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0584_MAZMUR106.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 107,
@@ -866,7 +1063,8 @@
       "filename": "0585_MAZMUR107.mp3",
       "size_bytes": 737280,
       "sha256": "b37b7c9d62e37b5f71b443a7985e7bdca92a965c953fe983eee1a8d2df986d4a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0585_MAZMUR107.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0585_MAZMUR107.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 108,
@@ -874,7 +1072,8 @@
       "filename": "0586_MAZMUR108.mp3",
       "size_bytes": 368640,
       "sha256": "21317b73ea41f8cf91999f76cafd3d7892853dc7b6e06535fa6e5e550a2423f1",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0586_MAZMUR108.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0586_MAZMUR108.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 109,
@@ -882,7 +1081,8 @@
       "filename": "0587_MAZMUR109.mp3",
       "size_bytes": 614400,
       "sha256": "dd29b6218a11a3838c09262b5e4fe63a514e2346d75d54487801b21b08d6852e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0587_MAZMUR109.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0587_MAZMUR109.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 110,
@@ -890,7 +1090,9 @@
       "filename": "0588_MAZMUR110.mp3",
       "size_bytes": 184320,
       "sha256": "8f40a18d21c189a6bfe042153985ce3466a85f2d5ebd7ae7350d79e94f46af78",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0588_MAZMUR110.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0588_MAZMUR110.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 1.741
     },
     {
       "chapter": 111,
@@ -898,7 +1100,8 @@
       "filename": "0589_MAZMUR111.mp3",
       "size_bytes": 245760,
       "sha256": "dd53c79a983c4b5d4c04d7ba1fe7b06782d340d426fba8549dab8ef1b52a07db",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0589_MAZMUR111.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0589_MAZMUR111.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 112,
@@ -906,7 +1109,8 @@
       "filename": "0590_MAZMUR112.mp3",
       "size_bytes": 245760,
       "sha256": "7b7c84f652748c1b63addde536a9715debbe61addff1f84f0d097e0dd76ae425",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0590_MAZMUR112.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0590_MAZMUR112.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 113,
@@ -914,7 +1118,9 @@
       "filename": "0591_MAZMUR113.mp3",
       "size_bytes": 184320,
       "sha256": "ea5d0d1e96c19a095f5accb988c13653ccd95937cd415147665fbce9e92c6b80",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0591_MAZMUR113.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0591_MAZMUR113.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 1.741
     },
     {
       "chapter": 114,
@@ -922,7 +1128,9 @@
       "filename": "0592_MAZMUR114.mp3",
       "size_bytes": 184320,
       "sha256": "c34a270648d540a92af7162a108d5953c1d2e96190acbef1a68eb97d1db37d8f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0592_MAZMUR114.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0592_MAZMUR114.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 1.741
     },
     {
       "chapter": 115,
@@ -930,7 +1138,8 @@
       "filename": "0593_MAZMUR115.mp3",
       "size_bytes": 430080,
       "sha256": "868eb8b4f40259aab8f5c6076ebc97d746c1be3751c150bcafaff718beb62508",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0593_MAZMUR115.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0593_MAZMUR115.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 116,
@@ -938,7 +1147,8 @@
       "filename": "0594_MAZMUR116.mp3",
       "size_bytes": 447666,
       "sha256": "acc9729a8a2c7ba61742b981fb38424d6b0865080ab6dbd4d9652ca6fa352439",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0594_MAZMUR116.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0594_MAZMUR116.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 117,
@@ -946,7 +1156,8 @@
       "filename": "0595_MAZMUR117.mp3",
       "size_bytes": 94130,
       "sha256": "0a47be5653ee7d726fbbc28e8b1247ca368afcdf41cb34cac877a644cda01529",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0595_MAZMUR117.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0595_MAZMUR117.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 118,
@@ -954,7 +1165,8 @@
       "filename": "0596_MAZMUR118.mp3",
       "size_bytes": 611634,
       "sha256": "8c14c4839e42ebe61b3df07ab6e4ec2b31f120feaf78a589776454323d57d1bc",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0596_MAZMUR118.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0596_MAZMUR118.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 119,
@@ -962,7 +1174,8 @@
       "filename": "0597_MAZMUR119.mp3",
       "size_bytes": 2949120,
       "sha256": "4ab57ef7817e4db77dcd3d7866828358e8e3e4d8d182c6cde420875db957d84a",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0597_MAZMUR119.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0597_MAZMUR119.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 120,
@@ -970,7 +1183,9 @@
       "filename": "0598_MAZMUR120.mp3",
       "size_bytes": 184320,
       "sha256": "cdbb2671b7d4c49c71f753d72293bfe3b01ff714007a43c170fdc73134919090",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0598_MAZMUR120.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0598_MAZMUR120.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 1.741
     },
     {
       "chapter": 121,
@@ -978,7 +1193,9 @@
       "filename": "0599_MAZMUR121.mp3",
       "size_bytes": 184320,
       "sha256": "c798e0f515e856535263c12361c8082d3522674b451cf351f2dc3c22cedcfe1f",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0599_MAZMUR121.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0599_MAZMUR121.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 1.741
     },
     {
       "chapter": 122,
@@ -986,7 +1203,9 @@
       "filename": "0600_MAZMUR122.mp3",
       "size_bytes": 184320,
       "sha256": "07365daaad52ff99855f220d1c53dbf98f882719a5dfc98a7dbc85f08ff91457",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0600_MAZMUR122.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0600_MAZMUR122.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 1.741
     },
     {
       "chapter": 123,
@@ -994,7 +1213,9 @@
       "filename": "0601_MAZMUR123.mp3",
       "size_bytes": 215218,
       "sha256": "20698492ac27a51e456052eeb1c8f51c2b0eeed77048a108da8b6646a740b0cd",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0601_MAZMUR123.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0601_MAZMUR123.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 3.672
     },
     {
       "chapter": 124,
@@ -1002,7 +1223,9 @@
       "filename": "0602_MAZMUR124.mp3",
       "size_bytes": 184320,
       "sha256": "2ee5fa34e67c1176508224afa27f63dcd5e3e5844f3fa3798d3cfc116535c4e9",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0602_MAZMUR124.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0602_MAZMUR124.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 1.741
     },
     {
       "chapter": 125,
@@ -1010,7 +1233,9 @@
       "filename": "0603_MAZMUR125.mp3",
       "size_bytes": 184320,
       "sha256": "291858627faef707318efee0db1aa0d56a61b8277136c52deea1ffbe60dc6cd4",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0603_MAZMUR125.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0603_MAZMUR125.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 1.741
     },
     {
       "chapter": 126,
@@ -1018,7 +1243,8 @@
       "filename": "0604_MAZMUR126.mp3",
       "size_bytes": 245760,
       "sha256": "115551c8c37e0f18c5273ea6a2f2d7d18cc2f4a5eb31e00014aef4c875d57a5e",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0604_MAZMUR126.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0604_MAZMUR126.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 127,
@@ -1026,7 +1252,8 @@
       "filename": "0605_MAZMUR127.mp3",
       "size_bytes": 307200,
       "sha256": "4a045d9a8811b1fd6547a881859f32332ae02a31599ddfaf35d83d5a41513a0c",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0605_MAZMUR127.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0605_MAZMUR127.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 128,
@@ -1034,7 +1261,8 @@
       "filename": "0606_MAZMUR128.mp3",
       "size_bytes": 245760,
       "sha256": "32f9a4476b82d2e927b906f454fcdb4d5ac6df878c8f7d0d3bd3cb46ddfdbe0d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0606_MAZMUR128.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0606_MAZMUR128.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 129,
@@ -1042,7 +1270,9 @@
       "filename": "0607_MAZMUR129.mp3",
       "size_bytes": 184320,
       "sha256": "872b4d5d036b0bf1208b0a2a1b15657a529367b9cc0b86ba58b2e54388ac62fe",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0607_MAZMUR129.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0607_MAZMUR129.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 1.741
     },
     {
       "chapter": 130,
@@ -1050,7 +1280,8 @@
       "filename": "0608_MAZMUR130.mp3",
       "size_bytes": 307200,
       "sha256": "352f7e6f9b1bdc31abdc6429a72e85e7770c497a3218ebbbdb35403f2d9f0ac0",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0608_MAZMUR130.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0608_MAZMUR130.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 131,
@@ -1058,7 +1289,8 @@
       "filename": "0609_MAZMUR131.mp3",
       "size_bytes": 122880,
       "sha256": "4d4ce0285b7085b282b1773b4c48ec96f808369c318e564fd77181cc3e17cbf3",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0609_MAZMUR131.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0609_MAZMUR131.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 132,
@@ -1066,7 +1298,8 @@
       "filename": "0610_MAZMUR132.mp3",
       "size_bytes": 368640,
       "sha256": "f2de5f97aa3d0cad4a46dc3276b4499cc18d77057e998f7a40ea481dbb60160b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0610_MAZMUR132.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0610_MAZMUR132.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 133,
@@ -1074,7 +1307,8 @@
       "filename": "0611_MAZMUR133.mp3",
       "size_bytes": 122880,
       "sha256": "091c76db5f367cb66159051343996db5e3bdf17b1680e5ac03e3409bff13d982",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0611_MAZMUR133.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0611_MAZMUR133.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 134,
@@ -1082,7 +1316,8 @@
       "filename": "0612_MAZMUR134.mp3",
       "size_bytes": 121394,
       "sha256": "928703f2f17ea77a5f085da87297db8945bb280c9798a967b1edc08e2e22f488",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0612_MAZMUR134.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0612_MAZMUR134.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 135,
@@ -1090,7 +1325,8 @@
       "filename": "0613_MAZMUR135.mp3",
       "size_bytes": 430080,
       "sha256": "860d10fb8c812e5cb39abff13f348dd04d1fcf3c91e265ee449cb902cb06263b",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0613_MAZMUR135.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0613_MAZMUR135.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 136,
@@ -1098,7 +1334,8 @@
       "filename": "0614_MAZMUR136.mp3",
       "size_bytes": 562866,
       "sha256": "7a3f0c5a77f85f938a6320e339df3b2f31738f544c96f7721efc8438fa5bda47",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0614_MAZMUR136.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0614_MAZMUR136.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 137,
@@ -1106,7 +1343,8 @@
       "filename": "0615_MAZMUR137.mp3",
       "size_bytes": 245760,
       "sha256": "57ca61af65584c954a5b7c270e6e9f1cfdff94ccd7f2f577c2731d97a1c06d07",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0615_MAZMUR137.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0615_MAZMUR137.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 138,
@@ -1114,7 +1352,8 @@
       "filename": "0616_MAZMUR138.mp3",
       "size_bytes": 245760,
       "sha256": "39a25d819c13f35325d955ae9cc5074d7125ae4837b99f87ffec6f6aceb1e8db",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0616_MAZMUR138.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0616_MAZMUR138.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 139,
@@ -1122,7 +1361,8 @@
       "filename": "0617_MAZMUR139.mp3",
       "size_bytes": 491520,
       "sha256": "35e137c47cb89bef95389a0cacc7224ea7902b30c21c09ffa68c974f433989cf",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0617_MAZMUR139.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0617_MAZMUR139.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 140,
@@ -1130,7 +1370,8 @@
       "filename": "0618_MAZMUR140.mp3",
       "size_bytes": 430080,
       "sha256": "106b953b9ce9c18fe9ca2e52ab824bfc9c5704d79bb08d6d99d1169b9e722367",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0618_MAZMUR140.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0618_MAZMUR140.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 141,
@@ -1138,7 +1379,8 @@
       "filename": "0619_MAZMUR141.mp3",
       "size_bytes": 307200,
       "sha256": "946452fdfb1d5602179c392391522039960732a1793e29ee289a2c4fcb6dca4d",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0619_MAZMUR141.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0619_MAZMUR141.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 142,
@@ -1146,7 +1388,8 @@
       "filename": "0620_MAZMUR142.mp3",
       "size_bytes": 384562,
       "sha256": "3f88d40bef3bf6dc8caa7ee9df0a9a9591d3e292fae3b1edb7d2a99d7cac1919",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0620_MAZMUR142.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0620_MAZMUR142.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 143,
@@ -1154,7 +1397,8 @@
       "filename": "0621_MAZMUR143.mp3",
       "size_bytes": 388018,
       "sha256": "ca9f11dca130cbfa06b04dbe67ce44fdd85df8567d72a56059e6a5ff15e0af20",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0621_MAZMUR143.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0621_MAZMUR143.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 144,
@@ -1162,7 +1406,8 @@
       "filename": "0622_MAZMUR144.mp3",
       "size_bytes": 368640,
       "sha256": "2dc8d26921c200acaf482cf32a66ba2c5a6c1581b64b00d04d657b9caed509c5",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0622_MAZMUR144.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0622_MAZMUR144.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 145,
@@ -1170,7 +1415,8 @@
       "filename": "0623_MAZMUR145.mp3",
       "size_bytes": 430080,
       "sha256": "e8fe0d0d35a0b6494f84cd5730689841f6fc3053cbb70f393188d03ba16f3cbd",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0623_MAZMUR145.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0623_MAZMUR145.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 146,
@@ -1178,7 +1424,8 @@
       "filename": "0624_MAZMUR146.mp3",
       "size_bytes": 245760,
       "sha256": "92e61a20ad4ba7af6fb411712878d91238ccee067b51c944a727299f05bdca46",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0624_MAZMUR146.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0624_MAZMUR146.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 147,
@@ -1186,7 +1433,8 @@
       "filename": "0625_MAZMUR147.mp3",
       "size_bytes": 445362,
       "sha256": "7ba3728888d499fe1ff653b826f3c39d83146887e6c62459e44184e0224b44c9",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0625_MAZMUR147.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0625_MAZMUR147.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 148,
@@ -1194,7 +1442,8 @@
       "filename": "0626_MAZMUR148.mp3",
       "size_bytes": 307200,
       "sha256": "fe0dbe1cd73f1d255bd9938a447bcaa819971678df10445409d40d43908d3e70",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0626_MAZMUR148.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0626_MAZMUR148.mp3",
+      "playback_check": "needs_repair"
     },
     {
       "chapter": 149,
@@ -1202,7 +1451,9 @@
       "filename": "0627_MAZMUR149.mp3",
       "size_bytes": 184320,
       "sha256": "151c6b6481d288282d941593b00dbce9cfa9f94c1b8c74fb4c5a5f85deb9daf7",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0627_MAZMUR149.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0627_MAZMUR149.mp3",
+      "playback_check": "decode_clean",
+      "duration_seconds": 1.741
     },
     {
       "chapter": 150,
@@ -1210,7 +1461,8 @@
       "filename": "0628_MAZMUR150.mp3",
       "size_bytes": 122880,
       "sha256": "6a127f7518f4960152b6089a84e46d4501936575efcb71b18a8dc3e750702ddb",
-      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0628_MAZMUR150.mp3"
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0628_MAZMUR150.mp3",
+      "playback_check": "needs_repair"
     }
   ],
   "images": []
