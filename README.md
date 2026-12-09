@@ -1,58 +1,49 @@
 # Bible Audio Indonesia
 
-Katalog publik audio Alkitab berbahasa Indonesia. File MP3 tersedia per pasal sebagai aset GitHub Release.
+Katalog publik audio Alkitab berbahasa Indonesia. MP3 disediakan per pasal melalui GitHub Releases.
 
-## Katalog kitab
+## Integrasi aplikasi
 
-- Indeks kitab: [`books.json`](books.json)
-- Pilih kitab di `books.json`, buka `catalog_url`, lalu gunakan `tracks[].download_url` untuk audio pasal.
+Ambil `books.json`, pilih kitab dan buka `catalog_url`. Bila `availability` bernilai `available`, gunakan `tracks[].download_url` untuk memutar atau mengunduh pasal.
+
+## Perjanjian Baru
+
+Rilis audio: [new-testament-v1](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1)
+
+- 40. Matius — [28 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/matius.json); audio tersedia
+- 41. Markus — [16 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/markus.json); audio tersedia
+- 42. Lukas — [24 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/lukas.json); audio tersedia
+- 43. Yohanes — [21 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yohanes.json); audio tersedia
+- 44. Kisah Para Rasul — [28 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/kisah-para-rasul.json); audio tersedia
+- 45. Roma — [16 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/roma.json); audio tersedia
+- 46. 1 Korintus — [16 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-korintus.json); audio tersedia
+- 47. 2 Korintus — [13 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-korintus.json); audio tersedia
+- 48. Galatia — [6 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/galatia.json); audio tersedia
+- 49. Efesus — [6 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/efesus.json); audio tersedia
+- 50. Filipi — [4 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/filipi.json); audio tersedia
+- 51. Kolose — [4 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/kolose.json); audio tersedia
+- 52. 1 Tesalonika — [5 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-tesalonika.json); audio tersedia
+- 53. 2 Tesalonika — [3 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-tesalonika.json); audio tersedia
+- 54. 1 Timotius — [6 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-timotius.json); audio tersedia
+- 55. 2 Timotius — [4 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-timotius.json); audio tersedia
+- 56. Titus — [3 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/titus.json); audio tersedia
+- 57. Filemon — [1 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/filemon.json); audio tersedia
+- 58. Ibrani — [13 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/ibrani.json); audio tersedia
+- 59. Yakobus — [5 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yakobus.json); audio tersedia
+- 60. 1 Petrus — [5 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-petrus.json); audio belum tersedia di sumber
+- 61. 2 Petrus — [3 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-petrus.json); audio belum tersedia di sumber
+- 62. 1 Yohanes — [5 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-yohanes.json); audio belum tersedia di sumber
+- 63. 2 Yohanes — [1 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-yohanes.json); audio belum tersedia di sumber
+- 64. 3 Yohanes — [1 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/3-yohanes.json); audio belum tersedia di sumber
+- 65. Yudas — [1 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yudas.json); audio belum tersedia di sumber
+- 66. Wahyu — [22 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/wahyu.json); audio tersedia
+
+Enam kitab berikut belum memiliki MP3 di folder sumber yang diperiksa: 1 Petrus, 2 Petrus, 1 Yohanes, 2 Yohanes, 3 Yohanes, dan Yudas. Katalognya tetap tersedia dengan `availability: audio_not_in_source`.
 
 ## Perjanjian Lama
-- 1. Kejadian — [50 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/catalog.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/genesis-v1)
-- 2. Keluaran — [40 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/exodus.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/exodus-v1)
-- 3. Imamat — [27 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/imamat.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 4. Bilangan — [36 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/bilangan.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 5. Ulangan — [34 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/ulangan.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 6. Yosua — [24 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yosua.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 7. Hakim-Hakim — [21 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/hakim-hakim.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 8. Rut — [4 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/rut.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 9. 1 Samuel — [31 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-samuel.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 10. 2 Samuel — [24 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-samuel.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 11. 1 Raja-Raja — [22 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-raja-raja.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 12. 2 Raja-Raja — [25 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-raja-raja.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 13. 1 Tawarikh — [29 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-tawarikh.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 14. 2 Tawarikh — [36 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-tawarikh.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 15. Ezra — [10 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/ezra.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 16. Nehemia — [13 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/nehemia.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 17. Ester — [10 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/ester.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 18. Ayub — [42 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/ayub.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 19. Mazmur — [150 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/mazmur.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 20. Amsal — [31 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/amsal.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 21. Pengkhotbah — [12 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/pengkhotbah.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 22. Kidung Agung — [8 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/kidung-agung.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 23. Yesaya — [66 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yesaya.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 24. Yeremia — [52 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yeremia.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 25. Ratapan — [5 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/ratapan.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 26. Yehezkiel — [48 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yehezkiel.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 27. Daniel — [12 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/daniel.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 28. Hosea — [14 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/hosea.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 29. Yoel — [3 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yoel.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 30. Amos — [9 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/amos.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 31. Obaja — [1 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/obaja.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 32. Yunus — [4 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yunus.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 33. Mikha — [7 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/mikha.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 34. Nahum — [3 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/nahum.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 35. Habakuk — [3 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/habakuk.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 36. Zefanya — [3 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/zefanya.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 37. Hagai — [2 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/hagai.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 38. Zakharia — [14 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/zakharia.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
-- 39. Maleakhi — [4 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/maleakhi.json); [rilis audio](https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1)
+
+Lihat indeks `books.json` untuk semua katalog Perjanjian Lama dan tautan rilisnya.
 
 ## Integritas file
 
 `SHA256SUMS.txt` berisi checksum untuk aset yang dipublikasikan.
-Nomor pasal katalog mengikuti urutan track global. Beberapa nama sumber memiliki akhiran pasal keliru; entri tersebut diberi `filename_note`.
-
-## Hak dan atribusi
-
-Informasi pemegang hak, penerjemah, narator, dan lisensi rekaman belum diberikan. Lengkapi bagian ini ketika informasinya tersedia, serta pastikan izin publikasi mencakup rekaman dan gambar sampul.

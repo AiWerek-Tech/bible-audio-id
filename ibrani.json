@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "HEB",
+    "name": "Ibrani",
+    "testament": "new",
+    "chapters": 13,
+    "availability": "available"
+  },
+  "release": {
+    "tag": "new-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Ibrani 1",
+      "filename": "1134_IBRANI1.mp3",
+      "size_bytes": 860160,
+      "sha256": "611be0396b4fd2aec196de1eaed867418aec23b5ee1362c5bc1598f4384a4a86",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1134_IBRANI1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "Ibrani 2",
+      "filename": "1135_IBRANI2.mp3",
+      "size_bytes": 900506,
+      "sha256": "6721812b68ef50a8ddd96131921faaf2466a8a766bffb5b3ebcefd426c3631d5",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1135_IBRANI2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "Ibrani 3",
+      "filename": "1136_IBRANI3.mp3",
+      "size_bytes": 798720,
+      "sha256": "47843ce11f34305208e4e4ae7d16ab113c4493f00b08496bc032f65314499d19",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1136_IBRANI3.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "Ibrani 4",
+      "filename": "1137_IBRANI4.mp3",
+      "size_bytes": 860160,
+      "sha256": "81e8d0f9d36fc06bb77284c0698d60038b607bfce4c3412313364f9aa4f4eee8",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1137_IBRANI4.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "Ibrani 5",
+      "filename": "1138_IBRANI5.mp3",
+      "size_bytes": 675840,
+      "sha256": "a550ec9cf3cbe670d48f825931e52e25c0b6fd2de5f800d6d2b84bdd39582a06",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1138_IBRANI5.mp3"
+    },
+    {
+      "chapter": 6,
+      "title": "Ibrani 6",
+      "filename": "1139_IBRANI6.mp3",
+      "size_bytes": 860160,
+      "sha256": "37376ca870a1f20cd69d9b9b0300dcdb899e972efc470c3e0023a2e2f2115a05",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1139_IBRANI6.mp3"
+    },
+    {
+      "chapter": 7,
+      "title": "Ibrani 7",
+      "filename": "1140_IBRANI7.mp3",
+      "size_bytes": 1105920,
+      "sha256": "a51c82811569a5844c0ca03729389876e38f850d163c8c2eee265deb3fdf2ebf",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1140_IBRANI7.mp3"
+    },
+    {
+      "chapter": 8,
+      "title": "Ibrani 8",
+      "filename": "1141_IBRANI8.mp3",
+      "size_bytes": 737280,
+      "sha256": "e5c3c5cabd79b2bb9c8452d9126c50082db3ebc2763b87939a6b8a33d218d1bc",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1141_IBRANI8.mp3"
+    },
+    {
+      "chapter": 9,
+      "title": "Ibrani 9",
+      "filename": "1142_IBRANI9.mp3",
+      "size_bytes": 1228800,
+      "sha256": "38e854d62e17a1b8b13f5d7c8e92e53c025eda8bad6974cc291ce2a488278a81",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1142_IBRANI9.mp3"
+    },
+    {
+      "chapter": 10,
+      "title": "Ibrani 10",
+      "filename": "1143_IBRANI10.mp3",
+      "size_bytes": 1351680,
+      "sha256": "e799572fa64576614779b1fa2b86e03c324cafcf5a900328c24f12082bae0b81",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1143_IBRANI10.mp3"
+    },
+    {
+      "chapter": 11,
+      "title": "Ibrani 11",
+      "filename": "1144_IBRANI11.mp3",
+      "size_bytes": 1597440,
+      "sha256": "ce7037d5b31f47b2a9914788f90dbdcf9328adabec63717412a2bd70bf0fdd62",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1144_IBRANI11.mp3"
+    },
+    {
+      "chapter": 12,
+      "title": "Ibrani 12",
+      "filename": "1145_IBRANI12.mp3",
+      "size_bytes": 1211679,
+      "sha256": "0968aecffb1a540ba40573f059798d0451d9efdb0597156797398a8d1e62a124",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1145_IBRANI12.mp3"
+    },
+    {
+      "chapter": 13,
+      "title": "Ibrani 13",
+      "filename": "1146_IBRANI13.mp3",
+      "size_bytes": 1228800,
+      "sha256": "86959fa9d3a51c0a2bfba8901b25f89284a865adaafff4550d3830c998b9fb2b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1146_IBRANI13.mp3"
+    }
+  ],
+  "images": []
+}

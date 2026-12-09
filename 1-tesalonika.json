@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "1TH",
+    "name": "1 Tesalonika",
+    "testament": "new",
+    "chapters": 5,
+    "availability": "available"
+  },
+  "release": {
+    "tag": "new-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "1 Tesalonika 1",
+      "filename": "1112_1TESALONIKA1.mp3",
+      "size_bytes": 798720,
+      "sha256": "de86e3be42df1bb1f2b016b0f1c26ba55f4e5c60bef0526fdbdcb987553d4dac",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1112_1TESALONIKA1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "1 Tesalonika 2",
+      "filename": "1113_1TESALONIKA2.mp3",
+      "size_bytes": 1044480,
+      "sha256": "ee4c9746bd41930f66558a7aa79f0da0b2e7793513a7dce66504ea2b07e9e504",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1113_1TESALONIKA2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "1 Tesalonika 3",
+      "filename": "1114_1TESALONIKA3.mp3",
+      "size_bytes": 737280,
+      "sha256": "6baa7d6651f89af61c3176a86cbeb5bf607752b909720aba60ea9e3a18313b17",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1114_1TESALONIKA3.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "1 Tesalonika 4",
+      "filename": "1115_1TESALONIKA4.mp3",
+      "size_bytes": 921600,
+      "sha256": "06d2b4b67cd5caf99c5a4c4c6d967202e1c475494f11d3161e18b088e45d726c",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1115_1TESALONIKA4.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "1 Tesalonika 5",
+      "filename": "1116_1TESALONIKA5.mp3",
+      "size_bytes": 1044480,
+      "sha256": "d7cc124013f248d9701dd925fa8e6c5a6b9382096d6ee3d5e943b5dcecc63a80",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1116_1TESALONIKA5.mp3"
+    }
+  ],
+  "images": []
+}

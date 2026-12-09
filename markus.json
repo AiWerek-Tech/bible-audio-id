@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "MRK",
+    "name": "Markus",
+    "testament": "new",
+    "chapters": 16,
+    "availability": "available"
+  },
+  "release": {
+    "tag": "new-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Markus 1",
+      "filename": "0958_MARKUS1.mp3",
+      "size_bytes": 1351680,
+      "sha256": "72a1486b61f94bda350505ee4475d91978a312a4f2121c5d22a9a44ff1e0872b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0958_MARKUS1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "Markus 2",
+      "filename": "0959_MARKUS2.mp3",
+      "size_bytes": 983040,
+      "sha256": "08548973c8047b06b6549ff8a1bc9e8714ec0cbe0b0f293550568eb40036d80b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0959_MARKUS2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "Markus 3",
+      "filename": "0960_MARKUS3.mp3",
+      "size_bytes": 983040,
+      "sha256": "492e18ad669847e2c8306410c83809bc509e3b50565be231e6f08396744aa7c4",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0960_MARKUS3.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "Markus 4",
+      "filename": "0961_MARKUS4.mp3",
+      "size_bytes": 1167360,
+      "sha256": "6b428872936e3d745f087f5e5ae257f922b5ef9ecfe4bf45305a6d323be9a5c6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0961_MARKUS4.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "Markus 5",
+      "filename": "0962_MARKUS5.mp3",
+      "size_bytes": 1290240,
+      "sha256": "875fe128a233112f3d530005d9b27daa7c01eac0d5a03f212c50e75c97f8fd49",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0962_MARKUS5.mp3"
+    },
+    {
+      "chapter": 6,
+      "title": "Markus 6",
+      "filename": "0963_MARKUS6.mp3",
+      "size_bytes": 1536000,
+      "sha256": "90379d1766916e13c5ccc8a3944b5793493157aee03d2fc5efdafdde9cdaf475",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0963_MARKUS6.mp3"
+    },
+    {
+      "chapter": 7,
+      "title": "Markus 7",
+      "filename": "0964_MARKUS7.mp3",
+      "size_bytes": 1105920,
+      "sha256": "771fc4b201f58893475647a9257cb7af55bb6579e5c9e5602f19c65a5eb2477a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0964_MARKUS7.mp3"
+    },
+    {
+      "chapter": 8,
+      "title": "Markus 8",
+      "filename": "0965_MARKUS8.mp3",
+      "size_bytes": 1105920,
+      "sha256": "4d716aa31f226253e81180f9614080ed94fa2eea911183950e2566c97a65109b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0965_MARKUS8.mp3"
+    },
+    {
+      "chapter": 9,
+      "title": "Markus 9",
+      "filename": "0966_MARKUS9.mp3",
+      "size_bytes": 1417358,
+      "sha256": "315c5e54ab517fe64e3d2694154cc3ad0f96f66027bfec9be727b3441f0a99f2",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0966_MARKUS9.mp3"
+    },
+    {
+      "chapter": 10,
+      "title": "Markus 10",
+      "filename": "0967_MARKUS10.mp3",
+      "size_bytes": 1474560,
+      "sha256": "3c0c41696736ace52804e31756fa943d10aece94dfa7e6d036a40ce32df36555",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0967_MARKUS10.mp3"
+    },
+    {
+      "chapter": 11,
+      "title": "Markus 11",
+      "filename": "0968_MARKUS11.mp3",
+      "size_bytes": 1044480,
+      "sha256": "b5d926aeb6d4dbcd30f2c26f26ce12cc37f29a8f0d8bff92ed576071af7716be",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0968_MARKUS11.mp3"
+    },
+    {
+      "chapter": 12,
+      "title": "Markus 12",
+      "filename": "0969_MARKUS12.mp3",
+      "size_bytes": 1413120,
+      "sha256": "0fc18c72ebf2bfb20a0fb7e4e66e649afb06cbbd900155d095e922902e292ab0",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0969_MARKUS12.mp3"
+    },
+    {
+      "chapter": 13,
+      "title": "Markus 13",
+      "filename": "0970_MARKUS13.mp3",
+      "size_bytes": 1105920,
+      "sha256": "e34a3e1ff55557db1455e6733843f4d450263837ba1d577a55ed920fd8983a91",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0970_MARKUS13.mp3"
+    },
+    {
+      "chapter": 14,
+      "title": "Markus 14",
+      "filename": "0971_MARKUS14.mp3",
+      "size_bytes": 1966080,
+      "sha256": "998a5589c629632568ff2d61e7cd59cbc7aa0dd87f390762ad648781cfc02c8a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0971_MARKUS14.mp3"
+    },
+    {
+      "chapter": 15,
+      "title": "Markus 15",
+      "filename": "0972_MARKUS15.mp3",
+      "size_bytes": 1290240,
+      "sha256": "73d86e132cbfde5c0aa12833a5d858388a569b46be411d407314096b2c6caf0b",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0972_MARKUS15.mp3"
+    },
+    {
+      "chapter": 16,
+      "title": "Markus 16",
+      "filename": "0973_MARKUS16.mp3",
+      "size_bytes": 860160,
+      "sha256": "d7378a6f86352e57c53a5ce0ded8fb20b97e641bde3dbc60805d327455a0f61e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0973_MARKUS16.mp3"
+    }
+  ],
+  "images": []
+}

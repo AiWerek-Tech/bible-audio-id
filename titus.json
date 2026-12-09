@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "TIT",
+    "name": "Titus",
+    "testament": "new",
+    "chapters": 3,
+    "availability": "available"
+  },
+  "release": {
+    "tag": "new-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Titus 1",
+      "filename": "1130_0TITUS1.mp3",
+      "size_bytes": 921600,
+      "sha256": "c42f2818c2ccd6b5c4a59290e69538ffd9455e4b3c1c076ba70e7da28ad2a366",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1130_0TITUS1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "Titus 2",
+      "filename": "1131_0TITUS2.mp3",
+      "size_bytes": 737280,
+      "sha256": "434efc4497e0edc0cdfd7e0466d689c1c93659fc0ef866368be60dd6bdf5c16f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1131_0TITUS2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "Titus 3",
+      "filename": "1132_0TITUS3.mp3",
+      "size_bytes": 860160,
+      "sha256": "a46bbf3eb7df4d1f42e17aca80383343205b4934c3cf509a4613f041a22bd0fd",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1132_0TITUS3.mp3"
+    }
+  ],
+  "images": []
+}

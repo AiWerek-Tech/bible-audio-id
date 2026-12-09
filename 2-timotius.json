@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "book": {
+    "id": "2TI",
+    "name": "2 Timotius",
+    "testament": "new",
+    "chapters": 4,
+    "availability": "available"
+  },
+  "release": {
+    "tag": "new-testament-v1",
+    "repository": "AiWerek-Tech/bible-audio-id",
+    "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
+  },
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "2 Timotius 1",
+      "filename": "1126_2TIMOTIUS1.mp3",
+      "size_bytes": 933582,
+      "sha256": "4d78490a46981fbd747e516b31d44e84c8f4e1a806dbeb587e41c7e8fda864a8",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1126_2TIMOTIUS1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "2 Timotius 2",
+      "filename": "1127_2TIMOTIUS2.mp3",
+      "size_bytes": 983040,
+      "sha256": "e2f1e456c6f3f0ed4e68c4d0eefbc626395336af6f27dfe34537862dee03dda3",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1127_2TIMOTIUS2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "2 Timotius 3",
+      "filename": "1128_2TIMOTIUS3.mp3",
+      "size_bytes": 798720,
+      "sha256": "99886c5ba5b2e88dc00fb6e796378e17c7ce74ec564a94f0aa30dfedec8abbe0",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1128_2TIMOTIUS3.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "2 Timotius 4",
+      "filename": "1129_2TIMOTIUS4.mp3",
+      "size_bytes": 983040,
+      "sha256": "de5eb1e747b09d334fa67c90538a55c6b616b4fbc6e2b32d4e2735f25fe54645",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1129_2TIMOTIUS4.mp3"
+    }
+  ],
+  "images": []
+}
