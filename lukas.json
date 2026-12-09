@@ -7,8 +7,8 @@
     "chapters": 24,
     "availability": "available",
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 24
+      "decode_clean": 24,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -21,217 +21,265 @@
       "chapter": 1,
       "title": "Lukas 1",
       "filename": "0974_LUKAS1.mp3",
-      "size_bytes": 2150400,
-      "sha256": "6f7c4b15aa7593426cc2168ac9d2f2f18ba1e3f74b69dc0ded44f831df3d85c2",
+      "size_bytes": 5081203,
+      "sha256": "2e1bcc332d561852f68b0fb41c64d80ba4e9fc09f85c9f7c5eaa89895502fc3f",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0974_LUKAS1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk01.mp3",
+      "duration_seconds": 846.184
     },
     {
       "chapter": 2,
       "title": "Lukas 2",
       "filename": "0975_LUKAS2.mp3",
-      "size_bytes": 1597440,
-      "sha256": "2da849e33c947ff7786b973bbee8fa5656ae8c476c93e505a33df2e73a0a767c",
+      "size_bytes": 3423890,
+      "sha256": "39d76938bf2f381252bc7b453bff1d5935b59328dd62f1e8fe23d41a1b3e7a69",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0975_LUKAS2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk02.mp3",
+      "duration_seconds": 569.966
     },
     {
       "chapter": 3,
       "title": "Lukas 3",
       "filename": "0976_LUKAS3.mp3",
-      "size_bytes": 1305776,
-      "sha256": "3b0bd433fe1d1003eefdf847db337f60f8d7bd20e257b384d1c88dc72e501b96",
+      "size_bytes": 2501193,
+      "sha256": "0e6a0e3f0079b8c60b0033c78d8f33a3c5582053c6602035b451ba6619d5ce09",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0976_LUKAS3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk03.mp3",
+      "duration_seconds": 416.183
     },
     {
       "chapter": 4,
       "title": "Lukas 4",
       "filename": "0977_LUKAS4.mp3",
-      "size_bytes": 1474560,
-      "sha256": "92834cf2c11f1cad12382dce704ce8f275bfa5bb015c31e84abacddd43254e09",
+      "size_bytes": 3193177,
+      "sha256": "4c797bc8363b81b5c8330c860188cfa9e24727fee02ba2d7dced8e1b364803d5",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0977_LUKAS4.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk04.mp3",
+      "duration_seconds": 531.514
     },
     {
       "chapter": 5,
       "title": "Lukas 5",
       "filename": "0978_LUKAS5.mp3",
-      "size_bytes": 1413120,
-      "sha256": "fc2f93de148d9c023fc223830410313577823abbf8553b3ecfb208a3aa707e7b",
+      "size_bytes": 2921555,
+      "sha256": "8cdd1617b8ea21f48fbb31cd71da9febb0b472371bb93bbe642a22a7184389ce",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0978_LUKAS5.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk05.mp3",
+      "duration_seconds": 486.243
     },
     {
       "chapter": 6,
       "title": "Lukas 6",
       "filename": "0979_LUKAS6.mp3",
-      "size_bytes": 1658880,
-      "sha256": "f4fe4e72117ed0cd7c57283f86c794e13bbb12dd1c88300c4a9dcf0a120f88ec",
+      "size_bytes": 3681875,
+      "sha256": "179d583c3b11c4589641f39b614b9864319481e4bb3189e4865ae3d79f75f1e3",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0979_LUKAS6.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk06.mp3",
+      "duration_seconds": 612.963
     },
     {
       "chapter": 7,
       "title": "Lukas 7",
       "filename": "0980_LUKAS7.mp3",
-      "size_bytes": 1658880,
-      "sha256": "32921d33a920dc0f175b9b06b3c9f211686d6b05da22e0555c282cab144173a5",
+      "size_bytes": 3685167,
+      "sha256": "32b430342a094c9d4e3b2d646fd9ee01b3d7fabf66cf114317e6480821efde1a",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0980_LUKAS7.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk07.mp3",
+      "duration_seconds": 613.512
     },
     {
       "chapter": 8,
       "title": "Lukas 8",
       "filename": "0981_LUKAS8.mp3",
-      "size_bytes": 1966080,
-      "sha256": "e4170d85eb3af9218790509579147894316ef2ffffc7302d74957dd329151f8e",
+      "size_bytes": 4480125,
+      "sha256": "702cb0381b3e841943d167888f7d51ee56179376ecb04a969eaa021b419af8ee",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0981_LUKAS8.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk08.mp3",
+      "duration_seconds": 746.005
     },
     {
       "chapter": 9,
       "title": "Lukas 9",
       "filename": "0982_LUKAS9.mp3",
-      "size_bytes": 1904640,
-      "sha256": "1f3697a498e6dbb7f00a9c5215b9887146f31079570936b829d6ea937e4c2be8",
+      "size_bytes": 4392040,
+      "sha256": "07cf60910a55c657341253675219f69a7500e9034447c41dfd393b7a4d14026c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0982_LUKAS9.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk09.mp3",
+      "duration_seconds": 731.324
     },
     {
       "chapter": 10,
       "title": "Lukas 10",
       "filename": "0983_LUKAS10.mp3",
-      "size_bytes": 1413120,
-      "sha256": "ae2332cc7744c143ebbf2564177f51c2370c9bb35a7be07c2d35f31d7fd18213",
+      "size_bytes": 2923279,
+      "sha256": "4f0aae4936cbdd429fa71eafd91a5f3ba9a688ce6a8f9c6aea26e386f10953e0",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0983_LUKAS10.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk10.mp3",
+      "duration_seconds": 486.531
     },
     {
       "chapter": 11,
       "title": "Lukas 11",
       "filename": "0984_LUKAS11.mp3",
-      "size_bytes": 1720320,
-      "sha256": "3c6f24dd4f1ccffaa4fb3ea0fb9bdcd1ee0c1f6901871d7664f7d9bd479dc737",
+      "size_bytes": 3829990,
+      "sha256": "28b9f3b0a242f0786c3feff923bae00c8f880e9c528e5273c88b24f51a2b493f",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0984_LUKAS11.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk11.mp3",
+      "duration_seconds": 637.649
     },
     {
       "chapter": 12,
       "title": "Lukas 12",
       "filename": "0985_LUKAS12.mp3",
-      "size_bytes": 1843200,
-      "sha256": "01cea2fab77573a0149369f253090ed9db97b4c1ed8b4bbee963a99989e8c816",
+      "size_bytes": 4175433,
+      "sha256": "c28e76774c9dacda1bbe582337bb8fe6e148120bba4e5e3b7cae5454fb402b84",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0985_LUKAS12.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk12.mp3",
+      "duration_seconds": 695.223
     },
     {
       "chapter": 13,
       "title": "Lukas 13",
       "filename": "0986_LUKAS13.mp3",
-      "size_bytes": 1290240,
-      "sha256": "7327709da3bfe1171c5daee0d4d106d8e26d3f9270c8a0871515747c22975f85",
+      "size_bytes": 2598839,
+      "sha256": "da8dcc12f93d5ef3c1f361dd1803cd2cd19d32e8b13e9171cb2991a27a570c48",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0986_LUKAS13.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk13.mp3",
+      "duration_seconds": 432.457
     },
     {
       "chapter": 14,
       "title": "Lukas 14",
       "filename": "0987_LUKAS14.mp3",
-      "size_bytes": 1228800,
-      "sha256": "27ac0c6288a08d60d8f83881f5d29938c398d850d6092c7c7ca16ef408650796",
+      "size_bytes": 2418280,
+      "sha256": "3c92235a2ab2d1eaf77eaffd432411edc7b7d505007b070d303e1b5d6d125225",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0987_LUKAS14.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk14.mp3",
+      "duration_seconds": 402.364
     },
     {
       "chapter": 15,
       "title": "Lukas 15",
       "filename": "0988_LUKAS15.mp3",
-      "size_bytes": 1105920,
-      "sha256": "460071d58df134b6c28a0ed2771a3369e612dc1c78dbc4b943a3e4e89bec20f4",
+      "size_bytes": 2061866,
+      "sha256": "a9f5b196ebfeef9f5d2b2cdde81412bb7e0a3ec3355c4f212e07aef9970b287e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0988_LUKAS15.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk15.mp3",
+      "duration_seconds": 342.962
     },
     {
       "chapter": 16,
       "title": "Lukas 16",
       "filename": "0989_LUKAS16.mp3",
-      "size_bytes": 1167360,
-      "sha256": "5e3697f2b7457a7ee9995e3f0511d05f5bc4faa7ae7aa8702f346ab081dbd8c0",
+      "size_bytes": 2297438,
+      "sha256": "8ddd19343b2c6fd0571255fdeb2104d9cce4fec1943f0dca8b5ec8c083922109",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0989_LUKAS16.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk16.mp3",
+      "duration_seconds": 382.224
     },
     {
       "chapter": 17,
       "title": "Lukas 17",
       "filename": "0990_LUKAS17.mp3",
-      "size_bytes": 1228800,
-      "sha256": "3028dc9afc01ded2d1c5d6ca1c41589a3b75441e81a900fa5ce35ce5e5d3aed5",
+      "size_bytes": 2406839,
+      "sha256": "e1498a75bba71efb783820449bc8da6f6df1299bfd6d4d7350c4706915aaf8f1",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0990_LUKAS17.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk17.mp3",
+      "duration_seconds": 400.457
     },
     {
       "chapter": 18,
       "title": "Lukas 18",
       "filename": "0991_LUKAS18.mp3",
-      "size_bytes": 1290240,
-      "sha256": "d7d9e231113b74536592c206172335d0188f74a56974041b3739372d31116c41",
+      "size_bytes": 2594920,
+      "sha256": "aadbe899f325bb075a4fd5aa1409f5438912dbe6a7669e084616daf9e2aa071d",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0991_LUKAS18.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk18.mp3",
+      "duration_seconds": 431.804
     },
     {
       "chapter": 19,
       "title": "Lukas 19",
       "filename": "0992_LUKAS19.mp3",
-      "size_bytes": 1413120,
-      "sha256": "e15950c26aecb34bf36f6b5c82963090e59cd07c06b61b28bb18962a0900d6d6",
+      "size_bytes": 2981898,
+      "sha256": "9b80851b05aafd8d631d3280cd47823bb618418e45712198c5c5f400eaa0bea5",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0992_LUKAS19.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk19.mp3",
+      "duration_seconds": 496.3
     },
     {
       "chapter": 20,
       "title": "Lukas 20",
       "filename": "0993_LUKAS20.mp3",
-      "size_bytes": 1351680,
-      "sha256": "f20a054a50548f40b366b5f092089f6a89f46f056fc440fbe9aea60a2dfc6c09",
+      "size_bytes": 2838643,
+      "sha256": "c7bbd9b50f324ddb112d401957c0caaca4a7d5d223173f29713be0758c2b650b",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0993_LUKAS20.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk20.mp3",
+      "duration_seconds": 472.425
     },
     {
       "chapter": 21,
       "title": "Lukas 21",
       "filename": "0994_LUKAS21.mp3",
-      "size_bytes": 1228800,
-      "sha256": "db72ebaa5598f24698d01f3775dbca87eb08dd83bb7f59b6d63ccead6e64652a",
+      "size_bytes": 2471413,
+      "sha256": "5e07570da618585b749dd14e187179e2ce35171eca8ebfd9433d08c671677467",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0994_LUKAS21.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk21.mp3",
+      "duration_seconds": 411.219
     },
     {
       "chapter": 22,
       "title": "Lukas 22",
       "filename": "0995_LUKAS22.mp3",
-      "size_bytes": 2041178,
-      "sha256": "2d872a8c076ce3d34fa33996fa381a92fb8964e898ac7815c724d78fcbe7c25e",
+      "size_bytes": 4651123,
+      "sha256": "f35afbdf4411ad7620d274294af187870b4a2c4dc765dd3f1ad1a9a70a572c45",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0995_LUKAS22.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk22.mp3",
+      "duration_seconds": 774.505
     },
     {
       "chapter": 23,
       "title": "Lukas 23",
       "filename": "0996_LUKAS23.mp3",
-      "size_bytes": 1904640,
-      "sha256": "74158139155de064e2be8c4b220461abb68fbdbde708232ec9280847dbc658ca",
+      "size_bytes": 4442666,
+      "sha256": "149bc22de93d9114d5ef7b4e36c62c06a632e4b6dfd50f95eed75871d02446ac",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0996_LUKAS23.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk23.mp3",
+      "duration_seconds": 739.762
     },
     {
       "chapter": 24,
       "title": "Lukas 24",
       "filename": "0997_LUKAS24.mp3",
-      "size_bytes": 1614859,
-      "sha256": "515a510bba73595081234e8798a1655210eb97cbe3af8beb05e1894ebc8c460e",
+      "size_bytes": 3561503,
+      "sha256": "cc55ea8b307dd84c98fc205a26779f4a17594a2ad5d4bc844889cf66e7d0f8d4",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0997_LUKAS24.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/03_lukas/03_luk24.mp3",
+      "duration_seconds": 592.901
     }
   ],
   "images": []

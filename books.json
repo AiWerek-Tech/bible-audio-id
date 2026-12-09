@@ -557,8 +557,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 28
+        "decode_clean": 28,
+        "needs_repair": 0
       }
     },
     {
@@ -571,8 +571,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 16
+        "decode_clean": 16,
+        "needs_repair": 0
       }
     },
     {
@@ -585,8 +585,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 24
+        "decode_clean": 24,
+        "needs_repair": 0
       }
     },
     {
@@ -599,8 +599,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 21
+        "decode_clean": 21,
+        "needs_repair": 0
       }
     },
     {

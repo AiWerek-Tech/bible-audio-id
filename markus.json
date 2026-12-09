@@ -7,8 +7,8 @@
     "chapters": 16,
     "availability": "available",
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 16
+      "decode_clean": 16,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -21,145 +21,177 @@
       "chapter": 1,
       "title": "Markus 1",
       "filename": "0958_MARKUS1.mp3",
-      "size_bytes": 1351680,
-      "sha256": "72a1486b61f94bda350505ee4475d91978a312a4f2121c5d22a9a44ff1e0872b",
+      "size_bytes": 3015753,
+      "sha256": "796544c21c517af10c327edd9ddb93d709e969b9f5efc6f88522eaa1432094be",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0958_MARKUS1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/02_markus/02_mrk01.mp3",
+      "duration_seconds": 501.943
     },
     {
       "chapter": 2,
       "title": "Markus 2",
       "filename": "0959_MARKUS2.mp3",
-      "size_bytes": 983040,
-      "sha256": "08548973c8047b06b6549ff8a1bc9e8714ec0cbe0b0f293550568eb40036d80b",
+      "size_bytes": 1926290,
+      "sha256": "d1567359eecdf51894148bffd3723ecf6ebb320ae0551d5fce2111cd4fa881c7",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0959_MARKUS2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/02_markus/02_mrk02.mp3",
+      "duration_seconds": 320.366
     },
     {
       "chapter": 3,
       "title": "Markus 3",
       "filename": "0960_MARKUS3.mp3",
-      "size_bytes": 983040,
-      "sha256": "492e18ad669847e2c8306410c83809bc509e3b50565be231e6f08396744aa7c4",
+      "size_bytes": 2021741,
+      "sha256": "1e2cc332c980b3b9c3439279d79b78186d0b982097a50ab30889c62715038211",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0960_MARKUS3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/02_markus/02_mrk03.mp3",
+      "duration_seconds": 336.274
     },
     {
       "chapter": 4,
       "title": "Markus 4",
       "filename": "0961_MARKUS4.mp3",
-      "size_bytes": 1167360,
-      "sha256": "6b428872936e3d745f087f5e5ae257f922b5ef9ecfe4bf45305a6d323be9a5c6",
+      "size_bytes": 2467495,
+      "sha256": "3fd518a07b40c25e79bd8a639317bc8585df3125846e7198fec5317ba9f37d30",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0961_MARKUS4.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/02_markus/02_mrk04.mp3",
+      "duration_seconds": 410.567
     },
     {
       "chapter": 5,
       "title": "Markus 5",
       "filename": "0962_MARKUS5.mp3",
-      "size_bytes": 1290240,
-      "sha256": "875fe128a233112f3d530005d9b27daa7c01eac0d5a03f212c50e75c97f8fd49",
+      "size_bytes": 2810117,
+      "sha256": "1dc09b1388029cef9606df290e141ebff19f70a5aff2676ff3fdd3a50f34831b",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0962_MARKUS5.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/02_markus/02_mrk05.mp3",
+      "duration_seconds": 467.67
     },
     {
       "chapter": 6,
       "title": "Markus 6",
       "filename": "0963_MARKUS6.mp3",
-      "size_bytes": 1536000,
-      "sha256": "90379d1766916e13c5ccc8a3944b5793493157aee03d2fc5efdafdde9cdaf475",
+      "size_bytes": 3646767,
+      "sha256": "39ba1449f9bcc202667e986724a220a616ad78da8d1d7616f448c623812736df",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0963_MARKUS6.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/02_markus/02_mrk06.mp3",
+      "duration_seconds": 607.112
     },
     {
       "chapter": 7,
       "title": "Markus 7",
       "filename": "0964_MARKUS7.mp3",
-      "size_bytes": 1105920,
-      "sha256": "771fc4b201f58893475647a9257cb7af55bb6579e5c9e5602f19c65a5eb2477a",
+      "size_bytes": 2276435,
+      "sha256": "d2ec598f5ad9136175e576d1271b6d52d0bcbb27b7726308bc1065214505c7b9",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0964_MARKUS7.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/02_markus/02_mrk07.mp3",
+      "duration_seconds": 378.723
     },
     {
       "chapter": 8,
       "title": "Markus 8",
       "filename": "0965_MARKUS8.mp3",
-      "size_bytes": 1105920,
-      "sha256": "4d716aa31f226253e81180f9614080ed94fa2eea911183950e2566c97a65109b",
+      "size_bytes": 2382701,
+      "sha256": "255188a5261b29ebd22f5a1af7c53d260add040f8474a6155f9acbff719d6d81",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0965_MARKUS8.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/02_markus/02_mrk08.mp3",
+      "duration_seconds": 396.434
     },
     {
       "chapter": 9,
       "title": "Markus 9",
       "filename": "0966_MARKUS9.mp3",
-      "size_bytes": 1417358,
-      "sha256": "315c5e54ab517fe64e3d2694154cc3ad0f96f66027bfec9be727b3441f0a99f2",
+      "size_bytes": 3305085,
+      "sha256": "ab008af915b1c92422e4027bd77b5ae81210f2a242b164f4c150f53fdc3eb098",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0966_MARKUS9.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/02_markus/02_mrk09.mp3",
+      "duration_seconds": 550.165
     },
     {
       "chapter": 10,
       "title": "Markus 10",
       "filename": "0967_MARKUS10.mp3",
-      "size_bytes": 1474560,
-      "sha256": "3c0c41696736ace52804e31756fa943d10aece94dfa7e6d036a40ce32df36555",
+      "size_bytes": 3444892,
+      "sha256": "2127a3d6ce6df479bbbb56ba79709f2b68fbfbd64246d57151f7b5ac73003644",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0967_MARKUS10.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/02_markus/02_mrk10.mp3",
+      "duration_seconds": 573.466
     },
     {
       "chapter": 11,
       "title": "Markus 11",
       "filename": "0968_MARKUS11.mp3",
-      "size_bytes": 1044480,
-      "sha256": "b5d926aeb6d4dbcd30f2c26f26ce12cc37f29a8f0d8bff92ed576071af7716be",
+      "size_bytes": 2170012,
+      "sha256": "c53061db9feb1497162463b33bcb7fc28fe161c9aac6236b6b54343c0ee1c4db",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0968_MARKUS11.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/02_markus/02_mrk11.mp3",
+      "duration_seconds": 360.986
     },
     {
       "chapter": 12,
       "title": "Markus 12",
       "filename": "0969_MARKUS12.mp3",
-      "size_bytes": 1413120,
-      "sha256": "0fc18c72ebf2bfb20a0fb7e4e66e649afb06cbbd900155d095e922902e292ab0",
+      "size_bytes": 3193647,
+      "sha256": "055767d41517da22c41e46acfe439aa4a7b449cad8c6d7d5eff816382d4e6cb6",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0969_MARKUS12.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/02_markus/02_mrk12.mp3",
+      "duration_seconds": 531.592
     },
     {
       "chapter": 13,
       "title": "Markus 13",
       "filename": "0970_MARKUS13.mp3",
-      "size_bytes": 1105920,
-      "sha256": "e34a3e1ff55557db1455e6733843f4d450263837ba1d577a55ed920fd8983a91",
+      "size_bytes": 2303080,
+      "sha256": "f2deba3d33c4b6b3af41f46eb8c1f1a5487a882fd5c3539071334419211ca57c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0970_MARKUS13.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/02_markus/02_mrk13.mp3",
+      "duration_seconds": 383.164
     },
     {
       "chapter": 14,
       "title": "Markus 14",
       "filename": "0971_MARKUS14.mp3",
-      "size_bytes": 1966080,
-      "sha256": "998a5589c629632568ff2d61e7cd59cbc7aa0dd87f390762ad648781cfc02c8a",
+      "size_bytes": 4803782,
+      "sha256": "ef4565cecb8d9b0cf144d4fe76ccb5f060ecd29b68a0df6fcc016ca78efd619c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0971_MARKUS14.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/02_markus/02_mrk14.mp3",
+      "duration_seconds": 799.948
     },
     {
       "chapter": 15,
       "title": "Markus 15",
       "filename": "0972_MARKUS15.mp3",
-      "size_bytes": 1290240,
-      "sha256": "73d86e132cbfde5c0aa12833a5d858388a569b46be411d407314096b2c6caf0b",
+      "size_bytes": 2931116,
+      "sha256": "b7b374734767cd66e344f409ce70b0c3ab491375c06e407c4b24176fe949fdb6",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0972_MARKUS15.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/02_markus/02_mrk15.mp3",
+      "duration_seconds": 487.837
     },
     {
       "chapter": 16,
       "title": "Markus 16",
       "filename": "0973_MARKUS16.mp3",
-      "size_bytes": 860160,
-      "sha256": "d7378a6f86352e57c53a5ce0ded8fb20b97e641bde3dbc60805d327455a0f61e",
+      "size_bytes": 1688367,
+      "sha256": "bbeac9b4cbe31867632c884389fedab0889e63bfae08da95bdc9fcc4fe6a5be3",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0973_MARKUS16.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/02_markus/02_mrk16.mp3",
+      "duration_seconds": 280.712
     }
   ],
   "images": []

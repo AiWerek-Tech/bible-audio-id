@@ -7,8 +7,8 @@
     "chapters": 28,
     "availability": "available",
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 28
+      "decode_clean": 28,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -21,253 +21,309 @@
       "chapter": 1,
       "title": "Matius 1",
       "filename": "0930_MATIUS1.mp3",
-      "size_bytes": 921600,
-      "sha256": "26705249354bf93554da6924ca0e1d16e28f59a7302d99bb2a15f0dfa843d0b6",
+      "size_bytes": 1748866,
+      "sha256": "a99b0873148107c284e157de6fcea0a717db4c26ab4747821c8ec39e8f143a49",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0930_MATIUS1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat01.mp3",
+      "duration_seconds": 290.795
     },
     {
       "chapter": 2,
       "title": "Matius 2",
       "filename": "0931_MATIUS2.mp3",
-      "size_bytes": 921600,
-      "sha256": "4afc7623a9785b171c59d7d06d5f51d5d62b04c9d37a3f398b11a40de2ba91b6",
+      "size_bytes": 1742910,
+      "sha256": "b28e8544e315917674846744d18bbea26ff075f2219623e8698dbdc3293ea06f",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0931_MATIUS2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat02.mp3",
+      "duration_seconds": 289.802
     },
     {
       "chapter": 3,
       "title": "Matius 3",
       "filename": "0932_MATIUS3.mp3",
-      "size_bytes": 737280,
-      "sha256": "589d53230666dbb598c5f63efcd4417a672f7056c84ccc209a27978928d33e02",
+      "size_bytes": 1164559,
+      "sha256": "d983a52fbf9feea5cac07ba53f4d850a0c992fe8e74a8491bf6f1c0b1fd15265",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0932_MATIUS3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat03.mp3",
+      "duration_seconds": 193.411
     },
     {
       "chapter": 4,
       "title": "Matius 4",
       "filename": "0933_MATIUS4.mp3",
-      "size_bytes": 921600,
-      "sha256": "52978706c437aaceea4327966ebccdcdf20d8131bcf7b73529321176a8fdaa04",
+      "size_bytes": 1684448,
+      "sha256": "91d18b3f06bdd1403e80f866b32671636a554f3ef53c22c6996b6f4b9d8b5deb",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0933_MATIUS4.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat04.mp3",
+      "duration_seconds": 280.059
     },
     {
       "chapter": 5,
       "title": "Matius 5",
       "filename": "0934_MATIUS5.mp3",
-      "size_bytes": 1351680,
-      "sha256": "bc95e9f787569caa6e999bccf20760e9fdee9e8cb308c9d4a86e65926450fc23",
+      "size_bytes": 3013872,
+      "sha256": "0266b1be21d9724b1ab51dc9131b033333adc40194add18659cc7b22110df474",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0934_MATIUS5.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat05.mp3",
+      "duration_seconds": 501.629
     },
     {
       "chapter": 6,
       "title": "Matius 6",
       "filename": "0935_MATIUS6.mp3",
-      "size_bytes": 1228800,
-      "sha256": "77f155600509ece7ef72225dc405897905dfe59863011c075b31e3cd7534caf0",
+      "size_bytes": 2565141,
+      "sha256": "60579abcb979b2168d5ea6842748f0299edf0f29f5f4bd2379e69975f58a66b5",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0935_MATIUS6.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat06.mp3",
+      "duration_seconds": 426.841
     },
     {
       "chapter": 7,
       "title": "Matius 7",
       "filename": "0936_MATIUS7.mp3",
-      "size_bytes": 921600,
-      "sha256": "b0b400b6e5b4901e1ea12508f2f5941e7996d67dd1ee9b76a098d73f9b1a29f3",
+      "size_bytes": 1704040,
+      "sha256": "76811768d7ebc4f9868d2678fdc6bb8514f43370df713f2a2e489a6da4429f04",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0936_MATIUS7.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat07.mp3",
+      "duration_seconds": 283.324
     },
     {
       "chapter": 8,
       "title": "Matius 8",
       "filename": "0937_MATIUS8.mp3",
-      "size_bytes": 1044480,
-      "sha256": "19092f2139dc2c3b4cd1f081037f3e146a07b9615688a4473e15c6262e48c31e",
+      "size_bytes": 2147599,
+      "sha256": "f25f60d92e7410652e8091c187dd82608a9b646ffdcea56e336612ecb14c9af9",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0937_MATIUS8.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat08.mp3",
+      "duration_seconds": 357.25
     },
     {
       "chapter": 9,
       "title": "Matius 9",
       "filename": "0938_MATIUS9.mp3",
-      "size_bytes": 1167360,
-      "sha256": "78a248eec0986357cfdf153eb351266a19a57e77224022899299c46030825ade",
+      "size_bytes": 2373297,
+      "sha256": "33daedf594ca3e58f3d680900d72ea2477009f8dca99bd4b4724d0f9a5671763",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0938_MATIUS9.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat09.mp3",
+      "duration_seconds": 394.867
     },
     {
       "chapter": 10,
       "title": "Matius 10",
       "filename": "0939_MATIUS10.mp3",
-      "size_bytes": 1167360,
-      "sha256": "77c9ebef28ebf98df6f10356dcbb47a4b478d262ccf91bbe85c4b96f9e388cb2",
+      "size_bytes": 2488184,
+      "sha256": "ed2ebc0647bdda9a4dbbb374bc949ed2b02ec3b49b377a390e5ec10121c165f3",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0939_MATIUS10.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat10.mp3",
+      "duration_seconds": 414.015
     },
     {
       "chapter": 11,
       "title": "Matius 11",
       "filename": "0940_MATIUS11.mp3",
-      "size_bytes": 921600,
-      "sha256": "9d494e2476ec1b8ca540bc48ba9239b25283e904768551f6870220de7741c83e",
+      "size_bytes": 1806231,
+      "sha256": "cc2c943baf5eb3dd45f8e224f215e742969276f24b0a48f68ff6c25d8766eb7a",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0940_MATIUS11.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat11.mp3",
+      "duration_seconds": 300.356
     },
     {
       "chapter": 12,
       "title": "Matius 12",
       "filename": "0941_MATIUS12.mp3",
-      "size_bytes": 1413120,
-      "sha256": "1baf83ac44cf5a1bc86e2d661e25f11e30d72befcc1665317e50c64e4d49f8c1",
+      "size_bytes": 3159792,
+      "sha256": "00b326295d556bcafa1353848242568ff31521a08dd2c98131c22e00af4f3a03",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0941_MATIUS12.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat12.mp3",
+      "duration_seconds": 525.949
     },
     {
       "chapter": 13,
       "title": "Matius 13",
       "filename": "0942_MATIUS13.mp3",
-      "size_bytes": 1536000,
-      "sha256": "4508ee7badcc93fb769f8c0fa7641e2c28b80042fc7cfb74d396ef25c4208235",
+      "size_bytes": 3526865,
+      "sha256": "2e617157bb55de7e7c1adadddc84aa7c6ee4d6f7e4fb30200046b75e429a8be8",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0942_MATIUS13.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat13.mp3",
+      "duration_seconds": 587.128
     },
     {
       "chapter": 14,
       "title": "Matius 14",
       "filename": "0943_MATIUS14.mp3",
-      "size_bytes": 983040,
-      "sha256": "5d9803bf4473fba77aeed8235ca67f71737ba6597093524aa24201bfb1fa5902",
+      "size_bytes": 1901056,
+      "sha256": "bac2f3793c2268bd85a8f7aa978baadd630c49c8829718b947a3d5b01fd14e12",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0943_MATIUS14.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat14.mp3",
+      "duration_seconds": 316.16
     },
     {
       "chapter": 15,
       "title": "Matius 15",
       "filename": "0944_MATIUS15.mp3",
-      "size_bytes": 983040,
-      "sha256": "cb0c6e89a2add4bc4a6c8a18896412f79cec561e1673c05319cd4cb5820fc744",
+      "size_bytes": 1955913,
+      "sha256": "d6273f72a64e52272b0209646505a12cbf23e4b336e11d84c2aee2a40998e11e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0944_MATIUS15.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat15.mp3",
+      "duration_seconds": 325.303
     },
     {
       "chapter": 16,
       "title": "Matius 16",
       "filename": "0945_MATIUS16.mp3",
-      "size_bytes": 921600,
-      "sha256": "40ad834c3f380afd2535b516322700acc149da68941c6949ce93167e685db050",
+      "size_bytes": 1685389,
+      "sha256": "ab923c64804809de661fc91e7e4826868d919e83a85befdcd9d102f728fbf8bc",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0945_MATIUS16.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat16.mp3",
+      "duration_seconds": 280.216
     },
     {
       "chapter": 17,
       "title": "Matius 17",
       "filename": "0946_MATIUS17.mp3",
-      "size_bytes": 983040,
-      "sha256": "4be9f5df0e681c4c1fe408df3ed0ac91163244a66e901e67506efb4f437a2f4b",
+      "size_bytes": 1850901,
+      "sha256": "ea9637af182e27e4108fda412d5f1d8c4dc7dc001b6ef939b3af5043d7bcfba2",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0946_MATIUS17.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat17.mp3",
+      "duration_seconds": 307.801
     },
     {
       "chapter": 18,
       "title": "Matius 18",
       "filename": "0947_MATIUS18.mp3",
-      "size_bytes": 1105920,
-      "sha256": "808c912bd8aa4fec169ad047912bca418f8d4f30089fa5427d5e2919a7a5c422",
+      "size_bytes": 2201516,
+      "sha256": "0275a31a650ebeabd2861015de4f5eb2de439f988c69c8ffcb836c479649d5af",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0947_MATIUS18.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat18.mp3",
+      "duration_seconds": 366.237
     },
     {
       "chapter": 19,
       "title": "Matius 19",
       "filename": "0948_MATIUS19.mp3",
-      "size_bytes": 1002700,
-      "sha256": "1c9877735b68df6d44d93fec587f6a703c41afbf7af0db7e342a01b908eb13d1",
+      "size_bytes": 1990551,
+      "sha256": "d9faee5210f5d6ce6f62ca4fe8d1b459fa895194f712dd3227d1556aa8e0d619",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0948_MATIUS19.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat19.mp3",
+      "duration_seconds": 331.076
     },
     {
       "chapter": 20,
       "title": "Matius 20",
       "filename": "0949_MATIUS20.mp3",
-      "size_bytes": 1041570,
-      "sha256": "41f7e9457586e8a3df5789778bd9f68a26d7375da7dd41413c9ab83587305296",
+      "size_bytes": 2000269,
+      "sha256": "ff2b88f416adf4471d49ed46c1895e6315cf1b9d9d09503af392068510c4eeb7",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0949_MATIUS20.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat20.mp3",
+      "duration_seconds": 332.695
     },
     {
       "chapter": 21,
       "title": "Matius 21",
       "filename": "0950_MATIUS21.mp3",
-      "size_bytes": 1413120,
-      "sha256": "de9a53ba6c1e83701cff2a6b4d5d4ce09102b92aa22881f2af360ca683f0d594",
+      "size_bytes": 3175309,
+      "sha256": "d6be134f878c9beff6dc1f12192cd1fd45eb6aa431a8263ed49d179d6b362657",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0950_MATIUS21.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat21.mp3",
+      "duration_seconds": 528.535
     },
     {
       "chapter": 22,
       "title": "Matius 22",
       "filename": "0951_MATIUS22.mp3",
-      "size_bytes": 1192871,
-      "sha256": "ce04990d50c531df28f47cb282819f353521238369fe8ce1c62ab760765b49e6",
+      "size_bytes": 2365774,
+      "sha256": "f5d61a448989a08fac32c05d8aaf5dfe83f32a10f3e3cc6b44b95a432d70786a",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0951_MATIUS22.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat22.mp3",
+      "duration_seconds": 393.613
     },
     {
       "chapter": 23,
       "title": "Matius 23",
       "filename": "0952_MATIUS23.mp3",
-      "size_bytes": 1228800,
-      "sha256": "4591379a180387e4b816e1cae50c70a99d2b23b7fba11cbddcb1b62fa776eaae",
+      "size_bytes": 2666705,
+      "sha256": "4e54dc99bbb1f66d183360ee2281d935779f346a6da1dd9aadc9c30f44085736",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0952_MATIUS23.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat23.mp3",
+      "duration_seconds": 443.768
     },
     {
       "chapter": 24,
       "title": "Matius 24",
       "filename": "0953_MATIUS24.mp3",
-      "size_bytes": 1351680,
-      "sha256": "ae586d6561394eba53fcb485e966f9e2d915565cf877be8d88020ea8cb81636a",
+      "size_bytes": 3007132,
+      "sha256": "89fad706ea54339912b41867bca0150117e1311dcbc96befcafb703a72e4762a",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0953_MATIUS24.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat24.mp3",
+      "duration_seconds": 500.506
     },
     {
       "chapter": 25,
       "title": "Matius 25",
       "filename": "0954_MATIUS25.mp3",
-      "size_bytes": 1351680,
-      "sha256": "91ca52cf695a7ffacbf03fe64c905719d6ffec5ce165774055b8de6ac353e402",
+      "size_bytes": 3010737,
+      "sha256": "f52200fef73d263d784ec98316028d8c72cf8ea7c55122f9fdfd5550745d0894",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0954_MATIUS25.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat25.mp3",
+      "duration_seconds": 501.107
     },
     {
       "chapter": 26,
       "title": "Matius 26",
       "filename": "0955_MATIUS26.mp3",
-      "size_bytes": 2012489,
-      "sha256": "7ab74f66ee14d0f15e9f9e5756b565a48a893d713ef45301616381a84d03434a",
+      "size_bytes": 4864439,
+      "sha256": "33ac98c48699b62fbf931051542b6d58a030003ee0494e9d6b2f276c7e80f547",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0955_MATIUS26.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat26.mp3",
+      "duration_seconds": 810.057
     },
     {
       "chapter": 27,
       "title": "Matius 27",
       "filename": "0956_MATIUS27.mp3",
-      "size_bytes": 1781760,
-      "sha256": "ca92e342354456140cee53f5efdc12f3722a3cf8a2f788b4f9ba6c3c9eb1b79e",
+      "size_bytes": 4208817,
+      "sha256": "24cfa2d92a526670a2eb30fd85e087fdc14c918c1e9d6e96e1101f655699d271",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0956_MATIUS27.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat27.mp3",
+      "duration_seconds": 700.787
     },
     {
       "chapter": 28,
       "title": "Matius 28",
       "filename": "0957_MATIUS28.mp3",
-      "size_bytes": 860160,
-      "sha256": "ee67dc13a424d00988ea9fc4523790eb4239ed33fce339552fec6cf48409fbb8",
+      "size_bytes": 1533043,
+      "sha256": "254deabaffbfd2275bec2b0f75fe2872c40c4d5e954f1e76d10d55e1f096a68e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/0957_MATIUS28.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pb/mp3/cd/01_matius/01_mat28.mp3",
+      "duration_seconds": 254.825
     }
   ],
   "images": []
