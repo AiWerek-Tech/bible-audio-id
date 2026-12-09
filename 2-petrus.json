@@ -5,13 +5,38 @@
     "name": "2 Petrus",
     "testament": "new",
     "chapters": 3,
-    "availability": "audio_not_in_source"
+    "availability": "available"
   },
   "release": {
     "tag": "new-testament-v1",
     "repository": "AiWerek-Tech/bible-audio-id",
     "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
   },
-  "tracks": [],
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "2 Petrus 1",
+      "filename": "1157_2PETRUS1.mp3",
+      "size_bytes": 5769227,
+      "sha256": "873ff1fad84e4325d748a315ece0d7cff55356598f81c270b6fef2053b319ab9",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1157_2PETRUS1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "2 Petrus 2",
+      "filename": "1158_2PETRUS2.mp3",
+      "size_bytes": 6165870,
+      "sha256": "aa2601ef66ef5312ef1b30cb49c60a026875cc3d66fbdb034f742e70443cd6e6",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1158_2PETRUS2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "2 Petrus 3",
+      "filename": "1159_2PETRUS3.mp3",
+      "size_bytes": 4797890,
+      "sha256": "7490541e3baab0ce09f9058e447be73dd07b1764083501770d7d5a70883abf6a",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1159_2PETRUS3.mp3"
+    }
+  ],
   "images": []
 }

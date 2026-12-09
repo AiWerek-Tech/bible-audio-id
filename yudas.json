@@ -5,13 +5,22 @@
     "name": "Yudas",
     "testament": "new",
     "chapters": 1,
-    "availability": "audio_not_in_source"
+    "availability": "available"
   },
   "release": {
     "tag": "new-testament-v1",
     "repository": "AiWerek-Tech/bible-audio-id",
     "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
   },
-  "tracks": [],
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "Yudas 1",
+      "filename": "1167_YUDAS1.mp3",
+      "size_bytes": 8733394,
+      "sha256": "897bcc29fc32a77a515f25ad1980c84a6e289dbdcf973ca7fce8ecc26829490d",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1167_YUDAS1.mp3"
+    }
+  ],
   "images": []
 }

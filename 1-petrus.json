@@ -5,13 +5,54 @@
     "name": "1 Petrus",
     "testament": "new",
     "chapters": 5,
-    "availability": "audio_not_in_source"
+    "availability": "available"
   },
   "release": {
     "tag": "new-testament-v1",
     "repository": "AiWerek-Tech/bible-audio-id",
     "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
   },
-  "tracks": [],
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "1 Petrus 1",
+      "filename": "1152_1PETRUS1.mp3",
+      "size_bytes": 8221394,
+      "sha256": "8f2459211eb0efcca014b21fb792af97b22e9c7c34628ef91c78a1bd793bf830",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1152_1PETRUS1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "1 Petrus 2",
+      "filename": "1153_1PETRUS2.mp3",
+      "size_bytes": 6251970,
+      "sha256": "fabf79424a559485bda2e60dc29ac069a8f4875b05108a1d5579412d6c3c6a42",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1153_1PETRUS2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "1 Petrus 3",
+      "filename": "1154_1PETRUS3.mp3",
+      "size_bytes": 5367150,
+      "sha256": "10cfe1d64e04985e952d18348f39fc426fe6bba84536cc0f834c3b4a74e082a3",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1154_1PETRUS3.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "1 Petrus 4",
+      "filename": "1155_1PETRUS4.mp3",
+      "size_bytes": 4610226,
+      "sha256": "f1828e1457bef93fe69f42f27c485739713bd01685c3e76e4919c877f5382f0f",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1155_1PETRUS4.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "1 Petrus 5",
+      "filename": "1156_1PETRUS5.mp3",
+      "size_bytes": 3455405,
+      "sha256": "8f3fefd0be272eb6062ac2109725d2f0385721a56cbe195ec26d4b08aecfc1c3",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1156_1PETRUS5.mp3"
+    }
+  ],
   "images": []
 }

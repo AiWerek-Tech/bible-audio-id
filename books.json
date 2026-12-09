@@ -558,7 +558,7 @@
       "name": "1 Petrus",
       "testament": "new",
       "chapters": 5,
-      "availability": "audio_not_in_source",
+      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-petrus.json",
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
     },
@@ -568,7 +568,7 @@
       "name": "2 Petrus",
       "testament": "new",
       "chapters": 3,
-      "availability": "audio_not_in_source",
+      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-petrus.json",
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
     },
@@ -578,7 +578,7 @@
       "name": "1 Yohanes",
       "testament": "new",
       "chapters": 5,
-      "availability": "audio_not_in_source",
+      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/1-yohanes.json",
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
     },
@@ -588,7 +588,7 @@
       "name": "2 Yohanes",
       "testament": "new",
       "chapters": 1,
-      "availability": "audio_not_in_source",
+      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/2-yohanes.json",
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
     },
@@ -598,7 +598,7 @@
       "name": "3 Yohanes",
       "testament": "new",
       "chapters": 1,
-      "availability": "audio_not_in_source",
+      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/3-yohanes.json",
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
     },
@@ -608,7 +608,7 @@
       "name": "Yudas",
       "testament": "new",
       "chapters": 1,
-      "availability": "audio_not_in_source",
+      "availability": "available",
       "catalog_url": "https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yudas.json",
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
     },

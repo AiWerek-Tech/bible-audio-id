@@ -5,13 +5,22 @@
     "name": "2 Yohanes",
     "testament": "new",
     "chapters": 1,
-    "availability": "audio_not_in_source"
+    "availability": "available"
   },
   "release": {
     "tag": "new-testament-v1",
     "repository": "AiWerek-Tech/bible-audio-id",
     "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
   },
-  "tracks": [],
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "2 Yohanes 1",
+      "filename": "1165_2YOHANES1.mp3",
+      "size_bytes": 4600195,
+      "sha256": "9e8fe88971203d649582f8aa87958e935d0421a18f771215c7bc6171533774ec",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1165_2YOHANES1.mp3"
+    }
+  ],
   "images": []
 }

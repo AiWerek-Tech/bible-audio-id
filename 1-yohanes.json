@@ -5,13 +5,54 @@
     "name": "1 Yohanes",
     "testament": "new",
     "chapters": 5,
-    "availability": "audio_not_in_source"
+    "availability": "available"
   },
   "release": {
     "tag": "new-testament-v1",
     "repository": "AiWerek-Tech/bible-audio-id",
     "url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/new-testament-v1"
   },
-  "tracks": [],
+  "tracks": [
+    {
+      "chapter": 1,
+      "title": "1 Yohanes 1",
+      "filename": "1160_1YOHANES1.mp3",
+      "size_bytes": 3925609,
+      "sha256": "e71d7b02a85821833f3dbb7a4420bc876d91e5921c563931744886c26311d37e",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1160_1YOHANES1.mp3"
+    },
+    {
+      "chapter": 2,
+      "title": "1 Yohanes 2",
+      "filename": "1161_1YOHANES2.mp3",
+      "size_bytes": 9521247,
+      "sha256": "870f6001650e4d96589ac61f410f26127955bb60a2b8d3adcc6c40e4bce51363",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1161_1YOHANES2.mp3"
+    },
+    {
+      "chapter": 3,
+      "title": "1 Yohanes 3",
+      "filename": "1162_1YOHANES3.mp3",
+      "size_bytes": 7761639,
+      "sha256": "9318608f84dfccd4f5d1ec59fc44caf2e7f3c7c1d8200df3c615ceb34fbf3ff1",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1162_1YOHANES3.mp3"
+    },
+    {
+      "chapter": 4,
+      "title": "1 Yohanes 4",
+      "filename": "1163_1YOHANES4.mp3",
+      "size_bytes": 6530331,
+      "sha256": "c2ec5f9caf2acea66335cdcbc7e21c52097de4a6b40334a10c90f8bb843c5ab9",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1163_1YOHANES4.mp3"
+    },
+    {
+      "chapter": 5,
+      "title": "1 Yohanes 5",
+      "filename": "1164_1YOHANES5.mp3",
+      "size_bytes": 6032959,
+      "sha256": "c45befa31237bce597e576fa0956f24d89fc7a28ecba6e112de51758107084bd",
+      "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1164_1YOHANES5.mp3"
+    }
+  ],
   "images": []
 }

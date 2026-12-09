@@ -38,7 +38,7 @@ Rilis audio: [new-testament-v1](https://github.com/AiWerek-Tech/bible-audio-id/r
 - 65. Yudas — [1 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/yudas.json); audio belum tersedia di sumber
 - 66. Wahyu — [22 pasal](https://raw.githubusercontent.com/AiWerek-Tech/bible-audio-id/main/wahyu.json); audio tersedia
 
-Enam kitab berikut belum memiliki MP3 di folder sumber yang diperiksa: 1 Petrus, 2 Petrus, 1 Yohanes, 2 Yohanes, 3 Yohanes, dan Yudas. Katalognya tetap tersedia dengan `availability: audio_not_in_source`.
+Seluruh audio Perjanjian Baru sudah tersedia pada rilis `new-testament-v1`.
 
 ## Perjanjian Lama
 
@@ -47,3 +47,4 @@ Lihat indeks `books.json` untuk semua katalog Perjanjian Lama dan tautan rilisny
 ## Integritas file
 
 `SHA256SUMS.txt` berisi checksum untuk aset yang dipublikasikan.
+
