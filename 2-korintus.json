@@ -7,8 +7,8 @@
     "chapters": 13,
     "availability": "available",
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 13
+      "decode_clean": 13,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -21,118 +21,131 @@
       "chapter": 1,
       "title": "2 Korintus 1",
       "filename": "1079_2KORINTUS1.mp3",
-      "size_bytes": 1351680,
-      "sha256": "e4fc7d9e30ef6d12b90a86ae211b9127fd10f654ba6967c3874e116e63fb3ee3",
+      "size_bytes": 7431451,
+      "sha256": "e5df245fdfab4433c6a512755d5bbcb7dc5a2a7e289a47caa1f2ca189fc468b6",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1079_2KORINTUS1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 464.431
     },
     {
       "chapter": 2,
       "title": "2 Korintus 2",
       "filename": "1080_2KORINTUS2.mp3",
-      "size_bytes": 921600,
-      "sha256": "c673801a37a184308c6274615aee7734bd0cd180f36020aa87eb5d9e33532224",
+      "size_bytes": 4424234,
+      "sha256": "21b7e5849a8aa9873b944748306768da523dfb1608ba1d0207294413b3707c8a",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1080_2KORINTUS2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 276.48
     },
     {
       "chapter": 3,
       "title": "2 Korintus 3",
       "filename": "1081_2KORINTUS3.mp3",
-      "size_bytes": 921600,
-      "sha256": "b4306f0a8e00b3aba29be1cb93570cc968c1aeca172bbbf2f9581407fec5a5f2",
+      "size_bytes": 4440953,
+      "sha256": "d377cb60b0569e282b4df491fbf7e093699529c338c44636348da151ccb8e2b0",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1081_2KORINTUS3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 277.525
     },
     {
       "chapter": 4,
       "title": "2 Korintus 4",
       "filename": "1082_2KORINTUS4.mp3",
-      "size_bytes": 921600,
-      "sha256": "122c9965ffe8755e33f6f1faf28e98fec3d9750adf930829ab185d3f8a71f58e",
+      "size_bytes": 4441371,
+      "sha256": "425b6d60dfad53f26ef6ed60da1a1f4a916e0a0028821ccea85828a6bee258c9",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1082_2KORINTUS4.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 277.551
     },
     {
       "chapter": 5,
       "title": "2 Korintus 5",
       "filename": "1083_2KORINTUS5.mp3",
-      "size_bytes": 1105920,
-      "sha256": "cdef9c7c1a68336dc14823f899357a4f8c52a5675716d22b42ebcfa9bb8d6004",
+      "size_bytes": 5517198,
+      "sha256": "3daecb938fbafef9962d1cd78a55bb97c18c6acd3e533c22b58ed7d463bd99a3",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1083_2KORINTUS5.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 344.79
     },
     {
       "chapter": 6,
       "title": "2 Korintus 6",
       "filename": "1084_2KORINTUS6.mp3",
-      "size_bytes": 985309,
-      "sha256": "633d4c8531e402d633e75273976bc3af8bb59f8620c0ab1be671f63b78937b4a",
+      "size_bytes": 4547114,
+      "sha256": "ed5e15b903f368453263f204983ae67dbfce48f5e73b2363ef657b9a7c351280",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1084_2KORINTUS6.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 284.16
     },
     {
       "chapter": 7,
       "title": "2 Korintus 7",
       "filename": "1085_2KORINTUS7.mp3",
-      "size_bytes": 1015194,
-      "sha256": "11b06e6f3febb33447e42ec4f5aa2ee4825beb7f9ba6c535b49c44b73da1239f",
+      "size_bytes": 4990987,
+      "sha256": "2f857601cee2d9f3874053545567bf84e7d4b308ef42b0f1600869d71acf1d8b",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1085_2KORINTUS7.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 311.902
     },
     {
       "chapter": 8,
       "title": "2 Korintus 8",
       "filename": "1086_2KORINTUS8.mp3",
-      "size_bytes": 1105920,
-      "sha256": "282bb4086ed54543649f2aff1f90c960838e86093afbaf54ace57ac50054919a",
+      "size_bytes": 5893361,
+      "sha256": "59d74cfc48e4771a0b4020780f7cb890290542a5160700b1dc30767603dc5c5c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1086_2KORINTUS8.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 368.3
     },
     {
       "chapter": 9,
       "title": "2 Korintus 9",
       "filename": "1087_2KORINTUS9.mp3",
-      "size_bytes": 860160,
-      "sha256": "2876bc2616fbc8452c8feb4d478b984847f1af2ea45cb102d48ea5ef343ec6fb",
+      "size_bytes": 3939402,
+      "sha256": "7ecb76a4e5dc770bd8e91c3d8a048e06366136544e56495244594fadca9e01cb",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1087_2KORINTUS9.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 246.178
     },
     {
       "chapter": 10,
       "title": "2 Korintus 10",
       "filename": "1088_2KORINTUS10.mp3",
-      "size_bytes": 983040,
-      "sha256": "cb0ecf45b3916a618c048c9e9725a0111e16cdac19e868b1cceef558bcca8299",
+      "size_bytes": 4742719,
+      "sha256": "69fcec4a1e5d388d409f42256dfca6d0259539381a2c9d3f6389931f90aa4873",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1088_2KORINTUS10.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 296.385
     },
     {
       "chapter": 11,
       "title": "2 Korintus 11",
       "filename": "1089_2KORINTUS11.mp3",
-      "size_bytes": 1413120,
-      "sha256": "d277c91e32158023ba2b620b5341504459bae147a223f18dddbad1cd70237ab8",
+      "size_bytes": 7903745,
+      "sha256": "5a2be2305e2ad1ad44fc9342e885c31fc50743d069bb63db67c0f25008da129f",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1089_2KORINTUS11.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 493.949
     },
     {
       "chapter": 12,
       "title": "2 Korintus 12",
       "filename": "1090_2KORINTUS12.mp3",
-      "size_bytes": 1228800,
-      "sha256": "e5226832aa3fcb0f2651c8463b6f92ff4173684729be62acbf97845e09810546",
+      "size_bytes": 6481430,
+      "sha256": "d73d55a7d993a1a9e7d0b685fb26ad9dcdfb09f76ae17e547c6c2e61057ad6aa",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1090_2KORINTUS12.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 405.055
     },
     {
       "chapter": 13,
       "title": "2 Korintus 13",
       "filename": "1091_2KORINTUS13.mp3",
-      "size_bytes": 944559,
-      "sha256": "5fb3fbeb007e97ac53eb6e8eab332445ee64a22016867d63ecc7384bbfaf96f9",
+      "size_bytes": 3738363,
+      "sha256": "72b5dc3a7e07301dba37473a64872a9a212fedf8269ef6baedb711297cd3ddf5",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1091_2KORINTUS13.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 233.613
     }
   ],
   "images": []

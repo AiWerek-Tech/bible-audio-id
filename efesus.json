@@ -7,8 +7,8 @@
     "chapters": 6,
     "availability": "available",
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 6
+      "decode_clean": 6,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -21,55 +21,61 @@
       "chapter": 1,
       "title": "Efesus 1",
       "filename": "1098_EFESUS1.mp3",
-      "size_bytes": 1167360,
-      "sha256": "e42b8532d4b6b5213339fcbfb5816ff3c689d373f80bf6d1fc5a78641845d746",
+      "size_bytes": 6453426,
+      "sha256": "266ec26277c84958913f0ea1f191cb3e6d9101ad6be6d06d69f5f5cb7e24361c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1098_EFESUS1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 403.304
     },
     {
       "chapter": 2,
       "title": "Efesus 2",
       "filename": "1099_EFESUS2.mp3",
-      "size_bytes": 1068318,
-      "sha256": "48eb33d460c29cfb5ec0139071865a35c852d561220057d643987d1d155ebcb3",
+      "size_bytes": 5162350,
+      "sha256": "d8f32f1cd9c6c3bcd0080b81816093e05aafdb403a2c7adb29b48898369de4b9",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1099_EFESUS2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 322.612
     },
     {
       "chapter": 3,
       "title": "Efesus 3",
       "filename": "1100_EFESUS3.mp3",
-      "size_bytes": 983040,
-      "sha256": "9da0c140babad05427d60efc3cd3b7f5833add119ec3fb4433d6c3b0369fe225",
+      "size_bytes": 4791621,
+      "sha256": "50087d32e354e15f3f3c6248bff2c14c2bffe8383b18e4a13da0e971d4e41d37",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1100_EFESUS3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 299.442
     },
     {
       "chapter": 4,
       "title": "Efesus 4",
       "filename": "1101_EFESUS4.mp3",
-      "size_bytes": 1228800,
-      "sha256": "d0c9e152611f894785a0dff35df45b6613c12d77d2f47937a829bb491935bc06",
+      "size_bytes": 6982145,
+      "sha256": "a52f775a7ee96be62fbb2820728070de90c2e8cf358664bc01e9bfca3000adb2",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1101_EFESUS4.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 436.349
     },
     {
       "chapter": 5,
       "title": "Efesus 5",
       "filename": "1102_EFESUS5.mp3",
-      "size_bytes": 1178660,
-      "sha256": "ad2dffafcaa6bdee759a84071c3a6e585b957793d1fd940e040305dcaf1c8378",
+      "size_bytes": 6589263,
+      "sha256": "24db95535ae514d622e57e233d560702f259f7c3f5d250714d5c2586c50f5be3",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1102_EFESUS5.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 411.794
     },
     {
       "chapter": 6,
       "title": "Efesus 6",
       "filename": "1103_EFESUS6.mp3",
-      "size_bytes": 1196423,
-      "sha256": "0109b02414113f342f96dff17ace928dcc87862b62b3f00ae54c6228e9bcd7f0",
+      "size_bytes": 5436950,
+      "sha256": "ce82b28881f622cb6b119d75b0f3bb551472e12bb20564f761989ee97af38a55",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1103_EFESUS6.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 339.775
     }
   ],
   "images": []

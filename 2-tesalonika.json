@@ -7,8 +7,8 @@
     "chapters": 3,
     "availability": "available",
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 3
+      "decode_clean": 3,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -21,28 +21,31 @@
       "chapter": 1,
       "title": "2 Tesalonika 1",
       "filename": "1117_2TESALONIKA1.mp3",
-      "size_bytes": 823660,
-      "sha256": "e88d3099208a01fb46f25fc71bce986ca99b984b16cbcce5739db81930234398",
+      "size_bytes": 3967405,
+      "sha256": "dddd0cdd0dc50e4151ed84b6d1a781ee921910b14ee652b3eed62d9e2137f831",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1117_2TESALONIKA1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 247.928
     },
     {
       "chapter": 2,
       "title": "2 Tesalonika 2",
       "filename": "1118_2TESALONIKA2.mp3",
-      "size_bytes": 870053,
-      "sha256": "3014a40e411d08b498061ec9051a8e544d201b56085d467c95d02cf6797cc4bc",
+      "size_bytes": 4004603,
+      "sha256": "74a6771c23808122770f53b4216cf24aa05cdb46f9148a5079da043aacf56cd8",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1118_2TESALONIKA2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 250.253
     },
     {
       "chapter": 3,
       "title": "2 Tesalonika 3",
       "filename": "1119_2TESALONIKA3.mp3",
-      "size_bytes": 921600,
-      "sha256": "92ffeb7bcfc3a58ac3b4a0049aeef3ef075c4a4284350bb0f378b58223f58d7c",
+      "size_bytes": 4072731,
+      "sha256": "ffa77896fa8cdac748eacf67c42e8086de1ed264a401d21f574a9a0abf8f75d2",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1119_2TESALONIKA3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 254.511
     }
   ],
   "images": []

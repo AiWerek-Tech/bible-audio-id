@@ -2,7 +2,7 @@
 
 Seluruh 66 katalog publik dan 1.189 pasal cocok dengan aset GitHub: nama, ukuran byte, checksum SHA-256 dan URL. Semua 1.189 URL memberi HTTP 206 untuk bytes 0–1023 dan ukuran total yang sesuai.
 
-593 MP3 selesai didekode FFmpeg tanpa pesan error. 596 MP3 mencatat error decoding/probe. Di antaranya 372 gagal dikenali FFprobe. Aset GitHub sama dengan sumber lokal berdasarkan SHA-256; mengunggah ulang file sumber yang sama tidak memperbaiki masalah.
+Hasil terbaru: 748 MP3 lolos decoding dan 441 masih perlu diperbaiki. Sebanyak 155 pasal dalam 17 kitab sudah diganti dengan sumber valid; 115 disalin dari MP3 dan 40 dikonversi dari AAC/MP4 ke MP3 128 kbps. Semua output diperiksa ulang hingga akhir dan SHA-256 aset GitHub cocok. Lihat audio-repairs.json untuk asal dan proses setiap perbaikan, serta audio-issues.csv untuk pasal tersisa.
 
 Status katalog:
 - `availability: available` berarti aset dapat diunduh.
@@ -14,4 +14,5 @@ Aplikasi sebaiknya menandai/menonaktifkan pemutaran entri `needs_repair` sampai 
 
 Tidak ditemukan header Access-Control-Allow-Origin pada respons byte-range rilis yang diperiksa. Android native dapat memakai HTTP; web yang mengambil audio melalui JavaScript/Web Audio perlu diuji tersendiri atau memakai origin/CDN dengan CORS yang sesuai.
 
-Audit ini tidak mengubah file MP3. Memotong atau mengonversi otomatis file yang rusak dapat menghilangkan narasi, sehingga penggantian sumber yang valid diperlukan sebelum menyatakan semua pasal lengkap.
+Perbaikan mengganti MP3 rusak dengan sumber pengganti yang lolos decoding; konversi hanya dilakukan atas AAC pengganti yang valid. File lokal asli dipertahankan. Pemeriksaan teknis belum membuktikan kesesuaian semua ayat/narasi, dan pengujian Sabatku di Android tetap diperlukan.
+

@@ -7,8 +7,8 @@
     "chapters": 6,
     "availability": "available",
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 6
+      "decode_clean": 6,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -21,55 +21,61 @@
       "chapter": 1,
       "title": "Galatia 1",
       "filename": "1092_GALATIA1.mp3",
-      "size_bytes": 1167360,
-      "sha256": "df3fa52845a174804f665887cf855fe6e0a9cc872de290fc7afe2263ed3f2b1c",
+      "size_bytes": 6433782,
+      "sha256": "4860d842e47a8ae93a30f588a4986c8c2eeffbf2b74b846f6b03940174898ce6",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1092_GALATIA1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 402.077
     },
     {
       "chapter": 2,
       "title": "Galatia 2",
       "filename": "1093_GALATIA2.mp3",
-      "size_bytes": 1290240,
-      "sha256": "3b9110a051f43eb2dd2cbbd2d677ffc259c6cca5bb056989bc4d1e1f60dddae3",
+      "size_bytes": 7125505,
+      "sha256": "2670cc4e6cfbd197258a21b1ee16c97694810dbf6f43fab46a975a183f131118",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1093_GALATIA2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 445.309
     },
     {
       "chapter": 3,
       "title": "Galatia 3",
       "filename": "1094_GALATIA3.mp3",
-      "size_bytes": 1351680,
-      "sha256": "26f5e6551d2c6460add3d7c50ae3953310fdb8fbe5c89b985255e439c269737f",
+      "size_bytes": 7664254,
+      "sha256": "d8dc12067c52afc2248d7774522285ec3e3dfd838b5e9d3455924a82f505c06e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1094_GALATIA3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 478.981
     },
     {
       "chapter": 4,
       "title": "Galatia 4",
       "filename": "1095_GALATIA4.mp3",
-      "size_bytes": 1351680,
-      "sha256": "f5e0090d135147c161f9616d8331133f22dfc208b49da7f127045e02fb6885d0",
+      "size_bytes": 7620786,
+      "sha256": "4deb55f72d687348b42fca52eb7ea276b3b90619125a8d1949120143482f6ba9",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1095_GALATIA4.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 476.264
     },
     {
       "chapter": 5,
       "title": "Galatia 5",
       "filename": "1096_GALATIA5.mp3",
-      "size_bytes": 1131849,
-      "sha256": "aaa85816832083187eeb01b839032764ccd5f981f4cff0dce76ac25f2ad6d76b",
+      "size_bytes": 6107774,
+      "sha256": "2535ef722f9390e1f78d27be762600c30f43d04868c8d42dac7d7764a2d74101",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1096_GALATIA5.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 381.701
     },
     {
       "chapter": 6,
       "title": "Galatia 6",
       "filename": "1097_GALATIA6.mp3",
-      "size_bytes": 983040,
-      "sha256": "3d9052b2a736f509cb9aa88b72d990ad2fed89586f12c7b83f82ebbce845b7f1",
+      "size_bytes": 4262902,
+      "sha256": "b1a7f025ebdb7ef70b53539e3f7a1d3a317dca1ddfa5f04da80ec432b6e11813",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1097_GALATIA6.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 266.397
     }
   ],
   "images": []

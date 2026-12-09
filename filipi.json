@@ -7,8 +7,8 @@
     "chapters": 4,
     "availability": "available",
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 4
+      "decode_clean": 4,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -21,37 +21,41 @@
       "chapter": 1,
       "title": "Filipi 1",
       "filename": "1104_FILIPI1.mp3",
-      "size_bytes": 1351680,
-      "sha256": "47c35a4e11055ac1b79493d64ecf81e51a0bd03d90ff161b0d8560eb3c8ffb8a",
+      "size_bytes": 7735307,
+      "sha256": "cd758f54485085ad106d97252edfa94bd81170e426c3aba92a85a396a88cedec",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1104_FILIPI1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 483.422
     },
     {
       "chapter": 2,
       "title": "Filipi 2",
       "filename": "1105_FILIPI2.mp3",
-      "size_bytes": 1167360,
-      "sha256": "3df9b6c8104c67643583e5c0a166f4c82c85a1237afc2e5417a05e9060d2b07c",
+      "size_bytes": 6600966,
+      "sha256": "72989b34fa205e94114e68bd3a9bde2097140cffbbffdb886e6f968d593eaa02",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1105_FILIPI2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 412.526
     },
     {
       "chapter": 3,
       "title": "Filipi 3",
       "filename": "1106_FILIPI3.mp3",
-      "size_bytes": 1044480,
-      "sha256": "21f6150ac357f3d53269a78dae63e8107c7906e1ac4c2feafda504c382259640",
+      "size_bytes": 5243434,
+      "sha256": "25b7205b2523d5be67666bdf1e97bb2277e813368b8f7f952290c306393ef6f9",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1106_FILIPI3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 327.68
     },
     {
       "chapter": 4,
       "title": "Filipi 4",
       "filename": "1107_FILIPI4.mp3",
-      "size_bytes": 1167360,
-      "sha256": "c1c682dd39d6eda3489510c6c2235e648929d138d0019d4e20ba0e5d35100cac",
+      "size_bytes": 5676022,
+      "sha256": "d64298dbca986559b876ab8e8b43325a287816d80d731fb221a3c707e229d7a0",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1107_FILIPI4.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 354.717
     }
   ],
   "images": []

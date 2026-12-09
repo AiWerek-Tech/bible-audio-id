@@ -2,7 +2,7 @@
 
 Katalog publik audio Alkitab berbahasa Indonesia. MP3 disediakan per pasal melalui GitHub Releases.
 
-> Audit teknis: 593 dari 1.189 MP3 lolos decoding tanpa error; 596 perlu diperiksa/diganti, termasuk 372 yang tidak dapat dibaca FFprobe. Semua aset tersedia untuk diunduh, tetapi koleksi belum sepenuhnya siap untuk pemutaran. Lihat `tracks[].playback_check`, `books[].audio_quality`, dan [AUDIO-QUALITY.md](AUDIO-QUALITY.md).
+> Audit teknis terbaru: 748 dari 1.189 MP3 lolos decoding; 441 masih perlu diperiksa/diganti. Sebanyak 155 pasal diperbaiki dari koleksi pengganti. Lihat `tracks[].playback_check`, `books[].audio_quality`, dan [AUDIO-QUALITY.md](AUDIO-QUALITY.md).
 ## Integrasi aplikasi
 
 Ambil `books.json`, pilih kitab dan buka `catalog_url`. Gunakan `tracks[].download_url` untuk memutar atau mengunduh pasal.
@@ -48,6 +48,7 @@ Lihat indeks `books.json` untuk semua katalog Perjanjian Lama dan tautan rilisny
 ## Integritas file
 
 `SHA256SUMS.txt` berisi checksum untuk aset yang dipublikasikan.
+
 
 
 

@@ -7,8 +7,8 @@
     "chapters": 28,
     "availability": "available",
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 28
+      "decode_clean": 28,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -21,253 +21,281 @@
       "chapter": 1,
       "title": "Kisah Para Rasul 1",
       "filename": "1019_KISAHPARARASUL01.mp3",
-      "size_bytes": 1254308,
-      "sha256": "0e43318ec0d375a52d9b2a5d067cb3a1154670e3a2d72b26cfe3a8079858564f",
+      "size_bytes": 6308302,
+      "sha256": "a1e4fc028f3dab5ab23745529acf38c8b74caa15094889b5de3e1f3d33afec5a",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1019_KISAHPARARASUL01.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 394.205
     },
     {
       "chapter": 2,
       "title": "Kisah Para Rasul 2",
       "filename": "1020_KISAHPARARASUL02.mp3",
-      "size_bytes": 1658880,
-      "sha256": "8d6844df5753c06e56d5dd011b5ba3b414634b634780bd49dd103664e500dc6c",
+      "size_bytes": 9827100,
+      "sha256": "bb3519892ed1e5f3f08159ad40dc89c41e2502131bbe54cfd28d7cbe070a100d",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1020_KISAHPARARASUL02.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 614.121
     },
     {
       "chapter": 3,
       "title": "Kisah Para Rasul 3",
       "filename": "1021_KISAHPARARASUL03.mp3",
-      "size_bytes": 1167360,
-      "sha256": "366c72f0f7a3cbaad66705bbd09269b20f40693e5edc3f207d6a63306f76c78d",
+      "size_bytes": 5900373,
+      "sha256": "bce5606a5f9d6a58567c21d2901b7f97208be3796125748ec6b37ca835269b23",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1021_KISAHPARARASUL03.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 368.71
     },
     {
       "chapter": 4,
       "title": "Kisah Para Rasul 4",
       "filename": "1022_KISAHPARARASUL04.mp3",
-      "size_bytes": 1474560,
-      "sha256": "d56e8bff5d26855eafad9427199ffa593e77444132d15f6614b27c67f6b57f68",
+      "size_bytes": 8245124,
+      "sha256": "a430810445dd86af6fb1c77ca06a0aa7cb43eb1b8ded7486630893e763ac6f60",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1022_KISAHPARARASUL04.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 515.251
     },
     {
       "chapter": 5,
       "title": "Kisah Para Rasul 5",
       "filename": "1023_KISAHPARARASUL05.mp3",
-      "size_bytes": 1597440,
-      "sha256": "a42e683f880a37582e0318ba44fc0c1a3c25cd7b8f80efedc1656e6130851cef",
+      "size_bytes": 9500256,
+      "sha256": "de16967466cb83f76e67262fb79dfb183d951d8b60121945fdfbe0b7ea7bfdd1",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1023_KISAHPARARASUL05.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 593.688
     },
     {
       "chapter": 6,
       "title": "Kisah Para Rasul 6",
       "filename": "1024_KISAHPARARASUL06.mp3",
-      "size_bytes": 921600,
-      "sha256": "22f3ec2a076ee1df2c1b6ba39b79524c76e0be7ddff044d20c7cfe6b7959f778",
+      "size_bytes": 4047142,
+      "sha256": "4458748920bfe8e02927456ebb8b93a3b8f19104e12dac99d14d7636c2b4c631",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1024_KISAHPARARASUL06.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 252.889
     },
     {
       "chapter": 7,
       "title": "Kisah Para Rasul 7",
       "filename": "1025_KISAHPARARASUL07.mp3",
-      "size_bytes": 2088960,
-      "sha256": "ef6ae6999caa61b3bced22d588025bc60be5321f79d46c67a3caad1a8d59761c",
+      "size_bytes": 13444119,
+      "sha256": "f3bd1c885b53d8768a791eb57ab225a450c1d496a459464842d13a1f58bed96c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1025_KISAHPARARASUL07.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 840.191
     },
     {
       "chapter": 8,
       "title": "Kisah Para Rasul 8",
       "filename": "1026_KISAHPARARASUL08.mp3",
-      "size_bytes": 1536000,
-      "sha256": "43de6740b63485d8faa4eb94c247c188753fa9ad9b2cc2cf31951c3db5f40579",
+      "size_bytes": 8799338,
+      "sha256": "9258d633d903425ff960600fdaae79d8f6c7fb1ae2d2277b198d03695503a254",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1026_KISAHPARARASUL08.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 549.895
     },
     {
       "chapter": 9,
       "title": "Kisah Para Rasul 9",
       "filename": "1027_KISAHPARARASUL09.mp3",
-      "size_bytes": 1658880,
-      "sha256": "10939d2d469ef719692e061da79aabb99d721784f5ed5436af1f0c56de948fcc",
+      "size_bytes": 9757301,
+      "sha256": "639fcf6d90b257fce14672a5dd7d5c019bd3a6afdf518bb2cfc67e64a6506c7d",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1027_KISAHPARARASUL09.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 609.756
     },
     {
       "chapter": 10,
       "title": "Kisah Para Rasul 10",
       "filename": "1028_KISAHPARARASUL10.mp3",
-      "size_bytes": 1720320,
-      "sha256": "0e7c6995a8f54ae793d70b9dc24f9149af5921c12e2ad11f2bade2d1d581b33c",
+      "size_bytes": 10181947,
+      "sha256": "61b8d9e1482b034ee6df498cd3c3137bf35e3f1d573344064c6ee6cda488c100",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1028_KISAHPARARASUL10.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 636.296
     },
     {
       "chapter": 11,
       "title": "Kisah Para Rasul 11",
       "filename": "1029_KISAHPARARASUL11.mp3",
-      "size_bytes": 1167360,
-      "sha256": "542047c62de009ef63ce9b79a7f0d1c07be1e48b31ad84da8c17709e0bdb2c3b",
+      "size_bytes": 6045823,
+      "sha256": "c6913f207121e5e0ae95a72d95304c3cc3b830da5eb6d02a99d81a7a4a9fdf54",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1029_KISAHPARARASUL11.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 377.789
     },
     {
       "chapter": 12,
       "title": "Kisah Para Rasul 12",
       "filename": "1030_KISAHPARARASUL12.mp3",
-      "size_bytes": 1219827,
-      "sha256": "87bcbe07fb6cdc894622db04193b61ee8f7a19fa311a614cd7a36e2ac6ce68b0",
+      "size_bytes": 6336723,
+      "sha256": "a699b4fe108c0e5e994da07d502ba522c9d1c7267a1dcf80fd6d14ba7a4888d4",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1030_KISAHPARARASUL12.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 395.97
     },
     {
       "chapter": 13,
       "title": "Kisah Para Rasul 13",
       "filename": "1031_KISAHPARARASUL13.mp3",
-      "size_bytes": 1966080,
-      "sha256": "8e2c00d92259986bcd83cb1c8380d0893ef3d4c0d0c37c96792c6865c73e4c17",
+      "size_bytes": 12160148,
+      "sha256": "1113ca8fbff9671d3161e6976fe61c6e88c9b9c51a7a4f121ed11d6ac0141cf5",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1031_KISAHPARARASUL13.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 759.943
     },
     {
       "chapter": 14,
       "title": "Kisah Para Rasul 14",
       "filename": "1032_KISAHPARARASUL14.mp3",
-      "size_bytes": 1290240,
-      "sha256": "8ac2be6eeddaa6205f61d3c7162633a2af3dad3ba825cf516217943f13a3e2db",
+      "size_bytes": 7058956,
+      "sha256": "e41b180e11206965e2494ee144f197d63c81f04289114200dc619df78879f4c3",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1032_KISAHPARARASUL14.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 441.109
     },
     {
       "chapter": 15,
       "title": "Kisah Para Rasul 15",
       "filename": "1033_KISAHPARARASUL15.mp3",
-      "size_bytes": 1536000,
-      "sha256": "518a2bff6a0731827f9950984406e2fa0b1a29ccdc9c9646bd4d2655a9519b50",
+      "size_bytes": 8829431,
+      "sha256": "9f74b5f83e7e04771ede51952098e7879bec6efafb276002953f8334f33cc5a9",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1033_KISAHPARARASUL15.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 551.776
     },
     {
       "chapter": 16,
       "title": "Kisah Para Rasul 16",
       "filename": "1034_KISAHPARARASUL16.mp3",
-      "size_bytes": 1658880,
-      "sha256": "516f9058e5c1ba620ca60ffe2e2c6fd20a3b8c86cf7bc4b409cae1afd7f481c5",
+      "size_bytes": 9868896,
+      "sha256": "c38c85cae85d323e72cb1d5543cfc5b4e688e114aaa213e6973653273fa47bea",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1034_KISAHPARARASUL16.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 616.745
     },
     {
       "chapter": 17,
       "title": "Kisah Para Rasul 17",
       "filename": "1035_KISAHPARARASUL17.mp3",
-      "size_bytes": 1536000,
-      "sha256": "c8d3e390c55fc7b22276245aec1fffbfa4c76dffeaea70db70457d5d45d8cd52",
+      "size_bytes": 8793487,
+      "sha256": "f3735a2f3d528fac890f89580430748720812bb3f1cbf75ce74254a960478925",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1035_KISAHPARARASUL17.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 549.523
     },
     {
       "chapter": 18,
       "title": "Kisah Para Rasul 18",
       "filename": "1036_KISAHPARARASUL18.mp3",
-      "size_bytes": 1290240,
-      "sha256": "458751b695c3012b800ddd5461af469617697987d9d39c79377594d889e14ddd",
+      "size_bytes": 7080690,
+      "sha256": "c0e5247b22f91e00b71b523b0c1f37f888b82797174feb7ff229e6cc281ced21",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1036_KISAHPARARASUL18.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 442.479
     },
     {
       "chapter": 19,
       "title": "Kisah Para Rasul 19",
       "filename": "1037_KISAHPARARASUL19.mp3",
-      "size_bytes": 1658880,
-      "sha256": "cbe685603c925847bda9d2fd2cf47ca28bf683a644be769fea2927b51448fea5",
+      "size_bytes": 9871822,
+      "sha256": "bba71cdf999f3852a1bfca19110922cef7ffe13479e15e5c2880f65339962873",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1037_KISAHPARARASUL19.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 616.931
     },
     {
       "chapter": 20,
       "title": "Kisah Para Rasul 20",
       "filename": "1038_KISAHPARARASUL20.mp3",
-      "size_bytes": 1531625,
-      "sha256": "691fb8174a43d0d030dc47064bf77d58a2c445a5515ef0230e4e4d1acef48b0c",
+      "size_bytes": 8723688,
+      "sha256": "b870b3ce1c930c0f8d9aad38156178b44d9a485f463afcfa25d5a7abc3b483b5",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1038_KISAHPARARASUL20.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 545.158
     },
     {
       "chapter": 21,
       "title": "Kisah Para Rasul 21",
       "filename": "1039_KISAHPARARASUL21.mp3",
-      "size_bytes": 1658880,
-      "sha256": "9816458b94a286879e5b1e49c255485f7fa8694c4c35d9483c660a0095453b6c",
+      "size_bytes": 9895645,
+      "sha256": "dcfccc66ee685d841a9b51f083b46105ba5f1dc9c7803735858854a654508ca6",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1039_KISAHPARARASUL21.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 618.417
     },
     {
       "chapter": 22,
       "title": "Kisah Para Rasul 22",
       "filename": "1040_KISAHPARARASUL22.mp3",
-      "size_bytes": 1351680,
-      "sha256": "f4dd68506f748bb10bf6ee9f5f80aa1af3f7763a7e150b8c57f8dfd202890246",
+      "size_bytes": 7384964,
+      "sha256": "8fc5af4b865821c350e4b81b1a37944e2f64901118a638eb9286c2aa298831ff",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1040_KISAHPARARASUL22.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 461.497
     },
     {
       "chapter": 23,
       "title": "Kisah Para Rasul 23",
       "filename": "1041_KISAHPARARASUL23.mp3",
-      "size_bytes": 1443652,
-      "sha256": "c45d87b850fd865a3559858d0e7b08ac7bfd1b7d0443b1eea19dfda3f35be13d",
+      "size_bytes": 7771159,
+      "sha256": "3b5d1b470e85948d216b1e7ec488d00fe4437e632de1b6213a61f8523a5a1519",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1041_KISAHPARARASUL23.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 485.622
     },
     {
       "chapter": 24,
       "title": "Kisah Para Rasul 24",
       "filename": "1042_KISAHPARARASUL24.mp3",
-      "size_bytes": 1167360,
-      "sha256": "e8933101cecd70f12732061bcae4d6eb2962c02a9d45d585543d3c7928903d53",
+      "size_bytes": 6250623,
+      "sha256": "7bc5b6f021a7e576fe7a70bdac68a15699bf9524fef1feacbd36c1177a0defaf",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1042_KISAHPARARASUL24.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 390.606
     },
     {
       "chapter": 25,
       "title": "Kisah Para Rasul 25",
       "filename": "1043_KISAHPARARASUL25.mp3",
-      "size_bytes": 1228800,
-      "sha256": "78718be10304765c1e93bad37c206dad7f177492874f900b8e7677d8ccb54641",
+      "size_bytes": 6612576,
+      "sha256": "3e9ca3d4a144cce6719063fd956a9c91f9777ef4e4198855d242175856195665",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1043_KISAHPARARASUL25.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 413.222
     },
     {
       "chapter": 26,
       "title": "Kisah Para Rasul 26",
       "filename": "1044_KISAHPARARASUL26.mp3",
-      "size_bytes": 1290240,
-      "sha256": "ba8a72df8429482b247756b925b5ed8e7aac9b77eb027a3decb51a7ac29fa2a9",
+      "size_bytes": 7059792,
+      "sha256": "fe88a76fa2886bf120d6fb44b505876b87eadf12aa8cc3f4e5a33c88467f1eec",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1044_KISAHPARARASUL26.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 441.179
     },
     {
       "chapter": 27,
       "title": "Kisah Para Rasul 27",
       "filename": "1045_KISAHPARARASUL27.mp3",
-      "size_bytes": 1781572,
-      "sha256": "00175bed73be2a56f36447f09027f0add2cf3954ae2d4cf743e9df81666b916b",
+      "size_bytes": 10636269,
+      "sha256": "4b3f7ebf0298ebd8967e892b01a84acc47543f95416b970665f34967c4d70a0c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1045_KISAHPARARASUL27.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 664.694
     },
     {
       "chapter": 28,
       "title": "Kisah Para Rasul 28",
       "filename": "1046_KISAHPARARASUL28.mp3",
-      "size_bytes": 1351680,
-      "sha256": "50b24191b0693e9f2d25d839732298eba348a15312695981e8e0f4fd4432a44a",
+      "size_bytes": 7517457,
+      "sha256": "8d31cbe58b6b1d3dbb8d90a92ca697e219488487aab8dfdb0b4a2b01070f99a8",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1046_KISAHPARARASUL28.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 469.763
     }
   ],
   "images": []

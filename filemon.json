@@ -7,8 +7,8 @@
     "chapters": 1,
     "availability": "available",
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 1
+      "decode_clean": 1,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -21,10 +21,11 @@
       "chapter": 1,
       "title": "Filemon 1",
       "filename": "1133_0FILEMON1.mp3",
-      "size_bytes": 1228800,
-      "sha256": "3088d46792a3531121eb37bc58532f940c74da13aa2b828cd1ca74f6a2606728",
+      "size_bytes": 6163363,
+      "sha256": "23634b57a21a717daa2f7c93fedb51d062a56ae9c292473e4dff0f557c415688",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/new-testament-v1/1133_0FILEMON1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "duration_seconds": 385.176
     }
   ],
   "images": []
