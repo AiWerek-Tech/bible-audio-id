@@ -6,8 +6,8 @@
     "testament": "old",
     "chapters": 3,
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 3
+      "decode_clean": 3,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -20,28 +20,34 @@
       "chapter": 1,
       "title": "Zefanya 1",
       "filename": "0907_ZEFANYA1.mp3",
-      "size_bytes": 675840,
-      "sha256": "e89a12a08df77b702e97e1480cf90f2cbc6e8296fbfe52d6d6185d2eb9d9628a",
+      "size_bytes": 2557774,
+      "sha256": "7e3c32e507b2b5d5fb419259a146198daca483264d0fc07396d98e38b871fe60",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0907_ZEFANYA1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/36_zefanya/36_zef01.mp3",
+      "duration_seconds": 425.613
     },
     {
       "chapter": 2,
       "title": "Zefanya 2",
       "filename": "0908_ZEFANYA2.mp3",
-      "size_bytes": 614400,
-      "sha256": "610faa30c189550b733fcab66caac629d36e7f77c1275fcd69d628c7353c4e3e",
+      "size_bytes": 2295400,
+      "sha256": "26c5330e8812661f4d5ee062f4e868068ea1557ce3df55055c035331c955b7a7",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0908_ZEFANYA2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/36_zefanya/36_zef02.mp3",
+      "duration_seconds": 381.884
     },
     {
       "chapter": 3,
       "title": "Zefanya 3",
       "filename": "0909_ZEFANYA3.mp3",
-      "size_bytes": 737280,
-      "sha256": "95967674e9a19e9eb95d26d30610577188aa9ec4a1477364decc9818dfa91e77",
+      "size_bytes": 2956037,
+      "sha256": "f61c0d3a19201df2c9264dbad064ce723663c1b9edd0693b8257f2f38253c9a4",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0909_ZEFANYA3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/36_zefanya/36_zef03.mp3",
+      "duration_seconds": 491.99
     }
   ],
   "images": []

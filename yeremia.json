@@ -6,8 +6,8 @@
     "testament": "old",
     "chapters": 52,
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 52
+      "decode_clean": 52,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -20,469 +20,573 @@
       "chapter": 1,
       "title": "Yeremia 1",
       "filename": "0746_YEREMIA1.mp3",
-      "size_bytes": 737280,
-      "sha256": "308dc70323f9fb89a9fe4c0551fe0198bb44c571e0cf324f3a51dae36e674679",
+      "size_bytes": 2850398,
+      "sha256": "e43c52aa82505ce5e0266ee9740d8a1e22e0977637e2c4cc860e45276951709f",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0746_YEREMIA1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer01.mp3",
+      "duration_seconds": 474.384
     },
     {
       "chapter": 2,
       "title": "Yeremia 2",
       "filename": "0747_YEREMIA2.mp3",
-      "size_bytes": 1167360,
-      "sha256": "996df80ae90adbb564453721b17c5c3a6ac6be85e90bd4d2dc3dd7ff82c876f3",
+      "size_bytes": 4767106,
+      "sha256": "0162e899a67ba5a233935a7ae675eba9f569a7e1a088d933720bfad923b6358d",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0747_YEREMIA2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer02.mp3",
+      "duration_seconds": 793.835
     },
     {
       "chapter": 3,
       "title": "Yeremia 3",
       "filename": "0748_YEREMIA3.mp3",
-      "size_bytes": 983040,
-      "sha256": "e84e46b3338a06344fe460e37731196dc5a5b0c275d51c1539b49dc69ece4cbb",
+      "size_bytes": 3987351,
+      "sha256": "475fc1418aa187953506ed5ce4821d123295a4f5130a3dbd85a2bb40b5bde419",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0748_YEREMIA3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer03.mp3",
+      "duration_seconds": 663.876
     },
     {
       "chapter": 4,
       "title": "Yeremia 4",
       "filename": "0749_YEREMIA4.mp3",
-      "size_bytes": 983040,
-      "sha256": "144d175a17a6f53c32b9a5e9b2580a6e927c7c555b402f1f2fda517db45895fb",
+      "size_bytes": 3923090,
+      "sha256": "53f4876fbe90ad2d43e2378b5cd574f67556833f1bcc9d3b0a93c26125e2cbb4",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0749_YEREMIA4.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer04.mp3",
+      "duration_seconds": 653.166
     },
     {
       "chapter": 5,
       "title": "Yeremia 5",
       "filename": "0750_YEREMIA5.mp3",
-      "size_bytes": 983040,
-      "sha256": "a9ee587be38fbc01084270d65a0de4e44d3f7502c2793ec45fd51058a1d0b40c",
+      "size_bytes": 3982806,
+      "sha256": "24c2f02cf020ccbc9accca284bce8efb201705a55f8492c6f45ae2844e5b02d6",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0750_YEREMIA5.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer05.mp3",
+      "duration_seconds": 663.118
     },
     {
       "chapter": 6,
       "title": "Yeremia 6",
       "filename": "0751_YEREMIA6.mp3",
-      "size_bytes": 990467,
-      "sha256": "2a07f2eb2973c11b9db36ffbf4311c9833db6975b80bc774b6f6ab4a9928f17d",
+      "size_bytes": 3833124,
+      "sha256": "df3505b17e944108c01259556ab6cc05c9d13885b750c1a31f738f68a00ad69d",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0751_YEREMIA6.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer06.mp3",
+      "duration_seconds": 638.171
     },
     {
       "chapter": 7,
       "title": "Yeremia 7",
       "filename": "0752_YEREMIA7.mp3",
-      "size_bytes": 1044480,
-      "sha256": "362c0d8e338a5ddac4a3cc9b130817c313bd197a3a1e2b57777451cf88f16e38",
+      "size_bytes": 4154901,
+      "sha256": "e30281b3a0ec4f2369c3f3935885359d5087fd8244d3dd9e03fd6410723e3de6",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0752_YEREMIA7.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer07.mp3",
+      "duration_seconds": 691.801
     },
     {
       "chapter": 8,
       "title": "Yeremia 8",
       "filename": "0753_YEREMIA8.mp3",
-      "size_bytes": 798720,
-      "sha256": "f871f68591f36186f2f2722a934ce78e2785071d4137f03bddc2efa24f322ee9",
+      "size_bytes": 3037382,
+      "sha256": "3ed35c768445f49f406490c396a1c93d35ac590187f5b8c9c1933a0ec1e357b2",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0753_YEREMIA8.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer08.mp3",
+      "duration_seconds": 505.548
     },
     {
       "chapter": 9,
       "title": "Yeremia 9",
       "filename": "0754_YEREMIA9.mp3",
-      "size_bytes": 983040,
-      "sha256": "260548fa0e83e6b8deda6a2c4aa5269dd6bac6bd1a3584893164bebbbf41958a",
+      "size_bytes": 4063524,
+      "sha256": "a517309aee28bbbd24049e91290109155b6747938f1a655c2f182e6435c09095",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0754_YEREMIA9.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer09.mp3",
+      "duration_seconds": 676.571
     },
     {
       "chapter": 10,
       "title": "Yeremia 10",
       "filename": "0755_YEREMIA10.mp3",
-      "size_bytes": 737280,
-      "sha256": "66d6c2b3deb03893b81d6fee2fc79b119d38fc7f4e18f24ce959f7e03a0a1732",
+      "size_bytes": 2876886,
+      "sha256": "00eb20bb9f8f1e002db5f4a754999c6a97c6b93552db8f3c9a0bf97cb5429b5f",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0755_YEREMIA10.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer10.mp3",
+      "duration_seconds": 478.798
     },
     {
       "chapter": 11,
       "title": "Yeremia 11",
       "filename": "0756_YEREMIA11.mp3",
-      "size_bytes": 798720,
-      "sha256": "bf4a2cd50359b3992cd227a5470d45d9374ade3a720b7be6fd5f54dc8bc5b556",
+      "size_bytes": 3255087,
+      "sha256": "bf20a703c6880030af08faf4628a97ceef1b4e78b2e0276f4bde8777627b22ce",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0756_YEREMIA11.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer11.mp3",
+      "duration_seconds": 541.832
     },
     {
       "chapter": 12,
       "title": "Yeremia 12",
       "filename": "0757_YEREMIA12.mp3",
-      "size_bytes": 675840,
-      "sha256": "a700b2bc063a8335c35dd6c1ca9427cfeb7f2512125f0be850a26039a3641e7f",
+      "size_bytes": 2564357,
+      "sha256": "310cd4fd0bb2b26ec8fd85c9b3ee32d14ba3a3ed26587143a1fdc0d19bd530e1",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0757_YEREMIA12.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer12.mp3",
+      "duration_seconds": 426.71
     },
     {
       "chapter": 13,
       "title": "Yeremia 13",
       "filename": "0758_YEREMIA13.mp3",
-      "size_bytes": 860160,
-      "sha256": "9ccf8ecc3b9227218b4187d293aefa381330bf7e9639b4ac2f04489801a084c7",
+      "size_bytes": 3309160,
+      "sha256": "ed91ae73b62e7fb3d47cf89394c4fa477b0ba9dff2b030763c68c9154394eb68",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0758_YEREMIA13.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer13.mp3",
+      "duration_seconds": 550.844
     },
     {
       "chapter": 14,
       "title": "Yeremia 14",
       "filename": "0759_YEREMIA14.mp3",
-      "size_bytes": 860160,
-      "sha256": "caa4b07ba03894ac5f63ded9f182144cf0a0cd9abf035d2ff536e322f7a9845a",
+      "size_bytes": 3377653,
+      "sha256": "e73b2393c675ee32bfca040ba02df3b5772f9122aa23567b6a668422ce9b5ccd",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0759_YEREMIA14.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer14.mp3",
+      "duration_seconds": 562.26
     },
     {
       "chapter": 15,
       "title": "Yeremia 15",
       "filename": "0760_YEREMIA15.mp3",
-      "size_bytes": 798720,
-      "sha256": "edccab92f0fee3c97d97da875f408fb62f133ecff8c3dcff07ffc246ddccd9ad",
+      "size_bytes": 3150388,
+      "sha256": "1e58c0009ea9eee7593a6b06c764f621bc0ee85609c020cf17089920fbc112e2",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0760_YEREMIA15.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer15.mp3",
+      "duration_seconds": 524.382
     },
     {
       "chapter": 16,
       "title": "Yeremia 16",
       "filename": "0761_YEREMIA16.mp3",
-      "size_bytes": 798720,
-      "sha256": "acc06cb5d8664150ddf12a0482f894d2de158655e4dd7c9c48ebb6fe63e1e284",
+      "size_bytes": 3105092,
+      "sha256": "f8541617519f4e849c9bb740c9fe328c5a98ae6491165f65b5d76d1368f44731",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0761_YEREMIA16.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer16.mp3",
+      "duration_seconds": 516.833
     },
     {
       "chapter": 17,
       "title": "Yeremia 17",
       "filename": "0762_YEREMIA17.mp3",
-      "size_bytes": 921600,
-      "sha256": "a2647882c60e74dead529639dbfd23f726526d613c391a259c8a7237313e85d4",
+      "size_bytes": 3659932,
+      "sha256": "862ea4be307eb9b4b3901b707d8f9fbe0935ad2fec12083952fb4815eccd6131",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0762_YEREMIA17.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer17.mp3",
+      "duration_seconds": 609.306
     },
     {
       "chapter": 18,
       "title": "Yeremia 18",
       "filename": "0763_YEREMIA18.mp3",
-      "size_bytes": 798720,
-      "sha256": "92f60a9214dcb93465f6192ec810afb9cc69aad5400b0752328cfcaaf01e2a60",
+      "size_bytes": 3059325,
+      "sha256": "8b1a32b87c92b0ab8898d69ad4452fbba5e4c1a6c841244e0f4b45d5e3a02dcf",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0763_YEREMIA18.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer18.mp3",
+      "duration_seconds": 509.205
     },
     {
       "chapter": 19,
       "title": "Yeremia 19",
       "filename": "0764_YEREMIA19.mp3",
-      "size_bytes": 614400,
-      "sha256": "dd25d9158631613010847e55c204f18470fcfb9effb926721961bb8ef361cc43",
+      "size_bytes": 2336151,
+      "sha256": "8c370b59bbc0f22e1d45a345f8a8c6a4b4d9321ddeb0fe0a78975eafbc836424",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0764_YEREMIA19.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer19.mp3",
+      "duration_seconds": 388.676
     },
     {
       "chapter": 20,
       "title": "Yeremia 20",
       "filename": "0765_YEREMIA20.mp3",
-      "size_bytes": 737280,
-      "sha256": "cce6d943bf2ba96da918dbf490f44be4e0117ebabf5b7072fd23808236dcc444",
+      "size_bytes": 2883782,
+      "sha256": "b3f4793c13522ae1910abf7a5b0295b7db6f1677c5bd7698a972dde3a7fad953",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0765_YEREMIA20.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer20.mp3",
+      "duration_seconds": 479.948
     },
     {
       "chapter": 21,
       "title": "Yeremia 21",
       "filename": "0766_YEREMIA21.mp3",
-      "size_bytes": 552960,
-      "sha256": "b37b2e6f7f0732b8ce6edf6f2bd1ac685213cadc9543d285102c7bc3cd2f84e6",
+      "size_bytes": 2085062,
+      "sha256": "a8a0b5eaed18deaaa978365a059b5205ffe67607194af098c51aab4cd6bd7789",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0766_YEREMIA21.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer21.mp3",
+      "duration_seconds": 346.828
     },
     {
       "chapter": 22,
       "title": "Yeremia 22",
       "filename": "0767_YEREMIA22.mp3",
-      "size_bytes": 996613,
-      "sha256": "272292927a76f23137e3f2d152a57e4940d7fc8c6c9f12fc7c03d8e9ba38ff74",
+      "size_bytes": 3835475,
+      "sha256": "27b4a2d6656b01f1e21ac4f14351c8ac17a71493b56c33a06e17676ca52ab234",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0767_YEREMIA22.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer22.mp3",
+      "duration_seconds": 638.563
     },
     {
       "chapter": 23,
       "title": "Yeremia 23",
       "filename": "0768_YEREMIA23.mp3",
-      "size_bytes": 1351680,
-      "sha256": "b90ee6b459ea645fdfd5300da8e4996428415b8576329f9a1f7e3ebf362a5ad9",
+      "size_bytes": 5510656,
+      "sha256": "973d21d3d850302053ddda4e8b39f1bf99e7a97d452392314820b326c34330e8",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0768_YEREMIA23.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer23.mp3",
+      "duration_seconds": 917.76
     },
     {
       "chapter": 24,
       "title": "Yeremia 24",
       "filename": "0769_YEREMIA24.mp3",
-      "size_bytes": 430080,
-      "sha256": "1f9757d2fdb6fc9fb6a91dd8a02819abc33d182347d1f64f5c2d1e12ed19143a",
+      "size_bytes": 1563292,
+      "sha256": "933a055f659bc55e7f898a4b318b29dd6510aeb58cfc4ea8ff76ca50bfd78f4a",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0769_YEREMIA24.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer24.mp3",
+      "duration_seconds": 259.866
     },
     {
       "chapter": 25,
       "title": "Yeremia 25",
       "filename": "0770_YEREMIA25.mp3",
-      "size_bytes": 1228800,
-      "sha256": "d140b8bdb1c8949a203aa8e20d0958368a4683c7652de06b1beddb105df6e4cc",
+      "size_bytes": 4946881,
+      "sha256": "3653033d611f3e7120bc24b91e2f8338289843dece8e1a48405d6e2cf12b99e5",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0770_YEREMIA25.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer25.mp3",
+      "duration_seconds": 823.798
     },
     {
       "chapter": 26,
       "title": "Yeremia 26",
       "filename": "0771_YEREMIA26.mp3",
-      "size_bytes": 798720,
-      "sha256": "2ee7442996b9bb2b6e7eae211d792926af7d4c32a4227384330dbbe4523c1dc4",
+      "size_bytes": 3151328,
+      "sha256": "6345a7564fa7eb42a7a048457da794b3a0c434514dc5ff919d166bb67b8971d4",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0771_YEREMIA26.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer26.mp3",
+      "duration_seconds": 524.539
     },
     {
       "chapter": 27,
       "title": "Yeremia 27",
       "filename": "0772_YEREMIA27.mp3",
-      "size_bytes": 737280,
-      "sha256": "ad20ce6f3670b1af9f73ecf05d6140404a875bb616b1ce80faab2d1a2ebc0f64",
+      "size_bytes": 2897732,
+      "sha256": "e5e183e7892648d4f0b7a46f45a0bdfcf475158afac53e016a30615ee7c40c59",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0772_YEREMIA27.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer27.mp3",
+      "duration_seconds": 482.273
     },
     {
       "chapter": 28,
       "title": "Yeremia 28",
       "filename": "0773_YEREMIA28.mp3",
-      "size_bytes": 552960,
-      "sha256": "eed007f08fd9c2c039b3d5092cfbb44b867e6920f3853e05a04cdaa9515c4eb6",
+      "size_bytes": 2126910,
+      "sha256": "d42e7a843b1eff8caf7977ab218508d564d37db09a47a40fa13567f8e9c70f3e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0773_YEREMIA28.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer28.mp3",
+      "duration_seconds": 353.802
     },
     {
       "chapter": 29,
       "title": "Yeremia 29",
       "filename": "0774_YEREMIA29.mp3",
-      "size_bytes": 1105920,
-      "sha256": "899c06c0ceb812bd7fd8de08c909438942ef6522682dc262d12963f46d1eb1ed",
+      "size_bytes": 4517741,
+      "sha256": "6ce0a5a5a4ac8fde5e2488aa40bb0010a70dbf4db96f40f38f7987885dd4de24",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0774_YEREMIA29.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer29.mp3",
+      "duration_seconds": 752.274
     },
     {
       "chapter": 30,
       "title": "Yeremia 30",
       "filename": "0775_YEREMIA30.mp3",
-      "size_bytes": 798720,
-      "sha256": "0f50883c2f5b6f30b410fe94dfbdb502ddf58fb2835e55eecb011be93040f11a",
+      "size_bytes": 3087381,
+      "sha256": "2e54777233778a01114f464526a326d6eb3d1186c1fbae7adb1c535f0bd34ec4",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0775_YEREMIA30.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer30.mp3",
+      "duration_seconds": 513.881
     },
     {
       "chapter": 31,
       "title": "Yeremia 31",
       "filename": "0776_YEREMIA31.mp3",
-      "size_bytes": 1290240,
-      "sha256": "64a6414bce07236bacea463b24c7c8ab97b52154a7edc5580043689032f1f429",
+      "size_bytes": 5416145,
+      "sha256": "cfbf3c7a0527b14b7081c796da7fb69ba74c4c65e0d64538efdcb83b2d6eb92d",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0776_YEREMIA31.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer31.mp3",
+      "duration_seconds": 902.008
     },
     {
       "chapter": 32,
       "title": "Yeremia 32",
       "filename": "0777_YEREMIA32.mp3",
-      "size_bytes": 1413120,
-      "sha256": "ba089b43cbbb43f0896f8e037e7e2bd9fe4081895377c2386a3f7ad513cb4017",
+      "size_bytes": 5832589,
+      "sha256": "8a84984ef30b7114116457a4493ba45315e67176eefb18e821dbe6098d34465e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0777_YEREMIA32.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer32.mp3",
+      "duration_seconds": 971.415
     },
     {
       "chapter": 33,
       "title": "Yeremia 33",
       "filename": "0778_YEREMIA33.mp3",
-      "size_bytes": 897797,
-      "sha256": "e73a6179faee6c9cd123c72fd89194195429b5f10f5109541e3d3ad43d1584b1",
+      "size_bytes": 3552569,
+      "sha256": "a56a6d715ca4786b43a0fa6f1fdc510a99e616811801985648c6412f3bde0956",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0778_YEREMIA33.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer33.mp3",
+      "duration_seconds": 591.412
     },
     {
       "chapter": 34,
       "title": "Yeremia 34",
       "filename": "0779_YEREMIA34.mp3",
-      "size_bytes": 921600,
-      "sha256": "fd7d560db5e50c49cdd3aa10ee88fb260cf22e13232a15893c6def3dbf068fde",
+      "size_bytes": 3583759,
+      "sha256": "0a7b637de781bacf6f7d4b81df00b2a6d568cf904837623ff74c6e0a01045bbf",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0779_YEREMIA34.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer34.mp3",
+      "duration_seconds": 596.611
     },
     {
       "chapter": 35,
       "title": "Yeremia 35",
       "filename": "0780_YEREMIA35.mp3",
-      "size_bytes": 675840,
-      "sha256": "8fa5b1f6a9c4c226f9884bad063feed3248c2a7d9405eeb6ee7b18086dbe97d4",
+      "size_bytes": 2700246,
+      "sha256": "5e7784c616c6b95157df98335750f851a59fe8a6f6112cd52d7f361fa2b09e74",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0780_YEREMIA35.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer35.mp3",
+      "duration_seconds": 449.358
     },
     {
       "chapter": 36,
       "title": "Yeremia 36",
       "filename": "0781_YEREMIA36.mp3",
-      "size_bytes": 983040,
-      "sha256": "81dcc1cbf2c21db7a7d79e32ed8584c6c511b4f457aef540a74572cabfe05649",
+      "size_bytes": 4053964,
+      "sha256": "57eb2b4cdaaec29aeb65c12dcfdcb156b5bcb895255d7baf12ec26b41529f17e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0781_YEREMIA36.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer36.mp3",
+      "duration_seconds": 674.978
     },
     {
       "chapter": 37,
       "title": "Yeremia 37",
       "filename": "0782_YEREMIA37.mp3",
-      "size_bytes": 675840,
-      "sha256": "48825c7dfe421db1c52b6a4ef73fdd21f0a268523258a1f3ff75ea726bb75f85",
+      "size_bytes": 2528621,
+      "sha256": "bcea97965004efa46ae8d35c2269aa6834fc83ab6a9b0a482d10a94eba7f5813",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0782_YEREMIA37.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer37.mp3",
+      "duration_seconds": 420.754
     },
     {
       "chapter": 38,
       "title": "Yeremia 38",
       "filename": "0783_YEREMIA38.mp3",
-      "size_bytes": 860160,
-      "sha256": "0c95d883910ed1006cfb708fa03bd4cb6af389c841f7aec49d2f2a05cd0fb604",
+      "size_bytes": 3460252,
+      "sha256": "17ea8fdc96d06feefaaa21d6267b5a0a69bda4d830811e73608a7518c9d5fd54",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0783_YEREMIA38.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer38.mp3",
+      "duration_seconds": 576.026
     },
     {
       "chapter": 39,
       "title": "Yeremia 39",
       "filename": "0784_YEREMIA39.mp3",
-      "size_bytes": 614400,
-      "sha256": "428ef9b4976aa552b8ff88361652a8aee03c8106c9711aa2855b17c54cdc391d",
+      "size_bytes": 2330352,
+      "sha256": "723365707d9f710041e6371631672153225d5c85798057eec7a870cf1f5c5d2d",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0784_YEREMIA39.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer39.mp3",
+      "duration_seconds": 387.709
     },
     {
       "chapter": 40,
       "title": "Yeremia 40",
       "filename": "0785_YEREMIA40.mp3",
-      "size_bytes": 614400,
-      "sha256": "c28d149e66150c3a86cbfe65d9ee7834d3be4bf939e72008d6a1516c2483ba5f",
+      "size_bytes": 2439283,
+      "sha256": "9e9e335d9ebdd43c20980f12d1673f4f605ba40536e62c7ff89153b0f71d8ddf",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0785_YEREMIA40.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer40.mp3",
+      "duration_seconds": 405.865
     },
     {
       "chapter": 41,
       "title": "Yeremia 41",
       "filename": "0786_YEREMIA41.mp3",
-      "size_bytes": 675840,
-      "sha256": "309b40931a169737bac8be752f8b9051fa46d41832c13bb1e39e23864d0a0cac",
+      "size_bytes": 2598839,
+      "sha256": "2cea811f6fa20a9e723488570cfc9cdb5b0573b0eeca96dad5d797aa4cd17625",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0786_YEREMIA41.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer41.mp3",
+      "duration_seconds": 432.457
     },
     {
       "chapter": 42,
       "title": "Yeremia 42",
       "filename": "0787_YEREMIA42.mp3",
-      "size_bytes": 737280,
-      "sha256": "24d9871de0cbb9fd5b4bc739e13dcbf4dd162b9d54cf5cfcb22e52e1207fa820",
+      "size_bytes": 2879080,
+      "sha256": "0ecc7f52b2a5be0f82fd629b0fd7ed696bcda6e78ab0e214efe432b8348973e7",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0787_YEREMIA42.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer42.mp3",
+      "duration_seconds": 479.164
     },
     {
       "chapter": 43,
       "title": "Yeremia 43",
       "filename": "0788_YEREMIA43.mp3",
-      "size_bytes": 491520,
-      "sha256": "e54bfb0340136788ecb9ae22d2dd1a1220b91f4beec6b610cebe619a0c00760c",
+      "size_bytes": 1720027,
+      "sha256": "5a27bfed3cd6810b5492f02ddcd30f894520d480575744d46f3e030979497dc6",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0788_YEREMIA43.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer43.mp3",
+      "duration_seconds": 285.988
     },
     {
       "chapter": 44,
       "title": "Yeremia 44",
       "filename": "0789_YEREMIA44.mp3",
-      "size_bytes": 1105920,
-      "sha256": "ee342b145f7aa387531db6d3762dbef18ed91730ae0523004fcd7b50f9c1939c",
+      "size_bytes": 4523697,
+      "sha256": "7b3e0abbd004649fdb47b0c73512e061aaa21636235fa0ae5990b7383412d988",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0789_YEREMIA44.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer44.mp3",
+      "duration_seconds": 753.267
     },
     {
       "chapter": 45,
       "title": "Yeremia 45",
       "filename": "0790_YEREMIA45.mp3",
-      "size_bytes": 245760,
-      "sha256": "3e4506679992373c58d43eb372a126240a64b15a7089765260f01a0ffc140659",
+      "size_bytes": 646395,
+      "sha256": "0585059ed5a3087a7008da1712558b73afb46dad5d6d741e1ebb5a93b746f619",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0790_YEREMIA45.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer45.mp3",
+      "duration_seconds": 107.05
     },
     {
       "chapter": 46,
       "title": "Yeremia 46",
       "filename": "0791_YEREMIA46.mp3",
-      "size_bytes": 860160,
-      "sha256": "7fdecb38c86fe5a10efeeab14087437fcbed989c8dfc8bd88575a835c4f729c6",
+      "size_bytes": 3376556,
+      "sha256": "0f83fef9cbeb17ce7a93f959a774a20d3d26ff9dde77e611d3ebc72284c48b9e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0791_YEREMIA46.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer46.mp3",
+      "duration_seconds": 562.077
     },
     {
       "chapter": 47,
       "title": "Yeremia 47",
       "filename": "0792_YEREMIA47.mp3",
-      "size_bytes": 288645,
-      "sha256": "4365cc7973b3af84935b815a76eea81604ced0fecfbbff3bd821860163115a35",
+      "size_bytes": 866607,
+      "sha256": "dc51d370ebf83114fe32e7d8cd27eab1d9d023ad96ee6e064e971bf3d5eeff5b",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0792_YEREMIA47.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer47.mp3",
+      "duration_seconds": 143.752
     },
     {
       "chapter": 48,
       "title": "Yeremia 48",
       "filename": "0793_YEREMIA48.mp3",
-      "size_bytes": 1228800,
-      "sha256": "bf65166c70976a94806be3e424e943209f2d18824ebbe1df26c9202f98f1c961",
+      "size_bytes": 5029324,
+      "sha256": "f5c397988119349ffe302883bc38759bb146cd7a6e3625451c8e26874a23c52d",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0793_YEREMIA48.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer48.mp3",
+      "duration_seconds": 837.538
     },
     {
       "chapter": 49,
       "title": "Yeremia 49",
       "filename": "0794_YEREMIA49.mp3",
-      "size_bytes": 1315205,
-      "sha256": "ecea001e867a867b5df1ea74d41833ab21ec19a9874df68755c960554b90da80",
+      "size_bytes": 5183707,
+      "sha256": "1e74f998f67e0b586bcd75710a15966d5495dc49ed4c27937a743ccf19bce3a9",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0794_YEREMIA49.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer49.mp3",
+      "duration_seconds": 863.269
     },
     {
       "chapter": 50,
       "title": "Yeremia 50",
       "filename": "0795_YEREMIA50.mp3",
-      "size_bytes": 1536000,
-      "sha256": "b32ad526ed153765e4e8cb1c4e1852ae6c2aaaae42dc21fccfdc75bcd3a4952a",
+      "size_bytes": 6296680,
+      "sha256": "d1ae9ef158bdc07494f2aa15f49c14fddfac3580e1590cc238abdcb623dba446",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0795_YEREMIA50.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer50.mp3",
+      "duration_seconds": 1048.764
     },
     {
       "chapter": 51,
       "title": "Yeremia 51",
       "filename": "0796_YEREMIA51.mp3",
-      "size_bytes": 1904640,
-      "sha256": "be5c6b0973b14f666e25cdcc1ae84fc7d354502d12ea62202a169ba5ced20ada",
+      "size_bytes": 7899449,
+      "sha256": "6f9d49e8906ab8085ebb5608e5e72f5425a76cef0f85b74613548fa62a1f26ba",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0796_YEREMIA51.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer51.mp3",
+      "duration_seconds": 1315.892
     },
     {
       "chapter": 52,
       "title": "Yeremia 52",
       "filename": "0797_YEREMIA52.mp3",
-      "size_bytes": 1044480,
-      "sha256": "c7e4a4c98906f04b68ff423a5b961ff174af3b6718944cf83e02a80544198b32",
+      "size_bytes": 4112269,
+      "sha256": "0f50331d4016e08882967afdd0e102ad73c4536e41ee226413bcdf1f6c5a308d",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0797_YEREMIA52.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/24_yeremia/24_yer52.mp3",
+      "duration_seconds": 684.696
     }
   ],
   "images": []

@@ -6,8 +6,8 @@
     "testament": "old",
     "chapters": 150,
     "audio_quality": {
-      "decode_clean": 98,
-      "needs_repair": 52
+      "decode_clean": 150,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -800,10 +800,12 @@
       "chapter": 79,
       "title": "Mazmur 79",
       "filename": "0557_MAZMUR79.mp3",
-      "size_bytes": 901120,
-      "sha256": "14ce826bfcda245e411bb3a6e83d0e97bb0d5f5d004896bfdc4c1ee39e3e81ff",
+      "size_bytes": 1602319,
+      "sha256": "3b04a971b1e1733c780e01208ce80b1131ccf9edfd3cd6225f55a8fe5908ef83",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0557_MAZMUR79.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm079.mp3",
+      "duration_seconds": 266.37
     },
     {
       "chapter": 80,
@@ -899,190 +901,232 @@
       "chapter": 89,
       "title": "Mazmur 89",
       "filename": "0567_MAZMUR89.mp3",
-      "size_bytes": 798720,
-      "sha256": "312ba337a85ececc36e0da9ab2240b6f5bb42ebd4a0b1f8d35ba172967925c04",
+      "size_bytes": 3433608,
+      "sha256": "8eff0e89c30142c18df64b61bc3cb879de41301dddf79f917a3e4246d391070b",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0567_MAZMUR89.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm089.mp3",
+      "duration_seconds": 571.585
     },
     {
       "chapter": 90,
       "title": "Mazmur 90",
       "filename": "0568_MAZMUR90.mp3",
-      "size_bytes": 430080,
-      "sha256": "5a28d49b552ea4e9bcf3731939560586caa28d22c691f57fa2e370972fc4bfcd",
+      "size_bytes": 1652161,
+      "sha256": "0fc9985778eed26ac5d4fa28a33498134d2de5f9083cf6bb543c50c0ddf780be",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0568_MAZMUR90.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm090.mp3",
+      "duration_seconds": 274.678
     },
     {
       "chapter": 91,
       "title": "Mazmur 91",
       "filename": "0569_MAZMUR91.mp3",
-      "size_bytes": 368640,
-      "sha256": "53205d0f3fbb0ef1581a547514d93e23e919f95938f4d736a89481f6df3fb216",
+      "size_bytes": 1380383,
+      "sha256": "6bdfe31517233fbd63d9c6f2526de2b89aab9ef943e1cbae91704b55b6cfc4e2",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0569_MAZMUR91.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm091.mp3",
+      "duration_seconds": 229.381
     },
     {
       "chapter": 92,
       "title": "Mazmur 92",
       "filename": "0570_MAZMUR92.mp3",
-      "size_bytes": 307200,
-      "sha256": "1a6ad1a96aa40e32b86d08eeaeb780a13f82b99e1006fb69881d4973a108f017",
+      "size_bytes": 1187129,
+      "sha256": "7095fbf9dc94d1b0470a951c2549cae4853b9a190ed88fd8cd14d78e9268074e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0570_MAZMUR92.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm092.mp3",
+      "duration_seconds": 197.172
     },
     {
       "chapter": 93,
       "title": "Mazmur 93",
       "filename": "0571_MAZMUR93.mp3",
-      "size_bytes": 122880,
-      "sha256": "fc66cb971598c15fd38223e58de2ffebc9166342cf52060c46110e889822d1ff",
+      "size_bytes": 461761,
+      "sha256": "eb807ac0c744ebcbc2b637233d582390111073a685aa64ccc7506a938d168e1b",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0571_MAZMUR93.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm093.mp3",
+      "duration_seconds": 76.278
     },
     {
       "chapter": 94,
       "title": "Mazmur 94",
       "filename": "0572_MAZMUR94.mp3",
-      "size_bytes": 491520,
-      "sha256": "b127d51e8788c7ffee03a44b27243979880da7448a9f36e0c18be64dd8249e53",
+      "size_bytes": 1919864,
+      "sha256": "74b2aee2c0c5bf7ba0ee5e39eccb2190899fc5eed119b44527b3cebf74dbbd7e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0572_MAZMUR94.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm094.mp3",
+      "duration_seconds": 319.295
     },
     {
       "chapter": 95,
       "title": "Mazmur 95",
       "filename": "0573_MAZMUR95.mp3",
-      "size_bytes": 278321,
-      "sha256": "887c3f5e77dda5ebdd6758bc3a28b02728dfd52df4ddafc7b16c2815d2c58c2e",
+      "size_bytes": 787456,
+      "sha256": "d33ade0afed58bea84d7b439b85b819beb8330589c4b49029c8999b9d1b4cf7b",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0573_MAZMUR95.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm095.mp3",
+      "duration_seconds": 130.56
     },
     {
       "chapter": 96,
       "title": "Mazmur 96",
       "filename": "0574_MAZMUR96.mp3",
-      "size_bytes": 430080,
-      "sha256": "30d515261645babd12d5d12bb2c7947774e8d3ae7e1ce2b651653f08bf6e8a69",
+      "size_bytes": 1756390,
+      "sha256": "9508c7f44e15bcf3f33074ded62d85c207942a92758e1c607bea0e7e64295690",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0574_MAZMUR96.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm096.mp3",
+      "duration_seconds": 292.049
     },
     {
       "chapter": 97,
       "title": "Mazmur 97",
       "filename": "0575_MAZMUR97.mp3",
-      "size_bytes": 322993,
-      "sha256": "6c2ce40f89d21698f972afa0b4194e8ad522d06f4dac014e8d7f6ec9734d4e63",
+      "size_bytes": 1049986,
+      "sha256": "7e0e1971c7bc028c4d9f7a12566b7da55f2aeaa583e61f43ef864fbb34a1489d",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0575_MAZMUR97.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm097.mp3",
+      "duration_seconds": 174.315
     },
     {
       "chapter": 98,
       "title": "Mazmur 98",
       "filename": "0576_MAZMUR98.mp3",
-      "size_bytes": 245760,
-      "sha256": "ad52150848394cf83db61a1f2971d0e7686f6f8f919752328ee3c7d67da81f96",
+      "size_bytes": 834790,
+      "sha256": "ee2e4ba3b4a5d7082fb29afaa0019120b8a3c3db7200f05904abf15ed2c75575",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0576_MAZMUR98.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm098.mp3",
+      "duration_seconds": 138.449
     },
     {
       "chapter": 99,
       "title": "Mazmur 99",
       "filename": "0577_MAZMUR99.mp3",
-      "size_bytes": 245760,
-      "sha256": "3d0fabe9e304b749ba39e5ea3cb18e05c47297aac2eea03d26a72d1f1e359b3f",
+      "size_bytes": 1012370,
+      "sha256": "051e7e4505223d0bc0d52ff71eaa322a94f25bd90e761836a717dccaa8bbffd7",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0577_MAZMUR99.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm099.mp3",
+      "duration_seconds": 168.046
     },
     {
       "chapter": 100,
       "title": "Mazmur 100",
       "filename": "0578_MAZMUR100.mp3",
-      "size_bytes": 122880,
-      "sha256": "356651e733cc998fc5825a5af8fcb6f9d58a79939bdcac6e46aba86e65a2bab6",
+      "size_bytes": 482293,
+      "sha256": "be507017c709cb41c995d5867b28e4c1a00ae41489b36e3b76920b2ea70ab060",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0578_MAZMUR100.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm100.mp3",
+      "duration_seconds": 79.7
     },
     {
       "chapter": 101,
       "title": "Mazmur 101",
       "filename": "0579_MAZMUR101.mp3",
-      "size_bytes": 245760,
-      "sha256": "0536a924be00f00ee4da2e8893a484862593e9b029027aaf8a97a892c59c0d5e",
+      "size_bytes": 849993,
+      "sha256": "761b3a38fcb8c720ddc9c928bf0c4b906d353f751923adaa8e65a3a5ce474fa7",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0579_MAZMUR101.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm101.mp3",
+      "duration_seconds": 140.983
     },
     {
       "chapter": 102,
       "title": "Mazmur 102",
       "filename": "0580_MAZMUR102.mp3",
-      "size_bytes": 614400,
-      "sha256": "63be029ff0d331357c8aad2a5fa33fca9e07a283fb1194dfc50f6e2040e7bd00",
+      "size_bytes": 2432857,
+      "sha256": "bccb2dd565ad947888a16b7e3e62b5b43f4ca77cc294fa8c43207bcfacce3935",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0580_MAZMUR102.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm102.mp3",
+      "duration_seconds": 404.793
     },
     {
       "chapter": 103,
       "title": "Mazmur 103",
       "filename": "0581_MAZMUR103.mp3",
-      "size_bytes": 491520,
-      "sha256": "f1837200e995a9331ec9cc41567251b8bee0f10f1cfd1293fe8d3dff6990718c",
+      "size_bytes": 2035534,
+      "sha256": "4f4caf3774f809b269c0cc2ef7d9e1e2a138ebe77ea564dce5830fc86be42e11",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0581_MAZMUR103.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm103.mp3",
+      "duration_seconds": 338.573
     },
     {
       "chapter": 104,
       "title": "Mazmur 104",
       "filename": "0582_MAZMUR104.mp3",
-      "size_bytes": 675840,
-      "sha256": "4a8c24310f5148a2887fdcbba9f0331b3550184bd82ea999904327b074bd7dc2",
+      "size_bytes": 2806199,
+      "sha256": "24169be330505e1f4862d6638d4385df2128d532c65260990a3a594379e80b02",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0582_MAZMUR104.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm104.mp3",
+      "duration_seconds": 467.017
     },
     {
       "chapter": 105,
       "title": "Mazmur 105",
       "filename": "0583_MAZMUR105.mp3",
-      "size_bytes": 675840,
-      "sha256": "3e431a8feb4522f51d1318edd11fba2f9892844693d906a1ea4c1448304719f7",
+      "size_bytes": 2775479,
+      "sha256": "00c331050ce704d3a18c418a3c9f5cbac4172667134ac9d795f9a78ffae01526",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0583_MAZMUR105.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm105.mp3",
+      "duration_seconds": 461.897
     },
     {
       "chapter": 106,
       "title": "Mazmur 106",
       "filename": "0584_MAZMUR106.mp3",
-      "size_bytes": 798720,
-      "sha256": "d787d1d44a39edcf68bd7f3058cb3a5c22a40827936041cd3cbb4b74665954d6",
+      "size_bytes": 3208537,
+      "sha256": "0956a2dfc32e0609a9ada5cb5f9239dbdcda7e65787a80db376edee8b9ce65e7",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0584_MAZMUR106.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm106.mp3",
+      "duration_seconds": 534.073
     },
     {
       "chapter": 107,
       "title": "Mazmur 107",
       "filename": "0585_MAZMUR107.mp3",
-      "size_bytes": 737280,
-      "sha256": "b37b7c9d62e37b5f71b443a7985e7bdca92a965c953fe983eee1a8d2df986d4a",
+      "size_bytes": 2938169,
+      "sha256": "c92be5081c78355eb8f1904500436808cd05ff5c5495dbb47e02f1e7b399e53e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0585_MAZMUR107.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm107.mp3",
+      "duration_seconds": 489.012
     },
     {
       "chapter": 108,
       "title": "Mazmur 108",
       "filename": "0586_MAZMUR108.mp3",
-      "size_bytes": 368640,
-      "sha256": "21317b73ea41f8cf91999f76cafd3d7892853dc7b6e06535fa6e5e550a2423f1",
+      "size_bytes": 1357500,
+      "sha256": "8e1eaacccebfbc3bd1c63d62da3aba72eeb6c233caa46987bd78e52ee40b9cdf",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0586_MAZMUR108.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm108.mp3",
+      "duration_seconds": 225.567
     },
     {
       "chapter": 109,
       "title": "Mazmur 109",
       "filename": "0587_MAZMUR109.mp3",
-      "size_bytes": 614400,
-      "sha256": "dd29b6218a11a3838c09262b5e4fe63a514e2346d75d54487801b21b08d6852e",
+      "size_bytes": 2449784,
+      "sha256": "77ac2216cf2ae64d6c3ae3fb50146b2f53c5d3c030a01798ced0010830e9bf0e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0587_MAZMUR109.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm109.mp3",
+      "duration_seconds": 407.615
     },
     {
       "chapter": 110,
@@ -1098,19 +1142,23 @@
       "chapter": 111,
       "title": "Mazmur 111",
       "filename": "0589_MAZMUR111.mp3",
-      "size_bytes": 245760,
-      "sha256": "dd53c79a983c4b5d4c04d7ba1fe7b06782d340d426fba8549dab8ef1b52a07db",
+      "size_bytes": 923815,
+      "sha256": "3e7d29407fac52cfe6ed43e9cd6fe59a11ace37ac874dd8e84213ae9563fad71",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0589_MAZMUR111.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm111.mp3",
+      "duration_seconds": 153.286
     },
     {
       "chapter": 112,
       "title": "Mazmur 112",
       "filename": "0590_MAZMUR112.mp3",
-      "size_bytes": 245760,
-      "sha256": "7b7c84f652748c1b63addde536a9715debbe61addff1f84f0d097e0dd76ae425",
+      "size_bytes": 892155,
+      "sha256": "9e8a674c575ce6814e08fd5b28ae23f9465ee1a8b5818307b7a25b687f971711",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0590_MAZMUR112.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm112.mp3",
+      "duration_seconds": 148.01
     },
     {
       "chapter": 113,
@@ -1136,46 +1184,56 @@
       "chapter": 115,
       "title": "Mazmur 115",
       "filename": "0593_MAZMUR115.mp3",
-      "size_bytes": 430080,
-      "sha256": "868eb8b4f40259aab8f5c6076ebc97d746c1be3751c150bcafaff718beb62508",
+      "size_bytes": 1674888,
+      "sha256": "96fed1c2df9617d291f713199b1f9f372b03581cf8e1cda2e5c26700c7741a8f",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0593_MAZMUR115.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm115.mp3",
+      "duration_seconds": 278.465
     },
     {
       "chapter": 116,
       "title": "Mazmur 116",
       "filename": "0594_MAZMUR116.mp3",
-      "size_bytes": 447666,
-      "sha256": "acc9729a8a2c7ba61742b981fb38424d6b0865080ab6dbd4d9652ca6fa352439",
+      "size_bytes": 1588213,
+      "sha256": "28241c9a66b5242f79251fc8f42bcceb507971c93bcdb4fdaef4dd50fb513cf2",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0594_MAZMUR116.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm116.mp3",
+      "duration_seconds": 264.019
     },
     {
       "chapter": 117,
       "title": "Mazmur 117",
       "filename": "0595_MAZMUR117.mp3",
-      "size_bytes": 94130,
-      "sha256": "0a47be5653ee7d726fbbc28e8b1247ca368afcdf41cb34cac877a644cda01529",
+      "size_bytes": 226972,
+      "sha256": "0dd3f6b7023723308a2eba2e7a9785b0e949d2331a8ee8b2eaaade89c797dd48",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0595_MAZMUR117.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm117.mp3",
+      "duration_seconds": 37.146
     },
     {
       "chapter": 118,
       "title": "Mazmur 118",
       "filename": "0596_MAZMUR118.mp3",
-      "size_bytes": 611634,
-      "sha256": "8c14c4839e42ebe61b3df07ab6e4ec2b31f120feaf78a589776454323d57d1bc",
+      "size_bytes": 2387090,
+      "sha256": "832070e12de5b5cf3eb55259d313320d31bb1bb4dcc1824a27c1f085b6d48e6f",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0596_MAZMUR118.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm118.mp3",
+      "duration_seconds": 397.166
     },
     {
       "chapter": 119,
       "title": "Mazmur 119",
       "filename": "0597_MAZMUR119.mp3",
-      "size_bytes": 2949120,
-      "sha256": "4ab57ef7817e4db77dcd3d7866828358e8e3e4d8d182c6cde420875db957d84a",
+      "size_bytes": 12728602,
+      "sha256": "b3a09b96686afdb784b38ebecbc962e81f4f8227857ba71fc642f91747c2b756",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0597_MAZMUR119.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm119.mp3",
+      "duration_seconds": 2120.751
     },
     {
       "chapter": 120,
@@ -1241,28 +1299,34 @@
       "chapter": 126,
       "title": "Mazmur 126",
       "filename": "0604_MAZMUR126.mp3",
-      "size_bytes": 245760,
-      "sha256": "115551c8c37e0f18c5273ea6a2f2d7d18cc2f4a5eb31e00014aef4c875d57a5e",
+      "size_bytes": 853598,
+      "sha256": "ffd6afaa522b1f6a3c1383feaf203024b84acb464bb8dafbc754e6b42d042467",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0604_MAZMUR126.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm126.mp3",
+      "duration_seconds": 141.584
     },
     {
       "chapter": 127,
       "title": "Mazmur 127",
       "filename": "0605_MAZMUR127.mp3",
-      "size_bytes": 307200,
-      "sha256": "4a045d9a8811b1fd6547a881859f32332ae02a31599ddfaf35d83d5a41513a0c",
+      "size_bytes": 1138071,
+      "sha256": "bfc9db3e4847190f360b16134692b66840e5e46f31cf7801395cfa19b0ea0c2b",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0605_MAZMUR127.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm127.mp3",
+      "duration_seconds": 188.996
     },
     {
       "chapter": 128,
       "title": "Mazmur 128",
       "filename": "0606_MAZMUR128.mp3",
-      "size_bytes": 245760,
-      "sha256": "32f9a4476b82d2e927b906f454fcdb4d5ac6df878c8f7d0d3bd3cb46ddfdbe0d",
+      "size_bytes": 1003906,
+      "sha256": "9c602f24fe9fbace3fe9bfcf6bdf82e735cecd5d7c57dfaae57f82537f6baa47",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0606_MAZMUR128.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm128.mp3",
+      "duration_seconds": 166.635
     },
     {
       "chapter": 129,
@@ -1278,172 +1342,210 @@
       "chapter": 130,
       "title": "Mazmur 130",
       "filename": "0608_MAZMUR130.mp3",
-      "size_bytes": 307200,
-      "sha256": "352f7e6f9b1bdc31abdc6429a72e85e7770c497a3218ebbbdb35403f2d9f0ac0",
+      "size_bytes": 1207818,
+      "sha256": "73d3dce0bb8146eede18e6bd8006e7fb033eecd065ca82a3ec54f6f0b63768ec",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0608_MAZMUR130.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm130.mp3",
+      "duration_seconds": 200.62
     },
     {
       "chapter": 131,
       "title": "Mazmur 131",
       "filename": "0609_MAZMUR131.mp3",
-      "size_bytes": 122880,
-      "sha256": "4d4ce0285b7085b282b1773b4c48ec96f808369c318e564fd77181cc3e17cbf3",
+      "size_bytes": 397970,
+      "sha256": "8a4a77e889c8ae70e544ed62013dc67f2adbb8288908370585e4af496a90c970",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0609_MAZMUR131.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm131.mp3",
+      "duration_seconds": 65.646
     },
     {
       "chapter": 132,
       "title": "Mazmur 132",
       "filename": "0610_MAZMUR132.mp3",
-      "size_bytes": 368640,
-      "sha256": "f2de5f97aa3d0cad4a46dc3276b4499cc18d77057e998f7a40ea481dbb60160b",
+      "size_bytes": 1443077,
+      "sha256": "884130a067027a099d3440deb860c27bbab7ee2a6c3c0a85ef926f9f27eab4ef",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0610_MAZMUR132.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm132.mp3",
+      "duration_seconds": 239.83
     },
     {
       "chapter": 133,
       "title": "Mazmur 133",
       "filename": "0611_MAZMUR133.mp3",
-      "size_bytes": 122880,
-      "sha256": "091c76db5f367cb66159051343996db5e3bdf17b1680e5ac03e3409bff13d982",
+      "size_bytes": 327283,
+      "sha256": "7066c41750c8d5236dfc96c8556deb54899005641cb5dca33fbe387346be716a",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0611_MAZMUR133.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm133.mp3",
+      "duration_seconds": 53.864
     },
     {
       "chapter": 134,
       "title": "Mazmur 134",
       "filename": "0612_MAZMUR134.mp3",
-      "size_bytes": 121394,
-      "sha256": "928703f2f17ea77a5f085da87297db8945bb280c9798a967b1edc08e2e22f488",
+      "size_bytes": 237160,
+      "sha256": "83e192b506d871467cf810e63949ab81fd017109765a2489663832688a00850c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0612_MAZMUR134.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm134.mp3",
+      "duration_seconds": 38.844
     },
     {
       "chapter": 135,
       "title": "Mazmur 135",
       "filename": "0613_MAZMUR135.mp3",
-      "size_bytes": 430080,
-      "sha256": "860d10fb8c812e5cb39abff13f348dd04d1fcf3c91e265ee449cb902cb06263b",
+      "size_bytes": 1617836,
+      "sha256": "c602ef715b9fd3e9950e4a78d39c41d29cb854029624e43ac2163191563146fd",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0613_MAZMUR135.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm135.mp3",
+      "duration_seconds": 268.957
     },
     {
       "chapter": 136,
       "title": "Mazmur 136",
       "filename": "0614_MAZMUR136.mp3",
-      "size_bytes": 562866,
-      "sha256": "7a3f0c5a77f85f938a6320e339df3b2f31738f544c96f7721efc8438fa5bda47",
+      "size_bytes": 2368752,
+      "sha256": "ae9608fe6ed8c07a6108b65eee2577a95d4fcd01ddec0d41a104746f2f02e603",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0614_MAZMUR136.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm136.mp3",
+      "duration_seconds": 394.109
     },
     {
       "chapter": 137,
       "title": "Mazmur 137",
       "filename": "0615_MAZMUR137.mp3",
-      "size_bytes": 245760,
-      "sha256": "57ca61af65584c954a5b7c270e6e9f1cfdff94ccd7f2f577c2731d97a1c06d07",
+      "size_bytes": 1020677,
+      "sha256": "d29f79a8cee14cb11015a807b58823bbac8ada7e0a562fd09c03478bc5e364c8",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0615_MAZMUR137.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm137.mp3",
+      "duration_seconds": 169.43
     },
     {
       "chapter": 138,
       "title": "Mazmur 138",
       "filename": "0616_MAZMUR138.mp3",
-      "size_bytes": 245760,
-      "sha256": "39a25d819c13f35325d955ae9cc5074d7125ae4837b99f87ffec6f6aceb1e8db",
+      "size_bytes": 787926,
+      "sha256": "5bbcd6c7e5ea75c8a2f10e5fba2035ea9ce85188ac9dbf5a3c4d6f3e89001803",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0616_MAZMUR138.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm138.mp3",
+      "duration_seconds": 130.638
     },
     {
       "chapter": 139,
       "title": "Mazmur 139",
       "filename": "0617_MAZMUR139.mp3",
-      "size_bytes": 491520,
-      "sha256": "35e137c47cb89bef95389a0cacc7224ea7902b30c21c09ffa68c974f433989cf",
+      "size_bytes": 2031929,
+      "sha256": "1f71de8f9d5415706674ca20b62aa20064067ec51c22ae99c8a5f91475a05f47",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0617_MAZMUR139.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm139.mp3",
+      "duration_seconds": 337.972
     },
     {
       "chapter": 140,
       "title": "Mazmur 140",
       "filename": "0618_MAZMUR140.mp3",
-      "size_bytes": 430080,
-      "sha256": "106b953b9ce9c18fe9ca2e52ab824bfc9c5704d79bb08d6d99d1169b9e722367",
+      "size_bytes": 1599341,
+      "sha256": "13ff454472154470d986de4ed128156c11b02e94c8f8c0cd283432802bcfa9b0",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0618_MAZMUR140.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm140.mp3",
+      "duration_seconds": 265.874
     },
     {
       "chapter": 141,
       "title": "Mazmur 141",
       "filename": "0619_MAZMUR141.mp3",
-      "size_bytes": 307200,
-      "sha256": "946452fdfb1d5602179c392391522039960732a1793e29ee289a2c4fcb6dca4d",
+      "size_bytes": 1089797,
+      "sha256": "80820274a78f007a5874e01dda2bc43b28069678e2646c024fd04890e7edb6d0",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0619_MAZMUR141.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm141.mp3",
+      "duration_seconds": 180.95
     },
     {
       "chapter": 142,
       "title": "Mazmur 142",
       "filename": "0620_MAZMUR142.mp3",
-      "size_bytes": 384562,
-      "sha256": "3f88d40bef3bf6dc8caa7ee9df0a9a9591d3e292fae3b1edb7d2a99d7cac1919",
+      "size_bytes": 1318786,
+      "sha256": "d3d5412598c6826996710213dd320ded9fe1193b5415a226db925c14c5ef7bfd",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0620_MAZMUR142.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm142.mp3",
+      "duration_seconds": 219.115
     },
     {
       "chapter": 143,
       "title": "Mazmur 143",
       "filename": "0621_MAZMUR143.mp3",
-      "size_bytes": 388018,
-      "sha256": "ca9f11dca130cbfa06b04dbe67ce44fdd85df8567d72a56059e6a5ff15e0af20",
+      "size_bytes": 1320197,
+      "sha256": "ed36321fc937441de2e7356bbe21f788d5e9aadb62d9f6a27d8f560aa5548313",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0621_MAZMUR143.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm143.mp3",
+      "duration_seconds": 219.35
     },
     {
       "chapter": 144,
       "title": "Mazmur 144",
       "filename": "0622_MAZMUR144.mp3",
-      "size_bytes": 368640,
-      "sha256": "2dc8d26921c200acaf482cf32a66ba2c5a6c1581b64b00d04d657b9caed509c5",
+      "size_bytes": 1417216,
+      "sha256": "6aaedfd504d346f979702959f99f66ac09ab1df51625c3cbf563d9f0704b224e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0622_MAZMUR144.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm144.mp3",
+      "duration_seconds": 235.52
     },
     {
       "chapter": 145,
       "title": "Mazmur 145",
       "filename": "0623_MAZMUR145.mp3",
-      "size_bytes": 430080,
-      "sha256": "e8fe0d0d35a0b6494f84cd5730689841f6fc3053cbb70f393188d03ba16f3cbd",
+      "size_bytes": 1708272,
+      "sha256": "3d27c8ab112b516d3dd5f785cefb34cc1e366dd08532f4ae3dcc7c13f03e9f03",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0623_MAZMUR145.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm145.mp3",
+      "duration_seconds": 284.029
     },
     {
       "chapter": 146,
       "title": "Mazmur 146",
       "filename": "0624_MAZMUR146.mp3",
-      "size_bytes": 245760,
-      "sha256": "92e61a20ad4ba7af6fb411712878d91238ccee067b51c944a727299f05bdca46",
+      "size_bytes": 915508,
+      "sha256": "6a86281fc02937c0b63a0e4bb95262317662df4bc850304db6327e6ca21a6a0a",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0624_MAZMUR146.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm146.mp3",
+      "duration_seconds": 151.902
     },
     {
       "chapter": 147,
       "title": "Mazmur 147",
       "filename": "0625_MAZMUR147.mp3",
-      "size_bytes": 445362,
-      "sha256": "7ba3728888d499fe1ff653b826f3c39d83146887e6c62459e44184e0224b44c9",
+      "size_bytes": 1587430,
+      "sha256": "2e0c8e409192e9e11b0ef6007b122b24419a0902567e97d5dc2f03cfb538b919",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0625_MAZMUR147.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm147.mp3",
+      "duration_seconds": 263.889
     },
     {
       "chapter": 148,
       "title": "Mazmur 148",
       "filename": "0626_MAZMUR148.mp3",
-      "size_bytes": 307200,
-      "sha256": "fe0dbe1cd73f1d255bd9938a447bcaa819971678df10445409d40d43908d3e70",
+      "size_bytes": 1130235,
+      "sha256": "3c39cab2016293548467aa8e61529f40ae88347f48d72d6d6f461d43e18a0fba",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0626_MAZMUR148.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm148.mp3",
+      "duration_seconds": 187.69
     },
     {
       "chapter": 149,
@@ -1459,10 +1561,12 @@
       "chapter": 150,
       "title": "Mazmur 150",
       "filename": "0628_MAZMUR150.mp3",
-      "size_bytes": 122880,
-      "sha256": "6a127f7518f4960152b6089a84e46d4501936575efcb71b18a8dc3e750702ddb",
+      "size_bytes": 473046,
+      "sha256": "d4393a64b1cafc5a5eb2207d305ca3bd8baf5917dbafb24af7e8176c84d5f284",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0628_MAZMUR150.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/19_mazmur/19_mzm150.mp3",
+      "duration_seconds": 78.158
     }
   ],
   "images": []

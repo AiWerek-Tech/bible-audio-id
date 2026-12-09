@@ -6,8 +6,8 @@
     "testament": "old",
     "chapters": 2,
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 2
+      "decode_clean": 2,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -20,19 +20,23 @@
       "chapter": 1,
       "title": "Hagai 1",
       "filename": "0910_HAGAI1.mp3",
-      "size_bytes": 552960,
-      "sha256": "d6c5be7080aa527dedda1df8869bf85f2c5254eae416cfd4a97a88896acfce17",
+      "size_bytes": 2055439,
+      "sha256": "9651f1f025dda556f27e046487b177c6bfb05aa415b494a23f4eab912175fd17",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0910_HAGAI1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/37_hagai/37_hag01.mp3",
+      "duration_seconds": 341.89
     },
     {
       "chapter": 2,
       "title": "Hagai 2",
       "filename": "0911_HAGAI2.mp3",
-      "size_bytes": 737280,
-      "sha256": "f7a2816eb562b4266121116f40da2280e4f141522839b5505264851d402e72c8",
+      "size_bytes": 2923123,
+      "sha256": "3d2865617e71d218c090179d420ff3017247dcb682d44b973dcb6632a293012e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0911_HAGAI2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/37_hagai/37_hag02.mp3",
+      "duration_seconds": 486.505
     }
   ],
   "images": []

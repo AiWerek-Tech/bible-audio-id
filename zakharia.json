@@ -6,8 +6,8 @@
     "testament": "old",
     "chapters": 14,
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 14
+      "decode_clean": 14,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -20,127 +20,155 @@
       "chapter": 1,
       "title": "Zakharia 1",
       "filename": "0912_ZAKHARIA1.mp3",
-      "size_bytes": 737280,
-      "sha256": "9bbd261634a23735df51b6d60fabdbfa4d25024bf53c9b1309e507c7b3b952e5",
+      "size_bytes": 2794287,
+      "sha256": "07ee60f3310230201177b903dcccf3df9f10f1a0c65b350596f7be48bdccbb6a",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0912_ZAKHARIA1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/38_zakharia/38_zak01.mp3",
+      "duration_seconds": 465.032
     },
     {
       "chapter": 2,
       "title": "Zakharia 2",
       "filename": "0913_ZAKHARIA2.mp3",
-      "size_bytes": 373258,
-      "sha256": "3f52bbb4949e04eb688a24548cb6cd2f5f8bc5649feef34f4a2c8d34f4276841",
+      "size_bytes": 1389787,
+      "sha256": "c0e651cc70376ebff8141aeedf3913351711268a4289f63905aba9cc8bbe66f5",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0913_ZAKHARIA2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/38_zakharia/38_zak02.mp3",
+      "duration_seconds": 230.948
     },
     {
       "chapter": 3,
       "title": "Zakharia 3",
       "filename": "0914_ZAKHARIA3.mp3",
-      "size_bytes": 342329,
-      "sha256": "2189e6ad142055b5b50f9136976adcf7ef397fd5cbe4faf80a9f4db8f6cc0a85",
+      "size_bytes": 1132429,
+      "sha256": "14cf4df78d95653c401b06da0d8b1f5b7b5db46f95e62d417d64f477817551b6",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0914_ZAKHARIA3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/38_zakharia/38_zak03.mp3",
+      "duration_seconds": 188.055
     },
     {
       "chapter": 4,
       "title": "Zakharia 4",
       "filename": "0915_ZAKHARIA4.mp3",
-      "size_bytes": 406020,
-      "sha256": "bc4d15223478a44ff53bc3c8fba5c40c29dd6ecee43f27a5bdd2a35c3b16617f",
+      "size_bytes": 1402012,
+      "sha256": "29d2ae9c79589869afce7a9e0e736d9ec4eb3469ff07022a55e0bdcc16a23988",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0915_ZAKHARIA4.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/38_zakharia/38_zak04.mp3",
+      "duration_seconds": 232.986
     },
     {
       "chapter": 5,
       "title": "Zakharia 5",
       "filename": "0916_ZAKHARIA5.mp3",
-      "size_bytes": 368640,
-      "sha256": "eb067d3bd07b581a7d3788828707b94cad7753c98e1c29008e9b5be52d16ba02",
+      "size_bytes": 1253428,
+      "sha256": "3140f50000ce11f34c3ea6daf2134c04a8c869bccdb0bf190bf643d442476451",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0916_ZAKHARIA5.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/38_zakharia/38_zak05.mp3",
+      "duration_seconds": 208.222
     },
     {
       "chapter": 6,
       "title": "Zakharia 6",
       "filename": "0917_ZAKHARIA6.mp3",
-      "size_bytes": 430080,
-      "sha256": "f6273ee43ff776d70c361a9b6612d3534f8b8ac5cb7cbc1e82d0f2ae58dd2793",
+      "size_bytes": 1600125,
+      "sha256": "3347920faed35acd5700876a0419d9c97c3f7268be84423a0cbed988956b2d7c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0917_ZAKHARIA6.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/38_zakharia/38_zak06.mp3",
+      "duration_seconds": 266.005
     },
     {
       "chapter": 7,
       "title": "Zakharia 7",
       "filename": "0918_ZAKHARIA7.mp3",
-      "size_bytes": 430080,
-      "sha256": "d378ea16cb1191cad43935297c48b08a680275a5a01e201a74b59c0719396a4f",
+      "size_bytes": 1555142,
+      "sha256": "5ea91201c92723d26e99c1bc1f9e25ac2d073ccf6f0566e7a15a16b312b729a2",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0918_ZAKHARIA7.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/38_zakharia/38_zak07.mp3",
+      "duration_seconds": 258.508
     },
     {
       "chapter": 8,
       "title": "Zakharia 8",
       "filename": "0919_ZAKHARIA8.mp3",
-      "size_bytes": 737280,
-      "sha256": "b9fa13cb6992c0b902d4b249a694870ddaff64ff6ffcd551f370c75530be1b2c",
+      "size_bytes": 2845069,
+      "sha256": "8c0c7ab42ad9d34fb4259846697f2159edae56c7572a2987f1cfec33947c392a",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0919_ZAKHARIA8.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/38_zakharia/38_zak08.mp3",
+      "duration_seconds": 473.495
     },
     {
       "chapter": 9,
       "title": "Zakharia 9",
       "filename": "0920_ZAKHARIA9.mp3",
-      "size_bytes": 614400,
-      "sha256": "cba7ca10e765ef5dbc4ebf31015c690753f306e0021c4ca17380a63077e2976f",
+      "size_bytes": 2402293,
+      "sha256": "132a1f933976ab737f865d3d3cc5ac277415d4a8d0aa06b7ca91b7b137db5d11",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0920_ZAKHARIA9.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/38_zakharia/38_zak09.mp3",
+      "duration_seconds": 399.7
     },
     {
       "chapter": 10,
       "title": "Zakharia 10",
       "filename": "0921_ZAKHARIA10.mp3",
-      "size_bytes": 552960,
-      "sha256": "ee79459978f0c33cc0b35d9979def6c9f73b45096ac39d6124d2083d1993ec9a",
+      "size_bytes": 1979110,
+      "sha256": "3a58cd25f30140e6a5fca275e66f7c2920fc8c00325d169093d18f2de7870eb9",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0921_ZAKHARIA10.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/38_zakharia/38_zak10.mp3",
+      "duration_seconds": 329.169
     },
     {
       "chapter": 11,
       "title": "Zakharia 11",
       "filename": "0922_ZAKHARIA11.mp3",
-      "size_bytes": 614400,
-      "sha256": "1a20042122feb9dfa6ddbee6a3a68cb62ebb304fa392cba28ef8e480658c9a57",
+      "size_bytes": 2293206,
+      "sha256": "6b225750588052d0ea3a4c96fb49043c2f8ec6332fc3268da9b43ead646eab6f",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0922_ZAKHARIA11.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/38_zakharia/38_zak11.mp3",
+      "duration_seconds": 381.518
     },
     {
       "chapter": 12,
       "title": "Zakharia 12",
       "filename": "0923_ZAKHARIA12.mp3",
-      "size_bytes": 552960,
-      "sha256": "f4a8501d59d33914ee78660157699e607e182c229727553ceadc0edd21f13701",
+      "size_bytes": 2088824,
+      "sha256": "094f4ac1a63ec3cf5af10bfa57ea210f34ff8b80d0f70350aec9ebdb29953351",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0923_ZAKHARIA12.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/38_zakharia/38_zak12.mp3",
+      "duration_seconds": 347.455
     },
     {
       "chapter": 13,
       "title": "Zakharia 13",
       "filename": "0924_ZAKHARIA13.mp3",
-      "size_bytes": 430080,
-      "sha256": "b80236297f6a32a3db7895c5619b8661ee88d058037015ac5030c344252b50a6",
+      "size_bytes": 1507495,
+      "sha256": "2ddad3962484d0ff1b568419206b9b2c63b8eff3d67a4190498e975bbef73686",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0924_ZAKHARIA13.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/38_zakharia/38_zak13.mp3",
+      "duration_seconds": 250.566
     },
     {
       "chapter": 14,
       "title": "Zakharia 14",
       "filename": "0925_ZAKHARIA14.mp3",
-      "size_bytes": 798720,
-      "sha256": "00f1abd020fdecb978d5630452f366ddc87473b6a8e58147b83e459852f06487",
+      "size_bytes": 3076723,
+      "sha256": "c5f8f853f82f7b3ab67ccfe7c1923106b3a6fed91f6c88c62c88151813b5a7cd",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0925_ZAKHARIA14.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/38_zakharia/38_zak14.mp3",
+      "duration_seconds": 512.105
     }
   ],
   "images": []

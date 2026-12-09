@@ -6,8 +6,8 @@
     "testament": "old",
     "chapters": 14,
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 14
+      "decode_clean": 14,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -20,128 +20,156 @@
       "chapter": 1,
       "title": "Hosea 1",
       "filename": "0863_HOSEA1.mp3",
-      "size_bytes": 548798,
-      "sha256": "663d13e2a2eff5fe08c6ed16386e7646a816dc4c7167b1810aad543f7d9d3d91",
+      "size_bytes": 1947136,
+      "sha256": "fdb50de2a7eef647e230f7efdec116b792d714d086bf3d34a2828e40c08a2309",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0863_HOSEA1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/28_hosea/28_hos01.mp3",
+      "duration_seconds": 323.84
     },
     {
       "chapter": 2,
       "title": "Hosea 2",
       "filename": "0864_HOSEA2.mp3",
-      "size_bytes": 737280,
-      "sha256": "b9acbd722218538b98d2510e1cf8d7b77b027095bb08406a45c6ed3f531cb52a",
+      "size_bytes": 2813565,
+      "sha256": "e28ea942ae13473a33beb7121706ba30b590e4db21be184148880f63af4338c5",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0864_HOSEA2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/28_hosea/28_hos02.mp3",
+      "duration_seconds": 468.245
     },
     {
       "chapter": 3,
       "title": "Hosea 3",
       "filename": "0865_HOSEA3.mp3",
-      "size_bytes": 245760,
-      "sha256": "d683db6d3add10facf2a4340c7b6701379b4c2daa44d786929a863487c3aa30b",
+      "size_bytes": 718022,
+      "sha256": "5b3057a748f8b585ff0acb31ca4f55c31e68812b83e9f7dfb4c332ed7b961db0",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0865_HOSEA3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/28_hosea/28_hos03.mp3",
+      "duration_seconds": 118.988
     },
     {
       "chapter": 4,
       "title": "Hosea 4",
       "filename": "0866_HOSEA4.mp3",
-      "size_bytes": 626433,
-      "sha256": "0650e4caddc06c96ac0c2e33e54853e202c45eed5d76e992b63f4e5bc0b78357",
+      "size_bytes": 2222048,
+      "sha256": "197a3ab036f65e1e26cd105d39b0a2408ff3bf667be9401bd4d5e8d1a836d5da",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0866_HOSEA4.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/28_hosea/28_hos04.mp3",
+      "duration_seconds": 369.659
     },
     {
       "chapter": 5,
       "title": "Hosea 5",
       "filename": "0867_HOSEA1.mp3",
-      "size_bytes": 491520,
-      "sha256": "566f68d3a994d539a97fa6e84b8569bf0f53e7d0b94bb11c306b55cf36031359",
+      "size_bytes": 1749807,
+      "sha256": "2059c8dec9286cc732a66e739435cd12b7b4e59428561e34c3bd5a69294e7330",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0867_HOSEA1.mp3",
       "filename_note": "Nama sumber berakhiran pasal 1; nomor track berurutan menunjukkan pasal 5.",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/28_hosea/28_hos05.mp3",
+      "duration_seconds": 290.952
     },
     {
       "chapter": 6,
       "title": "Hosea 6",
       "filename": "0868_HOSEA6.mp3",
-      "size_bytes": 369493,
-      "sha256": "ec38a25c6e6d9b8999b472f5d61cd75c531e14ea591031e1d52c3fb1d8b2536d",
+      "size_bytes": 1142617,
+      "sha256": "c59d4367c9ca3fb4f85a4eceefdc384561f12915faeac095676f160ca63763b6",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0868_HOSEA6.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/28_hosea/28_hos06.mp3",
+      "duration_seconds": 189.754
     },
     {
       "chapter": 7,
       "title": "Hosea 7",
       "filename": "0869_HOSEA7.mp3",
-      "size_bytes": 491520,
-      "sha256": "bc485fc9ec0eb99789de863152ee4a932cb8629c32e5d57d97f648917641a729",
+      "size_bytes": 1910773,
+      "sha256": "e55d0ba3634c2dc1e74bd5873823f79feead449ee7958a5001b4b52e97cf3bba",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0869_HOSEA7.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/28_hosea/28_hos07.mp3",
+      "duration_seconds": 317.779
     },
     {
       "chapter": 8,
       "title": "Hosea 8",
       "filename": "0870_HOSEA8.mp3",
-      "size_bytes": 450159,
-      "sha256": "3b5b987eecb8d1d32c218381e368c275bdb583eb317bb45d54676c874dc77da1",
+      "size_bytes": 1664386,
+      "sha256": "d145856d0a3c7ee00b6474f7d0e1d82b662fa10a355e3fb6c495147e0f60c58f",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0870_HOSEA8.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/28_hosea/28_hos08.mp3",
+      "duration_seconds": 276.715
     },
     {
       "chapter": 9,
       "title": "Hosea 9",
       "filename": "0871_HOSEA9.mp3",
-      "size_bytes": 614400,
-      "sha256": "746ab5fa142aa680abf7108b8cb12785c28bd6f8f6c1a95049d3394563e9abfe",
+      "size_bytes": 2392419,
+      "sha256": "7424b1119090cb3dbd7d87f445bcba8a0d8046cdfa8d10ba530e77a44784b5b9",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0871_HOSEA9.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/28_hosea/28_hos09.mp3",
+      "duration_seconds": 398.054
     },
     {
       "chapter": 10,
       "title": "Hosea 10",
       "filename": "0872_HOSEA10.mp3",
-      "size_bytes": 552960,
-      "sha256": "5c88167b493f0ae943ba48e4cdd8ec212c2574f786c294690a5b1127a9d5d5a8",
+      "size_bytes": 2151988,
+      "sha256": "ec1b793ce17dc0647ecc76ef8f9351a216fec5c153ac54f97f1dc313513a0f98",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0872_HOSEA10.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/28_hosea/28_hos10.mp3",
+      "duration_seconds": 357.982
     },
     {
       "chapter": 11,
       "title": "Hosea 11",
       "filename": "0873_HOSEA11.mp3",
-      "size_bytes": 368640,
-      "sha256": "f17a5b41e4c270888960434fc96b1bc8ffbd491178b6f2ce5382ca30df898dbb",
+      "size_bytes": 1383204,
+      "sha256": "fe7fc00a45093893f5ec107356a6e980b14a9f6ccad8a5bfe5962abca227df58",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0873_HOSEA11.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/28_hosea/28_hos11.mp3",
+      "duration_seconds": 229.851
     },
     {
       "chapter": 12,
       "title": "Hosea 12",
       "filename": "0874_HOSEA12.mp3",
-      "size_bytes": 483598,
-      "sha256": "ec84aa00c0a1953ef57578cb82cc19aaa1422c1973d0479c6d18fba37ad26a24",
+      "size_bytes": 1676925,
+      "sha256": "22591d52c723353774bf9325aa4501854ed64861b0cfce8b04ba8e7186c07c31",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0874_HOSEA12.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/28_hosea/28_hos12.mp3",
+      "duration_seconds": 278.805
     },
     {
       "chapter": 13,
       "title": "Hosea 13",
       "filename": "0875_HOSEA13.mp3",
-      "size_bytes": 491520,
-      "sha256": "1e6e10308bf31820ab8a6468c5e04cbab1f41ba980f87b4e2b51deff408a3959",
+      "size_bytes": 1804664,
+      "sha256": "9439ef326907f3dac818f5c3b0b4e8f105873386993dd6a2843d32082b85bd9d",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0875_HOSEA13.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/28_hosea/28_hos13.mp3",
+      "duration_seconds": 300.095
     },
     {
       "chapter": 14,
       "title": "Hosea 14",
       "filename": "0876_HOSEA14.mp3",
-      "size_bytes": 430080,
-      "sha256": "4f8beaeb6772c99ccb4731fb121ce8cf40f66d3fd572e31b3fb2cabb7d454419",
+      "size_bytes": 1432889,
+      "sha256": "f4cf5237639c1f508035fc51fe6cb3c697eb0044bb45dda16b79365e3c9bc529",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0876_HOSEA14.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/28_hosea/28_hos14.mp3",
+      "duration_seconds": 238.132
     }
   ],
   "images": []

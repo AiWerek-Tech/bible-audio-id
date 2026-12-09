@@ -6,8 +6,8 @@
     "testament": "old",
     "chapters": 9,
     "audio_quality": {
-      "decode_clean": 1,
-      "needs_repair": 8
+      "decode_clean": 9,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -20,55 +20,67 @@
       "chapter": 1,
       "title": "Amos 1",
       "filename": "0880_AMOS1.mp3",
-      "size_bytes": 552960,
-      "sha256": "5e5750076fc839c861105be65b1475e23db69b168e6e000212db863d65ce79c6",
+      "size_bytes": 2068919,
+      "sha256": "9ec4e0d9a9ada804bfeefefbfaf31b26feacbba08b97fd47549a735f15b6d9d1",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0880_AMOS1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/30_amos/30_amo01.mp3",
+      "duration_seconds": 344.137
     },
     {
       "chapter": 2,
       "title": "Amos 2",
       "filename": "0881_AMOS2.mp3",
-      "size_bytes": 491520,
-      "sha256": "e7c760f4dc15a409eb715bc550e72a546288361c61b25de7a574173011c1396c",
+      "size_bytes": 1830682,
+      "sha256": "810be6ae3c271be8ffcfa4bc0ad849c9205cd9a446dde2c32d8aa334f2ab7d21",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0881_AMOS2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/30_amos/30_amo02.mp3",
+      "duration_seconds": 304.431
     },
     {
       "chapter": 3,
       "title": "Amos 3",
       "filename": "0882_AMOS3.mp3",
-      "size_bytes": 430080,
-      "sha256": "1dc11bf5951452f53cdf78b3e3f4ebcf76d18b51efe8392c4d48be4ac5e18846",
+      "size_bytes": 1639622,
+      "sha256": "b16b5ac141ce5a7a25c822d018f753881257445f044d1fe2fd1a2fde503d11d4",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0882_AMOS3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/30_amos/30_amo03.mp3",
+      "duration_seconds": 272.588
     },
     {
       "chapter": 4,
       "title": "Amos 4",
       "filename": "0883_AMOS4.mp3",
-      "size_bytes": 578890,
-      "sha256": "01a39d1ea44a8bcde47022a27fe51eba1d8cc3f7cda9db5d5f8698c635243bf1",
+      "size_bytes": 1958421,
+      "sha256": "9a58b144309384ac3fec0b7a97f2e94f644dcc11b72e21cf7884412906cf76cb",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0883_AMOS4.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/30_amos/30_amo04.mp3",
+      "duration_seconds": 325.721
     },
     {
       "chapter": 5,
       "title": "Amos 5",
       "filename": "0884_AMOS5.mp3",
-      "size_bytes": 861848,
-      "sha256": "9fd97b8a5b57deedd9295577c655dfbcbcc36e2974df6f5d2be900d59649ebd4",
+      "size_bytes": 3293330,
+      "sha256": "ba52d71cba1d8369b99a1ccb9e41b442ee4aef69988ab2238dcc7724055c0bb5",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0884_AMOS5.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/30_amos/30_amo05.mp3",
+      "duration_seconds": 548.206
     },
     {
       "chapter": 6,
       "title": "Amos 6",
       "filename": "0885_AMOS6.mp3",
-      "size_bytes": 491520,
-      "sha256": "5fd67c3878c5d234de654f619a8246c909f71b4cb6dac2cbb9c8307c07103d2a",
+      "size_bytes": 1885539,
+      "sha256": "8290437043973fd3d39f21e6211c4b517a1a99aeb98ad87a964c060d5511217a",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0885_AMOS6.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/30_amos/30_amo06.mp3",
+      "duration_seconds": 313.574
     },
     {
       "chapter": 7,
@@ -84,19 +96,23 @@
       "chapter": 8,
       "title": "Amos 8",
       "filename": "0887_AMOS8.mp3",
-      "size_bytes": 491520,
-      "sha256": "3f9a2173877c2a2d36fe0ed2994ff2ee169bde6a78650a0e894920935ea4f53a",
+      "size_bytes": 1742284,
+      "sha256": "475e22804a99ff6ea68adbfb75947545aa562a2aa0b9ad92db6b6b768e6e9df4",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0887_AMOS8.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/30_amos/30_amo08.mp3",
+      "duration_seconds": 289.698
     },
     {
       "chapter": 9,
       "title": "Amos 9",
       "filename": "0888_AMOS9.mp3",
-      "size_bytes": 614400,
-      "sha256": "a56a5db7f6bc507569a7c2baae05541810e3351694b13d86c63ec885c770abef",
+      "size_bytes": 2289758,
+      "sha256": "2385be963a3924e46cabb253966dd90685f01b66146e18f3e41e1a0e166825a5",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0888_AMOS9.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/30_amos/30_amo09.mp3",
+      "duration_seconds": 380.944
     }
   ],
   "images": []

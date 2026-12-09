@@ -6,8 +6,8 @@
     "testament": "old",
     "chapters": 8,
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 8
+      "decode_clean": 8,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -20,73 +20,89 @@
       "chapter": 1,
       "title": "Kidung Agung 1",
       "filename": "0672_KIDUNGAGUNG1.mp3",
-      "size_bytes": 565940,
-      "sha256": "3087aea8e07d97a4267785c057dbb07065c9d5c21fa9d61c317a3e7699efbc56",
+      "size_bytes": 2199322,
+      "sha256": "ca9ee5e78a958333436106d099a68fb1054e67bbe85caada8873e32d2630a5e9",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0672_KIDUNGAGUNG1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/22_kidung/22_kid01.mp3",
+      "duration_seconds": 365.871
     },
     {
       "chapter": 2,
       "title": "Kidung Agung 2",
       "filename": "0673_KIDUNGAGUNG2.mp3",
-      "size_bytes": 491520,
-      "sha256": "41acedf88d21557f25990a2655a91245b3f6f5c1023e8f4c0ed80befe0234675",
+      "size_bytes": 1753098,
+      "sha256": "576b66bc53d33eee8892c5cb1fe0d1e34e5224e64ad76b6228f93e09794a6099",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0673_KIDUNGAGUNG2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/22_kidung/22_kid02.mp3",
+      "duration_seconds": 291.5
     },
     {
       "chapter": 3,
       "title": "Kidung Agung 3",
       "filename": "0674_KIDUNGAGUNG3.mp3",
-      "size_bytes": 368640,
-      "sha256": "ef8a882d4717e5f4906803a27b6b2a4056f3f3b5c237cf600ed3db89e27b04c8",
+      "size_bytes": 1229134,
+      "sha256": "e25cc439d40a89eb5cbf2a0b7aef793fd3afad10546efbec6bde373bc7e838ac",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0674_KIDUNGAGUNG3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/22_kidung/22_kid03.mp3",
+      "duration_seconds": 204.173
     },
     {
       "chapter": 4,
       "title": "Kidung Agung 4",
       "filename": "0675_KIDUNGAGUNG4.mp3",
-      "size_bytes": 491520,
-      "sha256": "446adaccace33d598f587dc18caccfb4b3405d3addef33f1b740a8f78ee1dad4",
+      "size_bytes": 1723162,
+      "sha256": "afe83f7df14d7ef83d4b4881a34fde3cf1063fdd9b46c36d2e45acc931adba69",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0675_KIDUNGAGUNG4.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/22_kidung/22_kid04.mp3",
+      "duration_seconds": 286.511
     },
     {
       "chapter": 5,
       "title": "Kidung Agung 5",
       "filename": "0676_KIDUNGAGUNG5.mp3",
-      "size_bytes": 614400,
-      "sha256": "0df8b65540496df57f131f76d855730f09c7e50a2131e1ef12adbd9e4645c755",
+      "size_bytes": 2270793,
+      "sha256": "53587a7e741a85a23f0599996a3cb0f0e9e170f1d496a36013e915cc7eb7cf4e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0676_KIDUNGAGUNG5.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/22_kidung/22_kid05.mp3",
+      "duration_seconds": 377.783
     },
     {
       "chapter": 6,
       "title": "Kidung Agung 6",
       "filename": "0677_KIDUNGAGUNG6.mp3",
-      "size_bytes": 368640,
-      "sha256": "a468f696f4db8079462482399d7c9a4ebfa30a2c74fc109fe3022a3540b059d5",
+      "size_bytes": 1380070,
+      "sha256": "ff4eb9ea01dc200261be04ca46948fb0fba2c5f8bad331490a587b851445a684",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0677_KIDUNGAGUNG6.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/22_kidung/22_kid06.mp3",
+      "duration_seconds": 229.329
     },
     {
       "chapter": 7,
       "title": "Kidung Agung 7",
       "filename": "0678_KIDUNGAGUNG7.mp3",
-      "size_bytes": 401264,
-      "sha256": "7941bae34a4d07ef74e63ca99941542fdec2ad338ba8575074127ac407cac84f",
+      "size_bytes": 1400288,
+      "sha256": "5f85866fbc3dbc63b06ebc8152bc9700013b00ad34539a87ef5c7a39d56d52c3",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0678_KIDUNGAGUNG7.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/22_kidung/22_kid07.mp3",
+      "duration_seconds": 232.699
     },
     {
       "chapter": 8,
       "title": "Kidung Agung 8",
       "filename": "0679_KIDUNGAGUNG8.mp3",
-      "size_bytes": 491520,
-      "sha256": "e1d350e35142afd86c9161b5cdd86aa26f9f86ce469857af39ab0e10ac27578d",
+      "size_bytes": 1799335,
+      "sha256": "2516051ec33e72b3e4d7fd791ef00cbf5f2cab5c785dd0f6c9d4b7f0b6aaef4b",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0679_KIDUNGAGUNG8.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/22_kidung/22_kid08.mp3",
+      "duration_seconds": 299.207
     }
   ],
   "images": []

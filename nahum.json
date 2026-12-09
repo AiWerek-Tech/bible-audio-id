@@ -6,8 +6,8 @@
     "testament": "old",
     "chapters": 3,
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 3
+      "decode_clean": 3,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -20,28 +20,34 @@
       "chapter": 1,
       "title": "Nahum 1",
       "filename": "0901_NAHUM1.mp3",
-      "size_bytes": 552960,
-      "sha256": "dc4a3281bdd0c071842125a68d9d2c76b16f070c563070a32a8745668fb38e6b",
+      "size_bytes": 2058261,
+      "sha256": "d4756dba0148f1f56c5908884128507f0dfdb5d27f677477b8a0d4295900dc22",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0901_NAHUM1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/34_nahum/34_nah01.mp3",
+      "duration_seconds": 342.361
     },
     {
       "chapter": 2,
       "title": "Nahum 2",
       "filename": "0902_NAHUM2.mp3",
-      "size_bytes": 430080,
-      "sha256": "ae1b3ebcdfbf90573b0374234e4d1078ffb6332ef55f8c36342ddbdf7327ac71",
+      "size_bytes": 1603573,
+      "sha256": "31ac7d9a28cd619d86c1e64262aad112b9200f67a3aa81c65125c003073584ae",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0902_NAHUM2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/34_nahum/34_nah02.mp3",
+      "duration_seconds": 266.579
     },
     {
       "chapter": 3,
       "title": "Nahum 3",
       "filename": "0903_NAHUM3.mp3",
-      "size_bytes": 675840,
-      "sha256": "e6cdb03c9f5e30b40ec0ac0ff2da4d9514969e72481e2c0926ceae299bb0ece2",
+      "size_bytes": 2607929,
+      "sha256": "4339c0e96a629341be935327d9c3494c64ac7cec651774c46eecc03f5c7f56dd",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0903_NAHUM3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/34_nahum/34_nah03.mp3",
+      "duration_seconds": 433.972
     }
   ],
   "images": []

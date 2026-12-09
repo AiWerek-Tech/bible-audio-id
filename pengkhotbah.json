@@ -6,8 +6,8 @@
     "testament": "old",
     "chapters": 12,
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 12
+      "decode_clean": 12,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -20,109 +20,133 @@
       "chapter": 1,
       "title": "Pengkhotbah 1",
       "filename": "0660_PENGKOTBAH1.mp3",
-      "size_bytes": 737280,
-      "sha256": "604f563e5215eacef4ce9e2e82ac2c4d477ea0ef48b7a8dba25965255ac9ad94",
+      "size_bytes": 2987070,
+      "sha256": "7f87618d95bc36cbab4eb4f14dc8f0b3a9f02e4c5a4761bfc3b7d4713b8e3e15",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0660_PENGKOTBAH1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/21_pengkhotbah/21_pkh01.mp3",
+      "duration_seconds": 497.162
     },
     {
       "chapter": 2,
       "title": "Pengkhotbah 2",
       "filename": "0661_PENGKOTBAH2.mp3",
-      "size_bytes": 983040,
-      "sha256": "dbab60a2e7e179da1316727d63dc18bdf14f89bf86ca4e1c591a5fe3526fd5e0",
+      "size_bytes": 3826385,
+      "sha256": "2b165bb1279fcdf3bc51d1d5d5de96b7de1d0d2801b6dffba6a4576d8d7cf835",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0661_PENGKOTBAH2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/21_pengkhotbah/21_pkh02.mp3",
+      "duration_seconds": 637.048
     },
     {
       "chapter": 3,
       "title": "Pengkhotbah 3",
       "filename": "0662_PENGKOTBAH3.mp3",
-      "size_bytes": 860160,
-      "sha256": "f5f46f45245662db68ba11be60e17144b424b64854851ae474a3595efd7dbbd7",
+      "size_bytes": 3414329,
+      "sha256": "1304b7a77d842ad88ab203ede894d37733609ec70645093a1ddeddb3468332d0",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0662_PENGKOTBAH3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/21_pengkhotbah/21_pkh03.mp3",
+      "duration_seconds": 568.372
     },
     {
       "chapter": 4,
       "title": "Pengkhotbah 4",
       "filename": "0663_PENGKOTBAH4.mp3",
-      "size_bytes": 614400,
-      "sha256": "464c1ac7bdd32204e80bcfc6e8bd59fdad70edfb32d73bce8601b84611214338",
+      "size_bytes": 2338189,
+      "sha256": "98a301a9b95fab490eefd632d02948bba975cd8788277ae716a96090754132f8",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0663_PENGKOTBAH4.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/21_pengkhotbah/21_pkh04.mp3",
+      "duration_seconds": 389.015
     },
     {
       "chapter": 5,
       "title": "Pengkhotbah 5",
       "filename": "0664_PENGKOTBAH5.mp3",
-      "size_bytes": 675840,
-      "sha256": "c8ee6dfffe0372050c7b5543c4554ff7fed2324516687e94c089781e525d7335",
+      "size_bytes": 2594920,
+      "sha256": "23776f6b3efdee1f2f70126f991b5c38c95bc1cec1d77e246196ac868b4a8879",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0664_PENGKOTBAH5.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/21_pengkhotbah/21_pkh05.mp3",
+      "duration_seconds": 431.804
     },
     {
       "chapter": 6,
       "title": "Pengkhotbah 6",
       "filename": "0665_PENGKOTBAH6.mp3",
-      "size_bytes": 430080,
-      "sha256": "88cda7b235e1a47b86bec74b63d41e06523b11b1618d5f1c682d095ff921d4c7",
+      "size_bytes": 1569875,
+      "sha256": "cf89b1e5d19be5d6d8efd9437a5e7be157707bfdd2f2ef261e667c58550932ac",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0665_PENGKOTBAH6.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/21_pengkhotbah/21_pkh06.mp3",
+      "duration_seconds": 260.963
     },
     {
       "chapter": 7,
       "title": "Pengkhotbah 7",
       "filename": "0666_PENGKOTBAH7.mp3",
-      "size_bytes": 798720,
-      "sha256": "df1860a34c2e25c858cdbbd57b0610c1c14421850a126731f808cfa344ce758b",
+      "size_bytes": 3187064,
+      "sha256": "1d0290afb0b5e5ec64f084ddcc01835a6085f95d8fa1507983e866b5c3ec4602",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0666_PENGKOTBAH7.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/21_pengkhotbah/21_pkh07.mp3",
+      "duration_seconds": 530.495
     },
     {
       "chapter": 8,
       "title": "Pengkhotbah 8",
       "filename": "0667_PENGKOTBAH8.mp3",
-      "size_bytes": 614400,
-      "sha256": "e2c1024e03f3cbdb1f367bad1c8f77b966255985b25fa0dc067d26388ee4232f",
+      "size_bytes": 2331292,
+      "sha256": "fc25ec8a306d9339d808fbd17d17bc43534f53df3f9fdeac1f3ba6297fc90ea1",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0667_PENGKOTBAH8.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/21_pengkhotbah/21_pkh08.mp3",
+      "duration_seconds": 387.866
     },
     {
       "chapter": 9,
       "title": "Pengkhotbah 9",
       "filename": "0668_PENGKOTBAH9.mp3",
-      "size_bytes": 675840,
-      "sha256": "941bf2581f2c483dc9cd26e4b94cf48dfb1f93d02e8b4d8436befda3beaf9646",
+      "size_bytes": 2717957,
+      "sha256": "ac52f97d694de12887da2393d0f376b6cfc1506adb3cdf128570219b7212338d",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0668_PENGKOTBAH9.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/21_pengkhotbah/21_pkh09.mp3",
+      "duration_seconds": 452.31
     },
     {
       "chapter": 10,
       "title": "Pengkhotbah 10",
       "filename": "0669_PENGKOTBAH10.mp3",
-      "size_bytes": 540367,
-      "sha256": "0117d2c109d8dd9a6184bb3ba6451ec3a5f6868b6c5ab4513b5c0dbf351f4ccb",
+      "size_bytes": 1943844,
+      "sha256": "9a71dbcdf3c4191a14fe873ef77e3f82901cbe74bc4757486493e7457de53850",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0669_PENGKOTBAH10.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/21_pengkhotbah/21_pkh10.mp3",
+      "duration_seconds": 323.291
     },
     {
       "chapter": 11,
       "title": "Pengkhotbah 11",
       "filename": "0670_PENGKOTBAH11.mp3",
-      "size_bytes": 368640,
-      "sha256": "f06f2a6858c4da79c6b0fd0ebfca8a4470c1fd1533702581207c379b38c86ece",
+      "size_bytes": 1277722,
+      "sha256": "ace6f9644784e2125489437f4c09cfca8679758092e5434ee4653281b9be4869",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0670_PENGKOTBAH11.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/21_pengkhotbah/21_pkh11.mp3",
+      "duration_seconds": 212.271
     },
     {
       "chapter": 12,
       "title": "Pengkhotbah 12",
       "filename": "0671_PENGKOTBAH12.mp3",
-      "size_bytes": 491520,
-      "sha256": "9c29ff32099f646fe2a117c78b40a5e23f42d3335d47aed1df86459318284052",
+      "size_bytes": 1828488,
+      "sha256": "5add2fb0a460d3c56a981e93affd10fe2784f5a9d91ecdab956935eb7c00cef1",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0671_PENGKOTBAH12.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/21_pengkhotbah/21_pkh12.mp3",
+      "duration_seconds": 304.065
     }
   ],
   "images": [

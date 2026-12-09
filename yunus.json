@@ -6,8 +6,8 @@
     "testament": "old",
     "chapters": 4,
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 4
+      "decode_clean": 4,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -20,37 +20,45 @@
       "chapter": 1,
       "title": "Yunus 1",
       "filename": "0890_YUNUS1.mp3",
-      "size_bytes": 552960,
-      "sha256": "ac84baa8099e0b8d37e2666a187304a3b91ea74fe6f873fd388a07a3adfa9328",
+      "size_bytes": 2133807,
+      "sha256": "449fe664cc972553c312ffcf70bba195e39844a798110e7bcaf8e833df9b2bf0",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0890_YUNUS1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/32_yunus/32_yun01.mp3",
+      "duration_seconds": 354.952
     },
     {
       "chapter": 2,
       "title": "Yunus 2",
       "filename": "0891_YUNUS2.mp3",
-      "size_bytes": 323936,
-      "sha256": "30c6072ec94fa9dd9dd039faa15c4b36cd29ac131026505cbf3af897f83ca1c1",
+      "size_bytes": 1125532,
+      "sha256": "b3cfca4af89888123cf9a7c2cb57317d8269258e12dd8302bf78bee35c7a0b70",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0891_YUNUS2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/32_yunus/32_yun02.mp3",
+      "duration_seconds": 186.906
     },
     {
       "chapter": 3,
       "title": "Yunus 3",
       "filename": "0892_YUNUS3.mp3",
-      "size_bytes": 370329,
-      "sha256": "8dd84a0e69fc65dba18402cbb537c69dd97132daa7af08471b5729deef30a7bd",
+      "size_bytes": 1142930,
+      "sha256": "b7ed48dbf4fd99192f9d21b65a0ad55af29f191b7c8b7a3c00c06d3040e09f32",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0892_YUNUS3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/32_yunus/32_yun03.mp3",
+      "duration_seconds": 189.806
     },
     {
       "chapter": 4,
       "title": "Yunus 4",
       "filename": "0893_YUNUS4.mp3",
-      "size_bytes": 430080,
-      "sha256": "66a02e6d6891db8ffb1676e7e7682c777badc9a55f6f5cc3ab9039be85a6dd8a",
+      "size_bytes": 1478656,
+      "sha256": "8737afde7c2a8d92dd79d6c91e67a0e93498f2c33fd004446cf63012c626ee15",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0893_YUNUS4.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/32_yunus/32_yun04.mp3",
+      "duration_seconds": 245.76
     }
   ],
   "images": []

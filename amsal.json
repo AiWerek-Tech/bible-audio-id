@@ -6,8 +6,8 @@
     "testament": "old",
     "chapters": 31,
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 31
+      "decode_clean": 31,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -20,280 +20,342 @@
       "chapter": 1,
       "title": "Amsal 1",
       "filename": "0629_AMSAL1.mp3",
-      "size_bytes": 798720,
-      "sha256": "2d65707b706a8cf1f8d64bd65a529a41d209a6bc7959f46bb657c20a95ad4e71",
+      "size_bytes": 2132083,
+      "sha256": "ee4330b5c072affd903f38dec3439df4ee38a3e7fd448983d91a212fcccf9938",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0629_AMSAL1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams01.mp3",
+      "duration_seconds": 354.664
     },
     {
       "chapter": 2,
       "title": "Amsal 2",
       "filename": "0630_AMSAL2.mp3",
-      "size_bytes": 552960,
-      "sha256": "adb197382ebf34abeb4a9a3b841a2c6e7ad7b56103848ed7828fc421505b99e5",
+      "size_bytes": 1224119,
+      "sha256": "002c6d825e43a9dd16dd9fc0ab0d278f8e36e7c0a9d1a04f56863f7b75b31dee",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0630_AMSAL2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams02.mp3",
+      "duration_seconds": 203.337
     },
     {
       "chapter": 3,
       "title": "Amsal 3",
       "filename": "0631_AMSAL3.mp3",
-      "size_bytes": 798720,
-      "sha256": "6c06df45b2aaeb379257787bbb85bede50a86c59dcf2e1c45647d40d80ec1f4e",
+      "size_bytes": 2249007,
+      "sha256": "5ebdb75c32ee0bb79c81b8cb1d03eb0294a0583c205177a78efd841c5d93e91b",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0631_AMSAL3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams03.mp3",
+      "duration_seconds": 374.152
     },
     {
       "chapter": 4,
       "title": "Amsal 4",
       "filename": "0632_AMSAL4.mp3",
-      "size_bytes": 675840,
-      "sha256": "ad03e423e205b223e23322394517bbe7f1a49a528dab30935954e5cc3c6ddc58",
+      "size_bytes": 1773474,
+      "sha256": "b7e7044dd671f9196bb8b4dcfd49a90485c46ed63017c7a8b98303c6698b1c85",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0632_AMSAL4.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams04.mp3",
+      "duration_seconds": 294.896
     },
     {
       "chapter": 5,
       "title": "Amsal 5",
       "filename": "0633_AMSAL5.mp3",
-      "size_bytes": 614400,
-      "sha256": "d97c4cf7e03708c90032a871b78f7d8e85146b518cae2bbe7b5ffc1e0a6b3347",
+      "size_bytes": 1460161,
+      "sha256": "a520fd6353cd359f2ec7924a6fbeb16f88d22d40eee6469f414483de6b13d6c2",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0633_AMSAL5.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams05.mp3",
+      "duration_seconds": 242.678
     },
     {
       "chapter": 6,
       "title": "Amsal 6",
       "filename": "0634_AMSAL6.mp3",
-      "size_bytes": 798720,
-      "sha256": "0dfb6a2ecec4e3c99f871e24e4e35aac191a490560a29c931b3c47639e96a4cb",
+      "size_bytes": 2203867,
+      "sha256": "ed591598084aa3617e74e91c90f1ec3f0ccb3c9c0d98c9655c3aa709bbacc4e2",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0634_AMSAL6.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams06.mp3",
+      "duration_seconds": 366.628
     },
     {
       "chapter": 7,
       "title": "Amsal 7",
       "filename": "0635_AMSAL7.mp3",
-      "size_bytes": 675840,
-      "sha256": "4edfa9f784e9a0cdf85404432833fe1d40ab94a729c06067bf772f86cf54bf28",
+      "size_bytes": 1629905,
+      "sha256": "6a147c48964fce16957c1b69b959a95840532fcea9a17205d06dfaa71a3fd708",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0635_AMSAL7.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams07.mp3",
+      "duration_seconds": 270.968
     },
     {
       "chapter": 8,
       "title": "Amsal 8",
       "filename": "0636_AMSAL8.mp3",
-      "size_bytes": 798720,
-      "sha256": "9b9032820f0ee0949f61113e6d8d26584a0718958f7aeebbf15355f73c240864",
+      "size_bytes": 2328315,
+      "sha256": "d930c51b89f3a3742deb80191163fc1d48373e74e376de8c7e03596c633f7afa",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0636_AMSAL8.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams08.mp3",
+      "duration_seconds": 387.37
     },
     {
       "chapter": 9,
       "title": "Amsal 9",
       "filename": "0637_AMSAL9.mp3",
-      "size_bytes": 552960,
-      "sha256": "c4491edb33f06558df5b9d47794fb2f019d7fc4caca477e3eaa3687e66cc0e54",
+      "size_bytes": 1152177,
+      "sha256": "5b5c7f8aa4092dabdb43f23d194703eb6104383ea44de5ef3a34667ef45b35f5",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0637_AMSAL9.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams09.mp3",
+      "duration_seconds": 191.347
     },
     {
       "chapter": 10,
       "title": "Amsal 10",
       "filename": "0638_AMSAL10.mp3",
-      "size_bytes": 798720,
-      "sha256": "e6937489e0cc5e1d35c40d361050036a94878c3939ddb93f7eccf87d85a90329",
+      "size_bytes": 2224713,
+      "sha256": "5d348af6047d26fd629bfb5359e50d81a7e1cf6b5589e2f36c78ab957130e290",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0638_AMSAL10.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams10.mp3",
+      "duration_seconds": 370.103
     },
     {
       "chapter": 11,
       "title": "Amsal 11",
       "filename": "0639_AMSAL11.mp3",
-      "size_bytes": 737280,
-      "sha256": "9a9e9f5b052d7a66ffbb01e8cddfa05e0f955347efc801c20cc16e3cd160395a",
+      "size_bytes": 2069702,
+      "sha256": "b742db7523c5c128404bfb2a9a9a4282096943b7a21290bc42be071d40f36d0e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0639_AMSAL11.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams11.mp3",
+      "duration_seconds": 344.268
     },
     {
       "chapter": 12,
       "title": "Amsal 12",
       "filename": "0640_AMSAL12.mp3",
-      "size_bytes": 675840,
-      "sha256": "87a9de69280be329dab2ca88fa8584b00dafb90e9a57d03a56e9fe45b786fef2",
+      "size_bytes": 1778332,
+      "sha256": "ab526e87fcc1d254130eda25a7e3a4e7c0a27c7ba4fc5383021f349e5db1e0c2",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0640_AMSAL12.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams12.mp3",
+      "duration_seconds": 295.706
     },
     {
       "chapter": 13,
       "title": "Amsal 13",
       "filename": "0641_AMSAL13.mp3",
-      "size_bytes": 675840,
-      "sha256": "502441a92c46192b25c5a4f8ed87ec60e256234eff9af377fe8b262818f85738",
+      "size_bytes": 1691658,
+      "sha256": "059bd76c545c02aeaad1f87a47d4b90755dac708c297ed6acf234c71af389d59",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0641_AMSAL13.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams13.mp3",
+      "duration_seconds": 281.26
     },
     {
       "chapter": 14,
       "title": "Amsal 14",
       "filename": "0642_AMSAL14.mp3",
-      "size_bytes": 860160,
-      "sha256": "c5f64efb725e742153526c8371909598bd45c3721aa731b86b74bc96f6077c1a",
+      "size_bytes": 2528308,
+      "sha256": "ef61e9c6e47a8875e18bd75cacbfc16e86036cefe9dc7ed19e21161e05c2c6af",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0642_AMSAL14.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams14.mp3",
+      "duration_seconds": 420.702
     },
     {
       "chapter": 15,
       "title": "Amsal 15",
       "filename": "0643_AMSAL15.mp3",
-      "size_bytes": 798720,
-      "sha256": "10f45f6ea603d6f4d1de0bc5dd3edfa35a12eb31dbbf27937af396618e1171cb",
+      "size_bytes": 2292579,
+      "sha256": "a015cde1f379b2f921c1d730168621dad6519902bcd3c5b6b853f8370f1da4eb",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0643_AMSAL15.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams15.mp3",
+      "duration_seconds": 381.414
     },
     {
       "chapter": 16,
       "title": "Amsal 16",
       "filename": "0644_AMSAL16.mp3",
-      "size_bytes": 798720,
-      "sha256": "e94a8c99c4d9195061a033820e889369cbc067d44b417bd6745447c8978aec93",
+      "size_bytes": 2178006,
+      "sha256": "58d9ab1438e5eaeecd7d2ab65d13ca5fea851149488e36d6cd1ba42b180d6d30",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0644_AMSAL16.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams16.mp3",
+      "duration_seconds": 362.318
     },
     {
       "chapter": 17,
       "title": "Amsal 17",
       "filename": "0645_AMSAL17.mp3",
-      "size_bytes": 737280,
-      "sha256": "cbd38982dbbf99329d2749bcf45f5c2bb741b5bd6a8901d8bb2315fabbcc6b81",
+      "size_bytes": 1956697,
+      "sha256": "ca4320fface2bcdc43bf6ecbda6c0aa976880b96bf8453386bacfd755d74086e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0645_AMSAL17.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams17.mp3",
+      "duration_seconds": 325.433
     },
     {
       "chapter": 18,
       "title": "Amsal 18",
       "filename": "0646_AMSAL18.mp3",
-      "size_bytes": 614400,
-      "sha256": "63beadc013b96c7930f6165ca3b34efa1ee8a770a3d8e80c9620ac98745af391",
+      "size_bytes": 1487119,
+      "sha256": "0c1bd57708431d035c985f6550aa6c7fc64523089823bb61daebb3f13edad2d5",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0646_AMSAL18.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams18.mp3",
+      "duration_seconds": 247.171
     },
     {
       "chapter": 19,
       "title": "Amsal 19",
       "filename": "0647_AMSAL19.mp3",
-      "size_bytes": 737280,
-      "sha256": "eeb01c350ca85e29bd9eadad92aa9b8ca8449406fbbaffe526f0eca9de9629b8",
+      "size_bytes": 1977542,
+      "sha256": "3d59bd613f798b8bc782b3252b5f25e9431411d54c04ed8c16f8a53aace5b82c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0647_AMSAL19.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams19.mp3",
+      "duration_seconds": 328.908
     },
     {
       "chapter": 20,
       "title": "Amsal 20",
       "filename": "0648_AMSAL20.mp3",
-      "size_bytes": 737280,
-      "sha256": "f8f5139ff20c0f8611fdfe79bc17825ef1d956476d0543a88a296fe1337e7207",
+      "size_bytes": 1975661,
+      "sha256": "4ebc3dd8afba8e474bb630aa4abe8a2708ad0f42ef9bcdebdc7a1f037c33a707",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0648_AMSAL20.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams20.mp3",
+      "duration_seconds": 328.594
     },
     {
       "chapter": 21,
       "title": "Amsal 21",
       "filename": "0649_AMSAL21.mp3",
-      "size_bytes": 737280,
-      "sha256": "76285e91fbec3b6f936cfb076e40177c575b69e188f26a812eb3a35ad1b4478b",
+      "size_bytes": 2054656,
+      "sha256": "42782db512826b282c9cc01734adf65bbecf8d210f4689c573c64fa34f3bf2e6",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0649_AMSAL21.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams21.mp3",
+      "duration_seconds": 341.76
     },
     {
       "chapter": 22,
       "title": "Amsal 22",
       "filename": "0650_AMSAL22.mp3",
-      "size_bytes": 737280,
-      "sha256": "c36901f3c8d1df17a771e38585915427e67105261ad7ead59c4e36a7f435870d",
+      "size_bytes": 2048073,
+      "sha256": "6f4f61dcd41be1c89a6fdaf42c46bb33fc8cebb3e2ea6b1a5a290a11b85c5794",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0650_AMSAL22.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams22.mp3",
+      "duration_seconds": 340.663
     },
     {
       "chapter": 23,
       "title": "Amsal 23",
       "filename": "0651_AMSAL23.mp3",
-      "size_bytes": 798720,
-      "sha256": "2465cd412b714d6044e3de4993666102743c88abaedeef1723984b2d98dadce2",
+      "size_bytes": 2251201,
+      "sha256": "d1914f491a3088e3f787b9336b1ce2c08fe3f1aa41c7bde71e9389f2f59c8e42",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0651_AMSAL23.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams23.mp3",
+      "duration_seconds": 374.517
     },
     {
       "chapter": 24,
       "title": "Amsal 24",
       "filename": "0652_AMSAL24.mp3",
-      "size_bytes": 798720,
-      "sha256": "edb93fcb42a9b3df77fab4a204de579068cf99c91b122b4ff334183ebd13ef33",
+      "size_bytes": 2188977,
+      "sha256": "5a0e4c7d14b7473e67752c5ef7a6d5e549e16700c1fac93cd2fdf5c6ff183748",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0652_AMSAL24.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams24.mp3",
+      "duration_seconds": 364.147
     },
     {
       "chapter": 25,
       "title": "Amsal 25",
       "filename": "0653_AMSAL25.mp3",
-      "size_bytes": 737280,
-      "sha256": "15028b35211fa3932f7dc833c1ea29a09938f43c2be5a3ae1a7a9229ad317e89",
+      "size_bytes": 1993372,
+      "sha256": "bd43b791763b588269ef795e4b7b753e8456064ec780bdfeb00ad6a8b9db4968",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0653_AMSAL25.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams25.mp3",
+      "duration_seconds": 331.546
     },
     {
       "chapter": 26,
       "title": "Amsal 26",
       "filename": "0654_AMSAL26.mp3",
-      "size_bytes": 675840,
-      "sha256": "04820362f196a7e59eec732f850bc49ff417edba864b5f6c000f936a760b7769",
+      "size_bytes": 1805761,
+      "sha256": "0c229f426331928573ed6bfefc8be76d409742f5f544b700f71b281787d2b6d9",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0654_AMSAL26.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams26.mp3",
+      "duration_seconds": 300.277
     },
     {
       "chapter": 27,
       "title": "Amsal 27",
       "filename": "0655_AMSAL27.mp3",
-      "size_bytes": 737280,
-      "sha256": "0e5bd7b6fcbf01ba9379ea0f13015eb67c3850b603a4033e35625b69be95fa3e",
+      "size_bytes": 1962182,
+      "sha256": "879ad393685d5a44570877d49a089919c4d0c503de76f4029cae196461cc1f09",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0655_AMSAL27.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams27.mp3",
+      "duration_seconds": 326.348
     },
     {
       "chapter": 28,
       "title": "Amsal 28",
       "filename": "0656_AMSAL28.mp3",
-      "size_bytes": 798720,
-      "sha256": "599d4d6e65b8118db82eda8d5f5898d3eff5b7753a87651aaaca37024daff92e",
+      "size_bytes": 2125500,
+      "sha256": "b1bbe050295a34f85f2578c3c9c7c8c9679da3ff1931672d50f342c2e7d33fd1",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0656_AMSAL28.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams28.mp3",
+      "duration_seconds": 353.567
     },
     {
       "chapter": 29,
       "title": "Amsal 29",
       "filename": "0657_AMSAL29.mp3",
-      "size_bytes": 737280,
-      "sha256": "6722e742028f8e35b17e5e93c78d5e5d35835bee88935aa62c376321cb1fa973",
+      "size_bytes": 1944158,
+      "sha256": "cd017da78857829f1a0fab36121abf89ca6e1f27b18063b97709c50b2694db14",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0657_AMSAL29.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams29.mp3",
+      "duration_seconds": 323.344
     },
     {
       "chapter": 30,
       "title": "Amsal 30",
       "filename": "0658_AMSAL30.mp3",
-      "size_bytes": 922187,
-      "sha256": "76b13fc2017d415cf506f4fb63f3533ffcacdeef5c68c452d46d84f34635ceb1",
+      "size_bytes": 2641314,
+      "sha256": "d728754904670683aedd729743dfcd6cded802c31b9337050238f0839056b45b",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0658_AMSAL30.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams30.mp3",
+      "duration_seconds": 439.536
     },
     {
       "chapter": 31,
       "title": "Amsal 31",
       "filename": "0659_AMSAL31.mp3",
-      "size_bytes": 798720,
-      "sha256": "18992c6473aff571936f7afd435f737e6430c0ec793625a1bb4a87e7e99a7166",
+      "size_bytes": 2304177,
+      "sha256": "3a98a4653cb7b745ac31c10b66e380acc2220343c2a077dc41ea51451e6ce1bf",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0659_AMSAL31.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/20_amsal/20_ams31.mp3",
+      "duration_seconds": 383.347
     }
   ],
   "images": []

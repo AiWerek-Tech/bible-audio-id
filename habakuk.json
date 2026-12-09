@@ -6,8 +6,8 @@
     "testament": "old",
     "chapters": 3,
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 3
+      "decode_clean": 3,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -20,28 +20,34 @@
       "chapter": 1,
       "title": "Habakuk 1",
       "filename": "0904_HABAKUK1.mp3",
-      "size_bytes": 614400,
-      "sha256": "16b0b20b94ec533923e8b14b97d205958a688e2057af508a4c3a0b9e6626887b",
+      "size_bytes": 2303707,
+      "sha256": "2b1c001cb810c3148c34a60c65c8c6b8eedac1621c3632db3eb2788214b46d9f",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0904_HABAKUK1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/35_habakuk/35_hab01.mp3",
+      "duration_seconds": 383.269
     },
     {
       "chapter": 2,
       "title": "Habakuk 2",
       "filename": "0905_HABAKUK2.mp3",
-      "size_bytes": 675840,
-      "sha256": "52d25732285acb118c3b5bb07beba54feb3a783df56491aaa48d10f73187782e",
+      "size_bytes": 2596644,
+      "sha256": "62ed6b57595b4bd961b036cac413382508f2392cc440f39733acfef70690b8bf",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0905_HABAKUK2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/35_habakuk/35_hab02.mp3",
+      "duration_seconds": 432.091
     },
     {
       "chapter": 3,
       "title": "Habakuk 3",
       "filename": "0906_HABAKUK3.mp3",
-      "size_bytes": 675840,
-      "sha256": "a155120e051907ce4518299848399bc97d942a65e62dee421dd6cdc1c0d36f66",
+      "size_bytes": 2668586,
+      "sha256": "646f6bb0ff88d8f4f10f06c5f85ebf7dfb9c68512237ae21c26c186e59a1594c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0906_HABAKUK3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/35_habakuk/35_hab03.mp3",
+      "duration_seconds": 444.082
     }
   ],
   "images": []

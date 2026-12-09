@@ -6,8 +6,8 @@
     "testament": "old",
     "chapters": 48,
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 48
+      "decode_clean": 48,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -20,433 +20,529 @@
       "chapter": 1,
       "title": "Yehezkiel 1",
       "filename": "0803_YEHEZKIEL1.mp3",
-      "size_bytes": 983040,
-      "sha256": "73c52e30a1df17a775e3fa3e8e2a75d35f7d53631df1f54aaeab11e5fa07a96a",
+      "size_bytes": 4000204,
+      "sha256": "f5e95db2380eaccda2e87605b762bd28531f1dfa0d82c49958637ef4b9c3c6c7",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0803_YEHEZKIEL1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh01.mp3",
+      "duration_seconds": 666.018
     },
     {
       "chapter": 2,
       "title": "Yehezkiel 2",
       "filename": "0804_YEHEZKIEL2.mp3",
-      "size_bytes": 368640,
-      "sha256": "ab65ea551cfefa702bef430a447212172dff0147e4610f4e0b042983fbc7735e",
+      "size_bytes": 1174120,
+      "sha256": "328f6535f74c3be39d32ee85ead85f110a22da2c3742338eeedf914e09c22d8f",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0804_YEHEZKIEL2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh02.mp3",
+      "duration_seconds": 195.004
     },
     {
       "chapter": 3,
       "title": "Yehezkiel 3",
       "filename": "0805_YEHEZKIEL3.mp3",
-      "size_bytes": 860160,
-      "sha256": "fa2691a1afda02dcf09a7466e80bec696a529fe0cb4f4a17275545a1790226f9",
+      "size_bytes": 3305555,
+      "sha256": "3987b12fe3d44222f2302a35b11d792c29538920bed1597230ded6d7a9d6cfcb",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0805_YEHEZKIEL3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh03.mp3",
+      "duration_seconds": 550.243
     },
     {
       "chapter": 4,
       "title": "Yehezkiel 4",
       "filename": "0806_YEHEZKIEL4.mp3",
-      "size_bytes": 614400,
-      "sha256": "bb0e353cbd553d14ccf61673ccddd735e4dc727d5da3ed9cfadbeb20a418e918",
+      "size_bytes": 2314992,
+      "sha256": "e6640f8ec5b8690442d579130b69b3e98f98e9b5cae2559900f87d72f6a13853",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0806_YEHEZKIEL4.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh04.mp3",
+      "duration_seconds": 385.149
     },
     {
       "chapter": 5,
       "title": "Yehezkiel 5",
       "filename": "0807_YEHEZKIEL5.mp3",
-      "size_bytes": 691077,
-      "sha256": "93fffa40d24d538e4765137bd80e41c41e4130cfd3832bdb552297b49a1af59e",
+      "size_bytes": 2491946,
+      "sha256": "7840730135ec2b05b64989b0d3996126160c9aeefae26638a5a7b1fe6156116c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0807_YEHEZKIEL5.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh05.mp3",
+      "duration_seconds": 414.642
     },
     {
       "chapter": 6,
       "title": "Yehezkiel 6",
       "filename": "0808_YEHEZKIEL6.mp3",
-      "size_bytes": 552960,
-      "sha256": "5feac8a8a101f4d14cd45650be71c49a14175efc8adea5d8eda613cc9ab5e252",
+      "size_bytes": 2010770,
+      "sha256": "22ba9240aa6c2d034f93545e9749d145f6b4896c632fc909b8b38b4a9af51235",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0808_YEHEZKIEL6.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh06.mp3",
+      "duration_seconds": 334.446
     },
     {
       "chapter": 7,
       "title": "Yehezkiel 7",
       "filename": "0809_YEHEZKIEL7.mp3",
-      "size_bytes": 860160,
-      "sha256": "8ce8c14b3c12d9ade91a0025c9dc84a05b4dee1efcb9b64bc544f7636de739b9",
+      "size_bytes": 3422166,
+      "sha256": "1a04f5469b9c56642873530bad2ac40ef3cf10f7918b1500ed1aae956d8f91c0",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0809_YEHEZKIEL7.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh07.mp3",
+      "duration_seconds": 569.678
     },
     {
       "chapter": 8,
       "title": "Yehezkiel 8",
       "filename": "0810_YEHEZKIEL8.mp3",
-      "size_bytes": 675840,
-      "sha256": "55d9a88a6028bdf7a895e808c0f9460611f5f994150182f4d52cef73d5a7a24c",
+      "size_bytes": 2593510,
+      "sha256": "1c34122db7f01db2d11267d117e41f6e3dc6a7ace297fe9c783c906713428bd9",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0810_YEHEZKIEL8.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh08.mp3",
+      "duration_seconds": 431.569
     },
     {
       "chapter": 9,
       "title": "Yehezkiel 9",
       "filename": "0811_YEHEZKIEL9.mp3",
-      "size_bytes": 430080,
-      "sha256": "1615d86961afdaa91d2c19d89719603bd60772ed885c7bb8627225ec7d546e5d",
+      "size_bytes": 1561725,
+      "sha256": "461fd79c021c7a24b8e65dd30504828d83d5e2738b18bf9af694f38eb68e0707",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0811_YEHEZKIEL9.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh09.mp3",
+      "duration_seconds": 259.605
     },
     {
       "chapter": 10,
       "title": "Yehezkiel 10",
       "filename": "0812_YEHEZKIEL10.mp3",
-      "size_bytes": 675840,
-      "sha256": "87c86c66e43917fbf566f6cfed78ce0f826ac09e7be73fedd9ca202f5b2432b0",
+      "size_bytes": 2648524,
+      "sha256": "9b83e19df258562a2049d4a744f2353ee3d1337bcb7e1ff7f0ba8c857026a8f5",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0812_YEHEZKIEL10.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh10.mp3",
+      "duration_seconds": 440.738
     },
     {
       "chapter": 11,
       "title": "Yehezkiel 11",
       "filename": "0813_YEHEZKIEL11.mp3",
-      "size_bytes": 733447,
-      "sha256": "f9da6bfe4dfcaa4055db00613451b0d035ac95131322a6f89d4140e456b1eae1",
+      "size_bytes": 2753692,
+      "sha256": "f2d28bf25cc4c42ed32ef5c102d5b303f6fa0b1a090849141f47b3b17ae8b50c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0813_YEHEZKIEL11.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh11.mp3",
+      "duration_seconds": 458.266
     },
     {
       "chapter": 12,
       "title": "Yehezkiel 12",
       "filename": "0814_YEHEZKIEL12.mp3",
-      "size_bytes": 808199,
-      "sha256": "b4f6ccf98ba186e84e11c612f94e3e3b5fded705c0b06cdc8756dc2227f8fe78",
+      "size_bytes": 3273268,
+      "sha256": "9474196daec96ab32893ff965838aa3485934f77893827c777499a188b322991",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0814_YEHEZKIEL12.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh12.mp3",
+      "duration_seconds": 544.862
     },
     {
       "chapter": 13,
       "title": "Yehezkiel 13",
       "filename": "0815_YEHEZKIEL13.mp3",
-      "size_bytes": 737280,
-      "sha256": "494bf66cbc8b61f89d11db45b12688a1dd8fdb8ccc344b9f33e54d999e9e5184",
+      "size_bytes": 2974845,
+      "sha256": "ca89b9574b57c9dee2530af76ffc0a1b7cbc90e02bd3c89990999933b2ecc02a",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0815_YEHEZKIEL13.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh13.mp3",
+      "duration_seconds": 495.125
     },
     {
       "chapter": 14,
       "title": "Yehezkiel 14",
       "filename": "0816_YEHEZKIEL14.mp3",
-      "size_bytes": 798720,
-      "sha256": "173a55637e0a853f42c84396c19b707c0df99db9884e8d4869a4676cd724bc0c",
+      "size_bytes": 3188161,
+      "sha256": "669ae243244dff5a4bdd8728f38966e00111ad4fc550752b02a638ea524daef3",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0816_YEHEZKIEL14.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh14.mp3",
+      "duration_seconds": 530.678
     },
     {
       "chapter": 15,
       "title": "Yehezkiel 15",
       "filename": "0817_YEHEZKIEL15.mp3",
-      "size_bytes": 261383,
-      "sha256": "02c99be448e0773931518ef79d4693decc27cec3dae4382f31e508a88c535946",
+      "size_bytes": 856262,
+      "sha256": "a00c76d943666ad40f7bdf5149991bc70708c0ca2067f3b73bb391b9c2106bd9",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0817_YEHEZKIEL15.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh15.mp3",
+      "duration_seconds": 142.028
     },
     {
       "chapter": 16,
       "title": "Yehezkiel 16",
       "filename": "0818_YEHEZKIEL16.mp3",
-      "size_bytes": 1720320,
-      "sha256": "7cf86eda56d5440b1ce5ea90129fcac1ec07d741d74c1a3824e49a695d3939cc",
+      "size_bytes": 7290065,
+      "sha256": "c9c66cafe35e78687233069a9b5e825571e971afe983e5d64d9d15fdf72e5006",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0818_YEHEZKIEL16.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh16.mp3",
+      "duration_seconds": 1214.328
     },
     {
       "chapter": 17,
       "title": "Yehezkiel 17",
       "filename": "0819_YEHEZKIEL17.mp3",
-      "size_bytes": 860160,
-      "sha256": "aec4e64e4d0d4cb669453d3c33aa27352c1cce2e20cd0c2349c2f5c87fcb2e82",
+      "size_bytes": 3369190,
+      "sha256": "2a892a54c22637c69a0a6c85c26bc8fd7fbc859d4a0a0dee3823b752b49514de",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0819_YEHEZKIEL17.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh17.mp3",
+      "duration_seconds": 560.849
     },
     {
       "chapter": 18,
       "title": "Yehezkiel 18",
       "filename": "0820_YEHEZKIEL18.mp3",
-      "size_bytes": 860160,
-      "sha256": "f4b9a699d6524d814915e0d2e3d7a33b57300cf8a22a12c76d6879f18bdc718d",
+      "size_bytes": 3447244,
+      "sha256": "7515f1ee462cf5ba3e21b1cc3523ef72d3cfb83fc2353b8f202f931d674eba80",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0820_YEHEZKIEL18.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh18.mp3",
+      "duration_seconds": 573.858
     },
     {
       "chapter": 19,
       "title": "Yehezkiel 19",
       "filename": "0821_YEHEZKIEL19.mp3",
-      "size_bytes": 430080,
-      "sha256": "6b78afda5d45b511aed977f89fe0cd58b7bc4f537bfa391adccafffa240e09cb",
+      "size_bytes": 1425836,
+      "sha256": "d9f67975d9c7c44cea0f174e5a9e19e90cacfaacf9d206b4fa1306788f5541b4",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0821_YEHEZKIEL19.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh19.mp3",
+      "duration_seconds": 236.957
     },
     {
       "chapter": 20,
       "title": "Yehezkiel 20",
       "filename": "0822_YEHEZKIEL20.mp3",
-      "size_bytes": 1597440,
-      "sha256": "75d42f1152e2a6f29ed8e3a108c9310be6fb8a6d197f53b869a3fe1ec2f2945b",
+      "size_bytes": 6561092,
+      "sha256": "17ab18c8973f7f66561754530b3e5a72fc56c4a5833598d31167a2154c160187",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0822_YEHEZKIEL20.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh20.mp3",
+      "duration_seconds": 1092.833
     },
     {
       "chapter": 21,
       "title": "Yehezkiel 21",
       "filename": "0823_YEHEZKIEL21.mp3",
-      "size_bytes": 921600,
-      "sha256": "95efb6b4c20d341fdfd6baad180723483b9736e9101149f9c5a230a53fadf10e",
+      "size_bytes": 3602724,
+      "sha256": "a8d97e5d716bd4928b8eb8e43a1ceda13bc1eb164cae27556b2453e050abb02c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0823_YEHEZKIEL21.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh21.mp3",
+      "duration_seconds": 599.771
     },
     {
       "chapter": 22,
       "title": "Yehezkiel 22",
       "filename": "0824_YEHEZKIEL22.mp3",
-      "size_bytes": 860160,
-      "sha256": "1bcb351f463c8119eee3ccf7896e20f4c664e55f5384794f7a238500a08fc424",
+      "size_bytes": 3508684,
+      "sha256": "a11e0cd5d4e92055bdd48619ddbe8d8354dca65e5dc39dbcb2a6f9ed5fb18e8d",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0824_YEHEZKIEL22.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh22.mp3",
+      "duration_seconds": 584.098
     },
     {
       "chapter": 23,
       "title": "Yehezkiel 23",
       "filename": "0825_YEHEZKIEL23.mp3",
-      "size_bytes": 1290240,
-      "sha256": "ee27b9c43494bdccee7a25d8cf30c705c043075493cc8e441575b4db4e2da6e8",
+      "size_bytes": 5326022,
+      "sha256": "f9a37bf30ef455f8cd8ab482327da5fbccedc515f922e907c9d3154d77639382",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0825_YEHEZKIEL23.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh23.mp3",
+      "duration_seconds": 886.988
     },
     {
       "chapter": 24,
       "title": "Yehezkiel 24",
       "filename": "0826_YEHEZKIEL24.mp3",
-      "size_bytes": 798720,
-      "sha256": "9aac766004a93938a60293e135178c62003132513bd548483edb25db73091ae2",
+      "size_bytes": 3262924,
+      "sha256": "7e45758fec631e328aa258e738adf3edd9771164d1f1c94b22e26e4d4e49d9e6",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0826_YEHEZKIEL24.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh24.mp3",
+      "duration_seconds": 543.138
     },
     {
       "chapter": 25,
       "title": "Yehezkiel 25",
       "filename": "0827_YEHEZKIEL25.mp3",
-      "size_bytes": 614400,
-      "sha256": "1dd09984cfbd3ea86a39c9e3921df5394c7b44c29a95bcd7401e83cc91a6dfbc",
+      "size_bytes": 2368125,
+      "sha256": "5dfe72195409c2ddf4382efe247cd1f181968a083e2cfb88f9e7b444607973b8",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0827_YEHEZKIEL25.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh25.mp3",
+      "duration_seconds": 394.005
     },
     {
       "chapter": 26,
       "title": "Yehezkiel 26",
       "filename": "0828_YEHEZKIEL26.mp3",
-      "size_bytes": 737280,
-      "sha256": "a43c2c6dcca9a4dbe1eef23673223c413fd37bf03422954c9bb0545cdcfc9059",
+      "size_bytes": 2854159,
+      "sha256": "06cc4319b0670d89adb87cea87c9645ec885b7875e19943e13dffdc61c5c5f21",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0828_YEHEZKIEL26.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh26.mp3",
+      "duration_seconds": 475.01
     },
     {
       "chapter": 27,
       "title": "Yehezkiel 27",
       "filename": "0829_YEHEZKIEL27.mp3",
-      "size_bytes": 860160,
-      "sha256": "4b67aac0bb9c36aacd2388aed3f35640fde81111475830819748668137841053",
+      "size_bytes": 3421069,
+      "sha256": "e61d266bfc04996ca3c469a4fa6d728d15fe03927576591606765af411420394",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0829_YEHEZKIEL27.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh27.mp3",
+      "duration_seconds": 569.495
     },
     {
       "chapter": 28,
       "title": "Yehezkiel 28",
       "filename": "0830_YEHEZKIEL28.mp3",
-      "size_bytes": 798720,
-      "sha256": "a66024945ae39bbfd383b31ac3ad4c7c3794ae48a8c7722c6678f094c24cab2d",
+      "size_bytes": 3105248,
+      "sha256": "f4951f8b5b4f287d391f7f37efb4e51efce4ec5de4dcd56de39c636779572a26",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0830_YEHEZKIEL28.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh28.mp3",
+      "duration_seconds": 516.859
     },
     {
       "chapter": 29,
       "title": "Yehezkiel 29",
       "filename": "0831_YEHEZKIEL29.mp3",
-      "size_bytes": 723847,
-      "sha256": "2a4f8ef84c076908c618a755d8f20bbf58f05e03db43289af7547cbede3060f6",
+      "size_bytes": 2750088,
+      "sha256": "ba2d29f61d139076ed32480497f92cf67e06cbc699d3802345f604586c2b31d8",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0831_YEHEZKIEL29.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh29.mp3",
+      "duration_seconds": 457.665
     },
     {
       "chapter": 30,
       "title": "Yehezkiel 30",
       "filename": "0832_YEHEZKIEL30.mp3",
-      "size_bytes": 737280,
-      "sha256": "c264efd93c1b3b38142439167499f2bfa09463317c19420f17f56f76ddaddf24",
+      "size_bytes": 2892246,
+      "sha256": "c0db03bc2163fbbbab41db48297105ade9a44bb4513ac04789b0e0c12fe89acd",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0832_YEHEZKIEL30.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh30.mp3",
+      "duration_seconds": 481.358
     },
     {
       "chapter": 31,
       "title": "Yehezkiel 31",
       "filename": "0833_YEHEZKIEL31.mp3",
-      "size_bytes": 675840,
-      "sha256": "598509fa380e3144f26060a10f1b76eec34e72db5d10ff524872e1710c42be8d",
+      "size_bytes": 2627678,
+      "sha256": "39d021648c21c3dbe9c34887558315f00892c727d38806791808d0dbd2ee0e9f",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0833_YEHEZKIEL31.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh31.mp3",
+      "duration_seconds": 437.264
     },
     {
       "chapter": 32,
       "title": "Yehezkiel 32",
       "filename": "0834_YEHEZKIEL32.mp3",
-      "size_bytes": 1044480,
-      "sha256": "d6a0e045b74a8467b6cf5073630f3168873f93f23ebd52cc5d4be2ee3cdfa61a",
+      "size_bytes": 4268533,
+      "sha256": "eddeb4072312f90bb8a890dcee7b0d5373f44e7cb18cec66cb95783da29bb3d8",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0834_YEHEZKIEL32.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh32.mp3",
+      "duration_seconds": 710.74
     },
     {
       "chapter": 33,
       "title": "Yehezkiel 33",
       "filename": "0835_YEHEZKIEL33.mp3",
-      "size_bytes": 1105920,
-      "sha256": "12b6304caa62753bbd122d2d40716364becc2a16869286376e0582ae48ab9c4c",
+      "size_bytes": 4395018,
+      "sha256": "e5acb227a90c73a3dea9838597bb08feb440ac494a7cdc7f9df858f9ead2f53f",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0835_YEHEZKIEL33.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh33.mp3",
+      "duration_seconds": 731.82
     },
     {
       "chapter": 34,
       "title": "Yehezkiel 34",
       "filename": "0836_YEHEZKIEL34.mp3",
-      "size_bytes": 983040,
-      "sha256": "71b38125cb7e8971bb9a505df2ad0979f13da6249c963f3d2b66663ef0677584",
+      "size_bytes": 3842528,
+      "sha256": "3465f21c1f297f426a15257b3554f90b4c12f8360133fd57f8cfd86ebf2734e3",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0836_YEHEZKIEL34.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh34.mp3",
+      "duration_seconds": 639.739
     },
     {
       "chapter": 35,
       "title": "Yehezkiel 35",
       "filename": "0837_YEHEZKIEL35.mp3",
-      "size_bytes": 491520,
-      "sha256": "ce1453b3a391a41bcf6de89e33284123f635e1938c62c77c8c5ed18b4223d807",
+      "size_bytes": 1889457,
+      "sha256": "224e76a2ff7be1a82ea6f6d0cee71b522c01f9cd5c35cccf13077e6b46546231",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0837_YEHEZKIEL35.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh35.mp3",
+      "duration_seconds": 314.227
     },
     {
       "chapter": 36,
       "title": "Yehezkiel 36",
       "filename": "0838_YEHEZKIEL36.mp3",
-      "size_bytes": 1167360,
-      "sha256": "a9c8b73e60c62d69b95c5224ad1822a0af4039db84293d572a8d0fcad40f50f1",
+      "size_bytes": 4717578,
+      "sha256": "4511ecf0e573d4f59817dfc9f8de08f505c617c5b1bce1652f2be1c6335befe4",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0838_YEHEZKIEL36.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh36.mp3",
+      "duration_seconds": 785.58
     },
     {
       "chapter": 37,
       "title": "Yehezkiel 37",
       "filename": "0839_YEHEZKIEL37.mp3",
-      "size_bytes": 983040,
-      "sha256": "f57bc904ecdf012aa23dd605e8df84cf3ac589c37b2d774759ebae775e5ba9b7",
+      "size_bytes": 4031550,
+      "sha256": "0bf9483030b499c01aeb9e34f717b30663b50343b6289545ed584a9da923155e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0839_YEHEZKIEL37.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh37.mp3",
+      "duration_seconds": 671.242
     },
     {
       "chapter": 38,
       "title": "Yehezkiel 38",
       "filename": "0840_YEHEZKIEL38.mp3",
-      "size_bytes": 758151,
-      "sha256": "7f03b3f327a97154025f994df30cf8ba9c18801d41dd2df5ec72fc128ba22056",
+      "size_bytes": 3008700,
+      "sha256": "0ec47a17be4c02dda32c4fb4ceea5cbad0b43b50f5f973e5ab02dedfa4a71aa0",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0840_YEHEZKIEL38.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh38.mp3",
+      "duration_seconds": 500.767
     },
     {
       "chapter": 39,
       "title": "Yehezkiel 39",
       "filename": "0841_YEHEZKIEL39.mp3",
-      "size_bytes": 921600,
-      "sha256": "1646e925648173550a5bae59e056864e11ec05625d7d31951a286ebe2d590c7c",
+      "size_bytes": 3755384,
+      "sha256": "43c0ddcdcdbae01eca6a7e2fd49661b9a2f7d348b59e7e6f7482411834d121b4",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0841_YEHEZKIEL39.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh39.mp3",
+      "duration_seconds": 625.215
     },
     {
       "chapter": 40,
       "title": "Yehezkiel 40",
       "filename": "0842_YEHEZKIEL40.mp3",
-      "size_bytes": 1474560,
-      "sha256": "502eeaa2586e176b3333f67570318d6c8f9dec6d6eb5dd541583e7b3537994f6",
+      "size_bytes": 6191198,
+      "sha256": "e9a72940b58602af61e238129a6624e938c345c314d648963afa8c816ed409a4",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0842_YEHEZKIEL40.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh40.mp3",
+      "duration_seconds": 1031.184
     },
     {
       "chapter": 41,
       "title": "Yehezkiel 41",
       "filename": "0843_YEHEZKIEL41.mp3",
-      "size_bytes": 798720,
-      "sha256": "a5606cfa0cb968959a7dd084eec5bb9fd5814c5120d51c6376a50ef9c43fc32f",
+      "size_bytes": 3043181,
+      "sha256": "921d27f5de6b3c4f7fa98c951ca2da6bcd56d83257e07401f54aad5a43b8ea84",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0843_YEHEZKIEL41.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh41.mp3",
+      "duration_seconds": 506.514
     },
     {
       "chapter": 42,
       "title": "Yehezkiel 42",
       "filename": "0844_YEHEZKIEL42.mp3",
-      "size_bytes": 614400,
-      "sha256": "9e2422a63cb030000bd443de08af89acc4b92e89917a7ee0c7c56b12076aacb0",
+      "size_bytes": 2435208,
+      "sha256": "230a34cbd6568682c183318e2b3fd441012e99e377af5bef8e8ea6b034c3aeb5",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0844_YEHEZKIEL42.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh42.mp3",
+      "duration_seconds": 405.185
     },
     {
       "chapter": 43,
       "title": "Yehezkiel 43",
       "filename": "0845_YEHEZKIEL43.mp3",
-      "size_bytes": 921600,
-      "sha256": "9f270ef30910fb6114bd6855c7b00e1818197f6a21094ced3460ef9d61925ae8",
+      "size_bytes": 3643319,
+      "sha256": "50b14a80666955c0f8513309b676a2e9cef5fdca1a64d9c9268312f52897ed8b",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0845_YEHEZKIEL43.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh43.mp3",
+      "duration_seconds": 606.537
     },
     {
       "chapter": 44,
       "title": "Yehezkiel 44",
       "filename": "0846_YEHEZKIEL44.mp3",
-      "size_bytes": 1044480,
-      "sha256": "18a2590e339bbce1d112888616a541dddcfaec50321e51016d02c7a43445cf1e",
+      "size_bytes": 4161640,
+      "sha256": "3c764e8666cc9e4f5190fa492af311c32d1adecae679950bf2f0ce571982dc10",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0846_YEHEZKIEL44.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh44.mp3",
+      "duration_seconds": 692.924
     },
     {
       "chapter": 45,
       "title": "Yehezkiel 45",
       "filename": "0847_YEHEZKIEL45.mp3",
-      "size_bytes": 798720,
-      "sha256": "c2e681a2ab28bc0200a9b174ced9e4c244bb9f747f82675febe2c977bbba1dde",
+      "size_bytes": 3581565,
+      "sha256": "7d85768a3e1fa2227ee4dd0077573c24c28096ea6d069d17c33f24de346a618b",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0847_YEHEZKIEL45.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh45.mp3",
+      "duration_seconds": 596.245
     },
     {
       "chapter": 46,
       "title": "Yehezkiel 46",
       "filename": "0848_YEHEZKIEL46.mp3",
-      "size_bytes": 860160,
-      "sha256": "fbdd31cc1013f8d99105d806f4535e6f5de81c4881738968b31f73ba091bc0fe",
+      "size_bytes": 3421382,
+      "sha256": "3e2f4ee2d6ce0e28cd2d88a77e3e67f018f065a4955ecd60b65fd9c58cc77e73",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0848_YEHEZKIEL46.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh46.mp3",
+      "duration_seconds": 569.548
     },
     {
       "chapter": 47,
       "title": "Yehezkiel 47",
       "filename": "0849_YEHEZKIEL47.mp3",
-      "size_bytes": 798720,
-      "sha256": "d15a8177c5a3202c03b1cb4b2b67e1643cef8b5b8f3dcea1eaafcebe36265b0c",
+      "size_bytes": 3044122,
+      "sha256": "3c9c1c4260a830782c760d85e0f2fa4951d993bad20a652c33f5f30ebd8e4135",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0849_YEHEZKIEL47.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh47.mp3",
+      "duration_seconds": 506.671
     },
     {
       "chapter": 48,
       "title": "Yehezkiel 48",
       "filename": "0850_YEHEZKIEL48.mp3",
-      "size_bytes": 1105920,
-      "sha256": "1005e6975779a0c9eef1ddbfc600f6df476f29ba2df3120a2f68c8814cdae499",
+      "size_bytes": 4522600,
+      "sha256": "4a5ad1aece05690cabcf428e2f130346a741905bac2104369d51a16f1b2f2c1d",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0850_YEHEZKIEL48.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/26_yehezkiel/26_yeh48.mp3",
+      "duration_seconds": 753.084
     }
   ],
   "images": []

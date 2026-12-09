@@ -263,8 +263,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 98,
-        "needs_repair": 52
+        "decode_clean": 150,
+        "needs_repair": 0
       }
     },
     {
@@ -277,8 +277,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 31
+        "decode_clean": 31,
+        "needs_repair": 0
       }
     },
     {
@@ -291,8 +291,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 12
+        "decode_clean": 12,
+        "needs_repair": 0
       }
     },
     {
@@ -305,8 +305,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 8
+        "decode_clean": 8,
+        "needs_repair": 0
       }
     },
     {
@@ -319,8 +319,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 66
+        "decode_clean": 66,
+        "needs_repair": 0
       }
     },
     {
@@ -333,8 +333,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 52
+        "decode_clean": 52,
+        "needs_repair": 0
       }
     },
     {
@@ -347,8 +347,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 5
+        "decode_clean": 5,
+        "needs_repair": 0
       }
     },
     {
@@ -361,8 +361,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 48
+        "decode_clean": 48,
+        "needs_repair": 0
       }
     },
     {
@@ -375,8 +375,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 12
+        "decode_clean": 12,
+        "needs_repair": 0
       }
     },
     {
@@ -389,8 +389,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 14
+        "decode_clean": 14,
+        "needs_repair": 0
       }
     },
     {
@@ -403,8 +403,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 3
+        "decode_clean": 3,
+        "needs_repair": 0
       }
     },
     {
@@ -417,8 +417,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 1,
-        "needs_repair": 8
+        "decode_clean": 9,
+        "needs_repair": 0
       }
     },
     {
@@ -431,8 +431,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 1
+        "decode_clean": 1,
+        "needs_repair": 0
       }
     },
     {
@@ -445,8 +445,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 4
+        "decode_clean": 4,
+        "needs_repair": 0
       }
     },
     {
@@ -459,8 +459,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 7
+        "decode_clean": 7,
+        "needs_repair": 0
       }
     },
     {
@@ -473,8 +473,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 3
+        "decode_clean": 3,
+        "needs_repair": 0
       }
     },
     {
@@ -487,8 +487,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 3
+        "decode_clean": 3,
+        "needs_repair": 0
       }
     },
     {
@@ -501,8 +501,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 3
+        "decode_clean": 3,
+        "needs_repair": 0
       }
     },
     {
@@ -515,8 +515,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 2
+        "decode_clean": 2,
+        "needs_repair": 0
       }
     },
     {
@@ -529,8 +529,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 14
+        "decode_clean": 14,
+        "needs_repair": 0
       }
     },
     {
@@ -543,8 +543,8 @@
       "release_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/tag/old-testament-v1",
       "availability": "available",
       "audio_quality": {
-        "decode_clean": 0,
-        "needs_repair": 4
+        "decode_clean": 4,
+        "needs_repair": 0
       }
     },
     {

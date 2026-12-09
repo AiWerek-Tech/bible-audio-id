@@ -6,8 +6,8 @@
     "testament": "old",
     "chapters": 7,
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 7
+      "decode_clean": 7,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -20,64 +20,78 @@
       "chapter": 1,
       "title": "Mikha 1",
       "filename": "0894_MIKHA1.mp3",
-      "size_bytes": 552960,
-      "sha256": "4bd17f2cd1410bf5883e93a691a391dc5ea3b7bbf6b13194ade5ab4e019ca548",
+      "size_bytes": 2099168,
+      "sha256": "6a56352f901fe3798533e336bf787c9ef83f381bc16b5064c1f7195682a0f7b5",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0894_MIKHA1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/33_mikha/33_mik01.mp3",
+      "duration_seconds": 349.179
     },
     {
       "chapter": 2,
       "title": "Mikha 2",
       "filename": "0895_MIKHA2.mp3",
-      "size_bytes": 491520,
-      "sha256": "6898ef710f1f9066e2ae6e6256cba653371adbcb4a6c0e9bc6e6ff0bb89dbcfb",
+      "size_bytes": 1798395,
+      "sha256": "f87a6d1c5b6595ec5c0f6e89978b588d5af3589434ff30c1d56b05ba1cfb9992",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0895_MIKHA2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/33_mikha/33_mik02.mp3",
+      "duration_seconds": 299.05
     },
     {
       "chapter": 3,
       "title": "Mikha 3",
       "filename": "0896_MIKHA3.mp3",
-      "size_bytes": 430080,
-      "sha256": "5356cdf4b885272bb27caa5e196bdf2d182be1d2e1ed24949d2d7c5999c1db45",
+      "size_bytes": 1489470,
+      "sha256": "a2d8610ebae726249951155be5c00efdfaa3230ebceb5d55a3f79f6f13e00145",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0896_MIKHA3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/33_mikha/33_mik03.mp3",
+      "duration_seconds": 247.562
     },
     {
       "chapter": 4,
       "title": "Mikha 4",
       "filename": "0897_MIKHA4.mp3",
-      "size_bytes": 552960,
-      "sha256": "4f99be02f93368076c826916d79ffea51af5cbd9897f0f41df149452d1cdd998",
+      "size_bytes": 2025346,
+      "sha256": "89641a39bb0136da1dd6f302643cf6678a986034c4adf8a4565315a0262022e2",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0897_MIKHA4.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/33_mikha/33_mik04.mp3",
+      "duration_seconds": 336.875
     },
     {
       "chapter": 5,
       "title": "Mikha 5",
       "filename": "0898_MIKHA5.mp3",
-      "size_bytes": 491520,
-      "sha256": "dc75216c4e5f481ead46a0dbdf78e3a10b29743ba1d6227c2679c638a55c322d",
+      "size_bytes": 1800746,
+      "sha256": "22efa363879fd05b2b3209f04d9ef9b29df8103cb89b8adab834c8defa6f4de0",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0898_MIKHA5.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/33_mikha/33_mik05.mp3",
+      "duration_seconds": 299.442
     },
     {
       "chapter": 6,
       "title": "Mikha 6",
       "filename": "0899_MIKHA6.mp3",
-      "size_bytes": 552960,
-      "sha256": "4f97ab51e406ace9f80f5abb71131db29f56a78a532d7d11fa9eb9dfc840cc7d",
+      "size_bytes": 2104654,
+      "sha256": "c4d0d33580cb0e6abe76cae1ba8f6101a0de66016313bba7dccfe9834a51d5b4",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0899_MIKHA6.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/33_mikha/33_mik06.mp3",
+      "duration_seconds": 350.093
     },
     {
       "chapter": 7,
       "title": "Mikha 7",
       "filename": "0900_MIKHA7.mp3",
-      "size_bytes": 711384,
-      "sha256": "8a90d0c423cca2bdb3c1932e45c43aa410cd5f944400d27764b2f124d8bf40d2",
+      "size_bytes": 2745386,
+      "sha256": "94c915a34547595e35deebad2bcf552d4c1860305308a768f724e4dfb343a938",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0900_MIKHA7.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/33_mikha/33_mik07.mp3",
+      "duration_seconds": 456.882
     }
   ],
   "images": []

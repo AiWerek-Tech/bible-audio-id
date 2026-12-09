@@ -6,8 +6,8 @@
     "testament": "old",
     "chapters": 3,
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 3
+      "decode_clean": 3,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -20,28 +20,34 @@
       "chapter": 1,
       "title": "Yoel 1",
       "filename": "0877_YOEL1.mp3",
-      "size_bytes": 685887,
-      "sha256": "256345eb589e9f8d75e2c6c37a4ff4561387315453a93b3005ebbfa1cb556817",
+      "size_bytes": 2735825,
+      "sha256": "7de7c940f6d09cfdac6d9e75d5df4795a20b97b3983bbf944824fbd90098f8ee",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0877_YOEL1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/29_yoel/29_yoe01.mp3",
+      "duration_seconds": 455.288
     },
     {
       "chapter": 2,
       "title": "Yoel 2",
       "filename": "0878_YOEL2.mp3",
-      "size_bytes": 1044480,
-      "sha256": "26feefb62b37c98693cf846a8b00bf6cf960b2acada42302ce405d68eeab0cd2",
+      "size_bytes": 4148161,
+      "sha256": "1d0aea71e957f47077b90b6d682ebd57685c02848594236d80501b2e4bb31763",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0878_YOEL2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/29_yoel/29_yoe02.mp3",
+      "duration_seconds": 690.678
     },
     {
       "chapter": 3,
       "title": "Yoel 3",
       "filename": "0879_YOEL3.mp3",
-      "size_bytes": 614400,
-      "sha256": "f16e082764e5251ef7fde718d6c3d8ceeed9620354db57b6fb70387de565e32f",
+      "size_bytes": 2413108,
+      "sha256": "3f2d9b39c8b59cb9e01e9d931453d3b87d1e1c9063d03156ff74edc61b63de54",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0879_YOEL3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/29_yoel/29_yoe03.mp3",
+      "duration_seconds": 401.502
     }
   ],
   "images": []

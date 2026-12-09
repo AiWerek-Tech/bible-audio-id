@@ -6,8 +6,8 @@
     "testament": "old",
     "chapters": 66,
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 66
+      "decode_clean": 66,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -20,595 +20,727 @@
       "chapter": 1,
       "title": "Yesaya 1",
       "filename": "0680_YESAYA1.mp3",
-      "size_bytes": 1044480,
-      "sha256": "471d839b83dcba77f955de3004e60f9bf46a729672d6628dc46fbb6f1aebf53a",
+      "size_bytes": 4314770,
+      "sha256": "e3647be9e5ac740bafafeeafca92ee503b134be48941edd6a801f922330620f3",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0680_YESAYA1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes01.mp3",
+      "duration_seconds": 718.446
     },
     {
       "chapter": 2,
       "title": "Yesaya 2",
       "filename": "0681_YESAYA2.mp3",
-      "size_bytes": 678366,
-      "sha256": "e1700e70bb966ac131dd377cf068f7369b13127bcac104f7d87f80d6f96e5da1",
+      "size_bytes": 2487244,
+      "sha256": "88f9d2f4bf4f37f6de3c531c715821bcbccc46768f7271f3227678e375406512",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0681_YESAYA2.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes02.mp3",
+      "duration_seconds": 413.858
     },
     {
       "chapter": 3,
       "title": "Yesaya 3",
       "filename": "0682_YESAYA3.mp3",
-      "size_bytes": 675840,
-      "sha256": "4abc1a18291fb659c285c4a1963e8efc4e580786946004fb7ace168c552294d7",
+      "size_bytes": 2535048,
+      "sha256": "f63410af7549818b2db5a1c53fd1c9e11f13de4dbd8bbdcba7816215a71e1314",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0682_YESAYA3.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes03.mp3",
+      "duration_seconds": 421.825
     },
     {
       "chapter": 4,
       "title": "Yesaya 4",
       "filename": "0683_YESAYA4.mp3",
-      "size_bytes": 307200,
-      "sha256": "2911e9f0af803e2789a804563a91c56164c44e06dadf9f3f37d264964e854317",
+      "size_bytes": 905477,
+      "sha256": "1294c9704e3a7cc1ff4644468962c6359cb04a96791ab98ae0f39e32137970a6",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0683_YESAYA4.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes04.mp3",
+      "duration_seconds": 150.23
     },
     {
       "chapter": 5,
       "title": "Yesaya 5",
       "filename": "0684_YESAYA5.mp3",
-      "size_bytes": 1044480,
-      "sha256": "c3ac9096c4b5208c1a3acb354532b0c78bfabf72ed716ac66b4cb64cdb599e99",
+      "size_bytes": 4224334,
+      "sha256": "b4ef58daba9c7829504e9f9b0ccfc0b99f5f09da24cb3c72e7bc11f7650eb157",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0684_YESAYA5.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes05.mp3",
+      "duration_seconds": 703.373
     },
     {
       "chapter": 6,
       "title": "Yesaya 6",
       "filename": "0685_YESAYA6.mp3",
-      "size_bytes": 491520,
-      "sha256": "c5c2ecb7871f8b35c0c7d7667e7faf75b8a4df2417f637294510b7801c0f44c6",
+      "size_bytes": 1866261,
+      "sha256": "723243c74a7d5288b199e2debd46b2d5199f694812908ef81189b0049986b56f",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0685_YESAYA6.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes06.mp3",
+      "duration_seconds": 310.361
     },
     {
       "chapter": 7,
       "title": "Yesaya 7",
       "filename": "0686_YESAYA7.mp3",
-      "size_bytes": 675840,
-      "sha256": "b4ff694e23b890abda77a86bbd2ec5d5524637d94fd7250747c59a8f27c75a0b",
+      "size_bytes": 2667802,
+      "sha256": "ad8908f66e85df09ac973b2456fc50f4f0367bebd78383e1f9575541af90d401",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0686_YESAYA7.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes07.mp3",
+      "duration_seconds": 443.951
     },
     {
       "chapter": 8,
       "title": "Yesaya 8",
       "filename": "0687_YESAYA8.mp3",
-      "size_bytes": 675840,
-      "sha256": "e7e8e2d21a403927c1e04fca446605e066ab60c907a483fe9a3be75f8fc7fafc",
+      "size_bytes": 2576582,
+      "sha256": "cb3f4dbfabddbb0f1ed217a55715135f4711979e8eaa96aca31404e5f28988d7",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0687_YESAYA8.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes08.mp3",
+      "duration_seconds": 428.748
     },
     {
       "chapter": 9,
       "title": "Yesaya 9",
       "filename": "0688_YESAYA9.mp3",
-      "size_bytes": 614400,
-      "sha256": "25324b4cb3a9ed9dc0530c40952407ae7e2bb03f713443d68ffbfea325553ac9",
+      "size_bytes": 2412481,
+      "sha256": "282fe6b10f939ae9d28e5835cd14952ca10b72f968b397e770a7ccde8676041b",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0688_YESAYA9.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes09.mp3",
+      "duration_seconds": 401.397
     },
     {
       "chapter": 10,
       "title": "Yesaya 10",
       "filename": "0689_YESAYA10.mp3",
-      "size_bytes": 921600,
-      "sha256": "ae145f9c0ec5e415c89951cf31c100fc17e187f359d5883bd10f375834d6ba7a",
+      "size_bytes": 3806009,
+      "sha256": "152103f5006a52c99c5605c2ec1f3f6f41b0ecb9adabf2a62433ad8facacc777",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0689_YESAYA10.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes10.mp3",
+      "duration_seconds": 633.652
     },
     {
       "chapter": 11,
       "title": "Yesaya 11",
       "filename": "0690_YESAYA11.mp3",
-      "size_bytes": 552960,
-      "sha256": "16737164f6427b8812d9c48ebc2a0c4e9d9afa62d7db6f6e03a408416e3ab85f",
+      "size_bytes": 2042430,
+      "sha256": "fc3ec3dd36ff505aa3dde2f7a502cb8c75bdf9cadcd79647897c5ecaffb1abbd",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0690_YESAYA11.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes11.mp3",
+      "duration_seconds": 339.722
     },
     {
       "chapter": 12,
       "title": "Yesaya 12",
       "filename": "0691_YESAYA12.mp3",
-      "size_bytes": 245760,
-      "sha256": "779dc0730d872426bc8aa58ba5b7c77721a027b1d64bc15b273214dc708f55b4",
+      "size_bytes": 760968,
+      "sha256": "b69865d068709d44d68e158adeae4859ccad95abca256ad211a8a1b52302b55c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0691_YESAYA12.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes12.mp3",
+      "duration_seconds": 126.145
     },
     {
       "chapter": 13,
       "title": "Yesaya 13",
       "filename": "0692_YESAYA13.mp3",
-      "size_bytes": 798720,
-      "sha256": "4c114be92fe37b8712e3ad9d7f2de2d514d7c67e5309a11d2abf58cd40fc8e7c",
+      "size_bytes": 3166061,
+      "sha256": "4d5d03228b6ca5ceee87bbaf7853acd26ddb47fe42bca20b127684b5d6209bb6",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0692_YESAYA13.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes13.mp3",
+      "duration_seconds": 526.994
     },
     {
       "chapter": 14,
       "title": "Yesaya 14",
       "filename": "0693_YESAYA14.mp3",
-      "size_bytes": 860160,
-      "sha256": "bcaf70345a39b3b954372f9985e312ae69fa952e82330a15c0f564baae4ae1ba",
+      "size_bytes": 3377026,
+      "sha256": "68eb43d1f7030c66fe6d33e407f435599874af3b7941a8635a2045d9b52377f2",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0693_YESAYA14.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes14.mp3",
+      "duration_seconds": 562.155
     },
     {
       "chapter": 15,
       "title": "Yesaya 15",
       "filename": "0694_YESAYA15.mp3",
-      "size_bytes": 368640,
-      "sha256": "2b4bfee0556f8b2f3e41329bae07e4d23ea8c3c1c317901b45e73df016efd3db",
+      "size_bytes": 1276311,
+      "sha256": "f145480d0e03e1ce82899811364370c25a455de4768307bb82e4c77835be9062",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0694_YESAYA15.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes15.mp3",
+      "duration_seconds": 212.036
     },
     {
       "chapter": 16,
       "title": "Yesaya 16",
       "filename": "0695_YESAYA16.mp3",
-      "size_bytes": 552144,
-      "sha256": "190ce08362a1966da508ea2312c19d8dfc6bbf8917094ddb72805f9ff30676a5",
+      "size_bytes": 1948390,
+      "sha256": "d64c68f92e4891f3dc5521f65a03f2b8b85ae92a91406c91f2b9c9fb861bed3d",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0695_YESAYA16.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes16.mp3",
+      "duration_seconds": 324.049
     },
     {
       "chapter": 17,
       "title": "Yesaya 17",
       "filename": "0696_YESAYA17.mp3",
-      "size_bytes": 552960,
-      "sha256": "5937d3b0cc1b854e6f7cf74d5afd6c3895d584691d470e6c2e66de4ea3163175",
+      "size_bytes": 1975191,
+      "sha256": "5ddd6a1bf4147d3c39b77e5d4a5c4a868aebb3c39bea094f9cb864eda4dcdc3a",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0696_YESAYA17.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes17.mp3",
+      "duration_seconds": 328.516
     },
     {
       "chapter": 18,
       "title": "Yesaya 18",
       "filename": "0697_YESAYA18.mp3",
-      "size_bytes": 368640,
-      "sha256": "8319d00a5c9b7ae4ebb25abcfcfe31e83eb768cf39ed5168d77e175bdd6c0e3e",
+      "size_bytes": 1155155,
+      "sha256": "65c07d2c4eeddd70d2b8859ea1b61b73c79ba628ddfbbe87aca677af65fc2662",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0697_YESAYA18.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes18.mp3",
+      "duration_seconds": 191.843
     },
     {
       "chapter": 19,
       "title": "Yesaya 19",
       "filename": "0698_YESAYA19.mp3",
-      "size_bytes": 737280,
-      "sha256": "6514c47c2aa698fbba5414ef343140e5860750087497102af589add841562c80",
+      "size_bytes": 2876416,
+      "sha256": "1b33996c653f8ec24157ba4689bd3363afa41079b09f8326f4b72cf93e2a3237",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0698_YESAYA19.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes19.mp3",
+      "duration_seconds": 478.72
     },
     {
       "chapter": 20,
       "title": "Yesaya 20",
       "filename": "0699_YESAYA20.mp3",
-      "size_bytes": 307200,
-      "sha256": "e144e4afda1ab2b130f2b67a0d009a2a75cdddac8fa77511aaf8285e49a4134c",
+      "size_bytes": 900932,
+      "sha256": "cfa4347161a70784fd391f8511af5c83aed5d8a4528baf7940eb884bb86e649c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0699_YESAYA20.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes20.mp3",
+      "duration_seconds": 149.473
     },
     {
       "chapter": 21,
       "title": "Yesaya 21",
       "filename": "0700_YESAYA21.mp3",
-      "size_bytes": 552960,
-      "sha256": "f7408b3bfef800f3f1f04249c6f6f646a1c443ba77f40ba066fbfde05737f4f0",
+      "size_bytes": 2078323,
+      "sha256": "f2779314584f13cbd204c6e462ff3d595a04455dbb5ce9435b265e5987c690b4",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0700_YESAYA21.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes21.mp3",
+      "duration_seconds": 345.704
     },
     {
       "chapter": 22,
       "title": "Yesaya 22",
       "filename": "0701_YESAYA22.mp3",
-      "size_bytes": 737280,
-      "sha256": "c45869e5e4a4ae876ff67ec967e74b7bc610aff5ba547d3af0951298b4a22f54",
+      "size_bytes": 2990832,
+      "sha256": "82c50a9e06d2024e4dc06dd8d29bb78126cff24b83927bfeb77bf842ea107bef",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0701_YESAYA22.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes22.mp3",
+      "duration_seconds": 497.789
     },
     {
       "chapter": 23,
       "title": "Yesaya 23",
       "filename": "0702_YESAYA23.mp3",
-      "size_bytes": 614400,
-      "sha256": "d14e5de7d0b07e17dc3e3fb8da62b4745f91a0933505824458ae54264cf69037",
+      "size_bytes": 2300729,
+      "sha256": "23e6d85bbec021a22390c7287d0815ea0eaccfc2834091a5de681388a2454cf8",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0702_YESAYA23.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes23.mp3",
+      "duration_seconds": 382.772
     },
     {
       "chapter": 24,
       "title": "Yesaya 24",
       "filename": "0703_YESAYA24.mp3",
-      "size_bytes": 737280,
-      "sha256": "8b679de01c3caa4a0874cf6322586cd84207a6e488785e9a33ea841ff6ca45a8",
+      "size_bytes": 2868892,
+      "sha256": "8a2faa9db6f3c79f0379201b281d99a8103c090d19430a5038fd88bbd2abff29",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0703_YESAYA24.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes24.mp3",
+      "duration_seconds": 477.466
     },
     {
       "chapter": 25,
       "title": "Yesaya 25",
       "filename": "0704_YESAYA25.mp3",
-      "size_bytes": 491520,
-      "sha256": "409d193d88110569ca0a3c1dc9b321b1964b8be1c0c0db40b9571f495460bd03",
+      "size_bytes": 1812657,
+      "sha256": "4c52f4620d6dfbc08c04ac020fee3877b99987ccf84d613bb494ad7918da3d72",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0704_YESAYA25.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes25.mp3",
+      "duration_seconds": 301.427
     },
     {
       "chapter": 26,
       "title": "Yesaya 26",
       "filename": "0705_YESAYA26.mp3",
-      "size_bytes": 737280,
-      "sha256": "d6f923088de3b1bb1c15add39fa19abcfe5e56785132110f277f9ceae1ccded1",
+      "size_bytes": 2868266,
+      "sha256": "676c16c511f70371ff83e810cba59f6bb7d559ef5b2d5ef4d32b07c229bcdf0c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0705_YESAYA26.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes26.mp3",
+      "duration_seconds": 477.362
     },
     {
       "chapter": 27,
       "title": "Yesaya 27",
       "filename": "0706_YESAYA27.mp3",
-      "size_bytes": 502825,
-      "sha256": "ed64050d2e9a8eebafe2250bb32978540c3b2e2d491771fcf97931559435ca99",
+      "size_bytes": 1929895,
+      "sha256": "9707a4ee3dfeb71d2dc2c9f16a3269270e82b16e6401c585318c1a54f596ae3b",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0706_YESAYA27.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes27.mp3",
+      "duration_seconds": 320.966
     },
     {
       "chapter": 28,
       "title": "Yesaya 28",
       "filename": "0707_YESAYA28.mp3",
-      "size_bytes": 1044480,
-      "sha256": "f8d04fe5e660c4ddd74e10a956c54c80134dd21969e360b888532ebb217e741d",
+      "size_bytes": 4198159,
+      "sha256": "dab0d880bf588bbb82a151c311bf6182d8bb479e6e7f3ac7838cab60e7473231",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0707_YESAYA28.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes28.mp3",
+      "duration_seconds": 699.01
     },
     {
       "chapter": 29,
       "title": "Yesaya 29",
       "filename": "0708_YESAYA29.mp3",
-      "size_bytes": 860160,
-      "sha256": "414a705a49d68a58d0a39dd298e62009e41dfde6ce62b0e46aadf566fc84c21f",
+      "size_bytes": 3434391,
+      "sha256": "953abed7c7956b73a2decca88b5d057aca0281189bc1b8d941d3e92bd5b43305",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0708_YESAYA29.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes29.mp3",
+      "duration_seconds": 571.716
     },
     {
       "chapter": 30,
       "title": "Yesaya 30",
       "filename": "0709_YESAYA30.mp3",
-      "size_bytes": 1105920,
-      "sha256": "ef180fcd2297d52aef45d0cc38e8768602217981c7900f4d337ca28f8d0553ce",
+      "size_bytes": 4499404,
+      "sha256": "b825e75f213e716d89385860015548dd990492df9136c777dada8082529553bc",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0709_YESAYA30.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes30.mp3",
+      "duration_seconds": 749.218
     },
     {
       "chapter": 31,
       "title": "Yesaya 31",
       "filename": "0710_YESAYA31.mp3",
-      "size_bytes": 430080,
-      "sha256": "43c1069e74609e9623920ef5e115c9525741c712fceff63e4ef7028dfa8f1b9a",
+      "size_bytes": 1516429,
+      "sha256": "732981951c2adea984e855bd66b32016e6217a75fbae4a750197908d1407d867",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0710_YESAYA31.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes31.mp3",
+      "duration_seconds": 252.055
     },
     {
       "chapter": 32,
       "title": "Yesaya 32",
       "filename": "0711_YESAYA32.mp3",
-      "size_bytes": 614400,
-      "sha256": "10d81ffafee1a7a102a462c873f04cc9dc5da3deaaa34f40fee5c85c8a3cde27",
+      "size_bytes": 2461696,
+      "sha256": "89c871dd0febcaaee77f4fa9d246e461587a6c2556369837f28d656d80c1927a",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0711_YESAYA32.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes32.mp3",
+      "duration_seconds": 409.6
     },
     {
       "chapter": 33,
       "title": "Yesaya 33",
       "filename": "0712_YESAYA33.mp3",
-      "size_bytes": 798720,
-      "sha256": "1f5c15c46772c22c6dd12bebffaefa3b545402702c046b25a508499c90d0cf96",
+      "size_bytes": 3130326,
+      "sha256": "43365be106ab3a626b0a5d605db06f4dbbafb7f1ec9b9817eedb4436a55b5767",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0712_YESAYA33.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes33.mp3",
+      "duration_seconds": 521.038
     },
     {
       "chapter": 34,
       "title": "Yesaya 34",
       "filename": "0713_YESAYA34.mp3",
-      "size_bytes": 626123,
-      "sha256": "6588973268854be2baeb25401ccb0eac0d6a2a8a8a3f57e3ba60caa8d0cb80ed",
+      "size_bytes": 2467652,
+      "sha256": "7a7afcf0f4c925556e3386b17b82891fd2398b833daf63049226064de1d7f0f9",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0713_YESAYA34.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes34.mp3",
+      "duration_seconds": 410.593
     },
     {
       "chapter": 35,
       "title": "Yesaya 35",
       "filename": "0714_YESAYA35.mp3",
-      "size_bytes": 368640,
-      "sha256": "c4f21f22ae435a98dcec43aa384d5bf1854ca8446edb887eb1106ac0b5ef6d08",
+      "size_bytes": 1176941,
+      "sha256": "7f8ecfc23d8dc86f314077b2ca07b184730bac44f8cd72fc6768edb841986a92",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0714_YESAYA35.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes35.mp3",
+      "duration_seconds": 195.474
     },
     {
       "chapter": 36,
       "title": "Yesaya 36",
       "filename": "0715_YESAYA36.mp3",
-      "size_bytes": 675840,
-      "sha256": "451390ab825383945d6d18607e744b2c189e8fa928d2edfdd5e3ecfc29b451f5",
+      "size_bytes": 2630186,
+      "sha256": "909afad7fb68c50c8c53d429a8e03b1509e6ad80b0e53c839d29f26852f5b37c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0715_YESAYA36.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes36.mp3",
+      "duration_seconds": 437.682
     },
     {
       "chapter": 37,
       "title": "Yesaya 37",
       "filename": "0716_YESAYA37.mp3",
-      "size_bytes": 1228800,
-      "sha256": "e6910662c70688cb27d3eb3d6982e1a4755613212eae2e8f8c469546f0611dab",
+      "size_bytes": 5115214,
+      "sha256": "bc7a77cba33f16cb4105ce087db4636e70cd09eff10871c1e7b927b764940243",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0716_YESAYA37.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes37.mp3",
+      "duration_seconds": 851.853
     },
     {
       "chapter": 38,
       "title": "Yesaya 38",
       "filename": "0717_YESAYA38.mp3",
-      "size_bytes": 675840,
-      "sha256": "6089bf5365c96fcd2483bd716277100e5fb2f8da6fa6f76645bf8c8337aa1e7b",
+      "size_bytes": 2647270,
+      "sha256": "5bdcb8a9a11d36b53fc7f7aafbf381ff3407b9d6aeac45569e62009ef172e32b",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0717_YESAYA38.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes38.mp3",
+      "duration_seconds": 440.529
     },
     {
       "chapter": 39,
       "title": "Yesaya 39",
       "filename": "0718_YESAYA39.mp3",
-      "size_bytes": 307200,
-      "sha256": "3bd03a6929a59e240e62555d645af176be9b9f4e8d7b553f3e5b4d120a3c8769",
+      "size_bytes": 1024752,
+      "sha256": "f18a28c6cf2e29025553d35adafc0b3950788fa68064d072bcbfde75dc4a8ebc",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0718_YESAYA39.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes39.mp3",
+      "duration_seconds": 170.109
     },
     {
       "chapter": 40,
       "title": "Yesaya 40",
       "filename": "0719_YESAYA40.mp3",
-      "size_bytes": 921600,
-      "sha256": "22fe9c69825768b6c126035f1879447586688d042fa14be3af4fe32637d17885",
+      "size_bytes": 3659932,
+      "sha256": "637ed328610d555739dcbb4e409bbfa43cdc3ed1c25994cd26cf76c8216da3e6",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0719_YESAYA40.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes40.mp3",
+      "duration_seconds": 609.306
     },
     {
       "chapter": 41,
       "title": "Yesaya 41",
       "filename": "0720_YESAYA41.mp3",
-      "size_bytes": 1013572,
-      "sha256": "33043f1da490596fad2e0747a1198444cb669fdf080b07a8fa17c71e985a2b4e",
+      "size_bytes": 4087505,
+      "sha256": "df44e7a5dcdea8b10626310bf31d5e65d9a95e6a7ebaf34d3cdc4646fd7ec01d",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0720_YESAYA41.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes41.mp3",
+      "duration_seconds": 680.568
     },
     {
       "chapter": 42,
       "title": "Yesaya 42",
       "filename": "0721_YESAYA42.mp3",
-      "size_bytes": 860160,
-      "sha256": "3546accdd9843782297e28baef789dcb02f1bd895f19157528f83f7e0894b87c",
+      "size_bytes": 3453670,
+      "sha256": "d9f6c5d0654ee5241242b06781138f8ec1e742b8b38d7dea6faf7b67644a89c8",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0721_YESAYA42.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes42.mp3",
+      "duration_seconds": 574.929
     },
     {
       "chapter": 43,
       "title": "Yesaya 43",
       "filename": "0722_YESAYA43.mp3",
-      "size_bytes": 951296,
-      "sha256": "95199a24da7c70a54819828e5d4061933342776a4f5e3a4321e5ecbbfcd1cfd6",
+      "size_bytes": 3572631,
+      "sha256": "413c7f1382080c895e76a0b7327cc250237df883cf952a8b1c3fa9b5c0bc5073",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0722_YESAYA43.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes43.mp3",
+      "duration_seconds": 594.756
     },
     {
       "chapter": 44,
       "title": "Yesaya 44",
       "filename": "0723_YESAYA44.mp3",
-      "size_bytes": 1105920,
-      "sha256": "cdc8c5e10e4b4f17f6b6d3a61e3af895da7809eb400e6814f9a93bd6ecac5c4a",
+      "size_bytes": 4607864,
+      "sha256": "53e585a168874ec650455c3972967ed08dd27b51261c78051aa29888625d1a2b",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0723_YESAYA44.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes44.mp3",
+      "duration_seconds": 767.295
     },
     {
       "chapter": 45,
       "title": "Yesaya 45",
       "filename": "0724_YESAYA45.mp3",
-      "size_bytes": 921600,
-      "sha256": "7723317db15c6be96308954f9c7f39e9fffb06904fd578761f24eeb7f11d08e2",
+      "size_bytes": 3665105,
+      "sha256": "1fc457d44b8d6152142cd9164222d9eceaf9cacb60b9b770757502aab71eff08",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0724_YESAYA45.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes45.mp3",
+      "duration_seconds": 610.168
     },
     {
       "chapter": 46,
       "title": "Yesaya 46",
       "filename": "0725_YESAYA46.mp3",
-      "size_bytes": 491520,
-      "sha256": "daea5dd93177f78e60853f152371f07a122333f69bfcb7c36766684f11299d29",
+      "size_bytes": 1836168,
+      "sha256": "828f5be49d36be6866ffb1adc21a167149b8ad60d611cfdee4bb01268c113e5c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0725_YESAYA46.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes46.mp3",
+      "duration_seconds": 305.345
     },
     {
       "chapter": 47,
       "title": "Yesaya 47",
       "filename": "0726_YESAYA47.mp3",
-      "size_bytes": 552960,
-      "sha256": "3c9827467574448138f49494072fa16405877c9d11bc7a86931b874524df008e",
+      "size_bytes": 2065000,
+      "sha256": "6ac316742e3a1a8e62a58a9bdf3328ed48cf2f0401d63a67de90d0815183ca21",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0726_YESAYA47.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes47.mp3",
+      "duration_seconds": 343.484
     },
     {
       "chapter": 48,
       "title": "Yesaya 48",
       "filename": "0727_YESAYA48.mp3",
-      "size_bytes": 737280,
-      "sha256": "13106d6b7200ea8ed4e7ba40bc940e544c6b57dd4ea512571791cd8a751e0ac3",
+      "size_bytes": 2945692,
+      "sha256": "de3dd7e1c62520cb13884f483c4d8aaf44b72eb5f8138ea61698f3a9f4f4ad64",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0727_YESAYA48.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes48.mp3",
+      "duration_seconds": 490.266
     },
     {
       "chapter": 49,
       "title": "Yesaya 49",
       "filename": "0728_YESAYA49.mp3",
-      "size_bytes": 983040,
-      "sha256": "f724955fcaf61375e59a438fcfc06969cebb5f6786d49804233a00ffee34bff8",
+      "size_bytes": 3960550,
+      "sha256": "8f1cadcf6b404d41c55a747a97dfb415eaa9bfbfce5a4006bdaedc1ce8f92326",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0728_YESAYA49.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes49.mp3",
+      "duration_seconds": 659.409
     },
     {
       "chapter": 50,
       "title": "Yesaya 50",
       "filename": "0729_YESAYA50.mp3",
-      "size_bytes": 491520,
-      "sha256": "9de7b8df0110883e6f7cd03327915c1e7d01a6148f327bb2f072c155290c1e85",
+      "size_bytes": 1850117,
+      "sha256": "8425e206572fac5bae9c6de1bbee30e1ce270d094e0d0dba449eae9686ce74ec",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0729_YESAYA50.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes50.mp3",
+      "duration_seconds": 307.67
     },
     {
       "chapter": 51,
       "title": "Yesaya 51",
       "filename": "0730_YESAYA51.mp3",
-      "size_bytes": 860160,
-      "sha256": "ad1f506af555ee84e738fb5430ee2c511c1ea4e17ca6498483087da8e8111774",
+      "size_bytes": 3407903,
+      "sha256": "6f5ab5d3ca1a8b84b887512859236561eb386c3d5af7e2f424aa4737b18848d1",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0730_YESAYA51.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes51.mp3",
+      "duration_seconds": 567.301
     },
     {
       "chapter": 52,
       "title": "Yesaya 52",
       "filename": "0731_YESAYA52.mp3",
-      "size_bytes": 614400,
-      "sha256": "e631dd1a2950f7ab4f08d687d2478044d150b59f9221760170737a1a2ae43907",
+      "size_bytes": 2345399,
+      "sha256": "2fb214a9e43e369a97e273b52100654d2394a663021d1cb3f0729b9a64e12bd3",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0731_YESAYA52.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes52.mp3",
+      "duration_seconds": 390.217
     },
     {
       "chapter": 53,
       "title": "Yesaya 53",
       "filename": "0732_YESAYA53.mp3",
-      "size_bytes": 602300,
-      "sha256": "7fb78da861543634ea433b13290fa873b94efd6e698c39d2adf33047ffeb94d9",
+      "size_bytes": 2212958,
+      "sha256": "ba186ec9776efd4d275ee0fe8e76a801ab622bcc056f5a48e6526896d0001df6",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0732_YESAYA53.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes53.mp3",
+      "duration_seconds": 368.144
     },
     {
       "chapter": 54,
       "title": "Yesaya 54",
       "filename": "0733_YESAYA54.mp3",
-      "size_bytes": 675840,
-      "sha256": "8440005186cdd6b57f3b27c1d154139b7790ab472309a256c4370c413d7b1b4c",
+      "size_bytes": 2601660,
+      "sha256": "eff67aeb63e96bc7a9dd0e91dc204f39cdb8544a95719bf3db9bcd5acd79c047",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0733_YESAYA54.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes54.mp3",
+      "duration_seconds": 432.927
     },
     {
       "chapter": 55,
       "title": "Yesaya 55",
       "filename": "0734_YESAYA55.mp3",
-      "size_bytes": 552960,
-      "sha256": "9d9c35abb03fc94c3b0081bf1b85691b200835688bdf79be1863403afa2ebff3",
+      "size_bytes": 2027854,
+      "sha256": "b3cf9fe92442c41f1b36f485caa3a9f003b8b261b092818db10008b69460fc4e",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0734_YESAYA55.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes55.mp3",
+      "duration_seconds": 337.293
     },
     {
       "chapter": 56,
       "title": "Yesaya 56",
       "filename": "0735_YESAYA56.mp3",
-      "size_bytes": 491520,
-      "sha256": "9f8794a7af49892fc1c868d601d0e81d98f5e7cddf50d8407d7ccd5f00977a5c",
+      "size_bytes": 1847296,
+      "sha256": "686d814d6e395d65863d7085459e2c369bbb99047723226a771e0d95af997c36",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0735_YESAYA56.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes56.mp3",
+      "duration_seconds": 307.2
     },
     {
       "chapter": 57,
       "title": "Yesaya 57",
       "filename": "0736_YESAYA57.mp3",
-      "size_bytes": 774081,
-      "sha256": "0813d686686b32fb1f4591755ad1fa79547a07e67d5604fbce8a7a8dcfbcb1f5",
+      "size_bytes": 3014656,
+      "sha256": "9dd4e4f5bf93fe3c46a9c258e3c05055536ef037ae362888733cab4b2f431045",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0736_YESAYA57.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes57.mp3",
+      "duration_seconds": 501.76
     },
     {
       "chapter": 58,
       "title": "Yesaya 58",
       "filename": "0737_YESAYA58.mp3",
-      "size_bytes": 737280,
-      "sha256": "0d0a8134791e24abfbb83c8a89c923233e2c1fe3ef469fe942502beeff48e8c9",
+      "size_bytes": 2768896,
+      "sha256": "71e276aef329559329f08bf0dae5d3429b05e0e433c4ebf24816c18e34de9825",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0737_YESAYA58.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes58.mp3",
+      "duration_seconds": 460.8
     },
     {
       "chapter": 59,
       "title": "Yesaya 59",
       "filename": "0738_YESAYA59.mp3",
-      "size_bytes": 921600,
-      "sha256": "a6b0a0770af45e3b6f09c2ab75cdcb9d04f8b5e8e9af3d9c370ba01f1068dd4d",
+      "size_bytes": 3625764,
+      "sha256": "8378d44075067119c1e7e26cef134b4481c230ecb76173f0ac59a7b5896be1b1",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0738_YESAYA59.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes59.mp3",
+      "duration_seconds": 603.611
     },
     {
       "chapter": 60,
       "title": "Yesaya 60",
       "filename": "0739_YESAYA60.mp3",
-      "size_bytes": 860160,
-      "sha256": "6603c62e25b93202f5fb279a2decc31705367c5bed739c5767b2515fef88a169",
+      "size_bytes": 3410411,
+      "sha256": "7c0afdeeacdb7a2a793f0924894e605dba8f691f17a4f72993e49a10c9f1cb40",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0739_YESAYA60.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes60.mp3",
+      "duration_seconds": 567.719
     },
     {
       "chapter": 61,
       "title": "Yesaya 61",
       "filename": "0740_YESAYA61.mp3",
-      "size_bytes": 552960,
-      "sha256": "5e795cb3b054bd1bcbd0c7da70255f490c869d5141120cd407651225ca3ad7b7",
+      "size_bytes": 2080987,
+      "sha256": "ae42e8817e775b9dcae6f107a8c2ac2a348db273d2acb98361a220532019ddd9",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0740_YESAYA61.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes61.mp3",
+      "duration_seconds": 346.149
     },
     {
       "chapter": 62,
       "title": "Yesaya 62",
       "filename": "0741_YESAYA62.mp3",
-      "size_bytes": 552960,
-      "sha256": "da4529fd66685ddd583b784336ee4ec568f3aa56018d1d91e9544212fdfd2158",
+      "size_bytes": 2121895,
+      "sha256": "2b69da01047438c3c78d2d7ad08675bf7bd330b58bafefe10b16f6563db4867c",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0741_YESAYA62.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes62.mp3",
+      "duration_seconds": 352.966
     },
     {
       "chapter": 63,
       "title": "Yesaya 63",
       "filename": "0742_YESAYA63.mp3",
-      "size_bytes": 737280,
-      "sha256": "f6cb1230305a5fc71d889d8b362becd413be58ef19ab1d2f437dcd96d10ef406",
+      "size_bytes": 2941461,
+      "sha256": "52a0a6d40dbd1e3fdda1e46638bd4722625083d892f2750b8be5412429ca5a02",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0742_YESAYA63.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes63.mp3",
+      "duration_seconds": 489.561
     },
     {
       "chapter": 64,
       "title": "Yesaya 64",
       "filename": "0743_YESAYA64.mp3",
-      "size_bytes": 491520,
-      "sha256": "da6705bc80c58505b63dbfb09795b2ac7cd5aa9109bd7cd1c3d17d2e867a074b",
+      "size_bytes": 1825196,
+      "sha256": "2626d03b5e16001a8f2c90f0c35229e3df70ae0ea7eb4c08f2a30ed3b1aa39bf",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0743_YESAYA64.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes64.mp3",
+      "duration_seconds": 303.517
     },
     {
       "chapter": 65,
       "title": "Yesaya 65",
       "filename": "0744_YESAYA65.mp3",
-      "size_bytes": 983040,
-      "sha256": "f6f36002180c2e82b3c5637f5f809231c9da1cb590ee1caa8814d0a48633f7c8",
+      "size_bytes": 3939704,
+      "sha256": "b1967d90b3bb8a3406b23516be0a30f213554d5a10ac9d5da11efba5db4311e3",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0744_YESAYA65.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes65.mp3",
+      "duration_seconds": 655.935
     },
     {
       "chapter": 66,
       "title": "Yesaya 66",
       "filename": "0745_YESAYA66.mp3",
-      "size_bytes": 1177412,
-      "sha256": "dd3333a02411e7602804df43cd7c930f9672ff37416d0fdbe32b1f8eafee4da9",
+      "size_bytes": 4640465,
+      "sha256": "752800c0955946ec5f7f74efedf599e03b6d037e971a800e054598bdd4330b48",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0745_YESAYA66.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/23_yesaya/23_yes66.mp3",
+      "duration_seconds": 772.728
     }
   ],
   "images": []

@@ -6,8 +6,8 @@
     "testament": "old",
     "chapters": 1,
     "audio_quality": {
-      "decode_clean": 0,
-      "needs_repair": 1
+      "decode_clean": 1,
+      "needs_repair": 0
     }
   },
   "release": {
@@ -20,10 +20,12 @@
       "chapter": 1,
       "title": "Obaja 1",
       "filename": "0889_OBAJA1.mp3",
-      "size_bytes": 825882,
-      "sha256": "544fa518c88d8ad833b25f35a7a3a37a3f9d8e34a5ec7b3bc9da0566b590357f",
+      "size_bytes": 3064341,
+      "sha256": "800cc5d5a86b62d418723adb0eadcd7f96221db7a3c023e4c8596d53c3571136",
       "download_url": "https://github.com/AiWerek-Tech/bible-audio-id/releases/download/old-testament-v1/0889_OBAJA1.mp3",
-      "playback_check": "needs_repair"
+      "playback_check": "decode_clean",
+      "source_url": "https://media.sabda.org/alkitab_audio/tb_alkitabsuara/pl/mp3/cd/31_obaja/31_oba01.mp3",
+      "duration_seconds": 510.041
     }
   ],
   "images": []
